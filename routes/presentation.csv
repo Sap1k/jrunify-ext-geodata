@@ -3,6 +3,7 @@ agency_id,licence,route_short_name,route_color,route_text_color,reason
 27229131,580916,AEx,1c1745,03eafc,Arriva Express (RT linkNumberAlias AEx)
 25945408,721341,AEx,1c1745,03eafc,Arriva Express (RT linkNumberAlias AEx)
 17196264,*,,283286,ffce00,Městská doprava Teplice livery
+,001398,,00843d,ffffff,DÚK line 398 (jr.kr-ustecky.cz)
 ,001401,,00843d,ffffff,DÚK line 401 (jr.kr-ustecky.cz)
 ,001435,,00843d,ffffff,DÚK line 435 (jr.kr-ustecky.cz)
 ,001452,,00843d,ffffff,DÚK line 452 (jr.kr-ustecky.cz)
@@ -162,3 +163,4 @@ agency_id,licence,route_short_name,route_color,route_text_color,reason
 ,592471,,00843d,ffffff,DÚK line 471 (jr.kr-ustecky.cz)
 ,592472,,00843d,ffffff,DÚK line 472 (jr.kr-ustecky.cz)
 ,592801,,00843d,ffffff,DÚK line 801 (jr.kr-ustecky.cz)
+,593454,,00843d,ffffff,DÚK line 454 (jr.kr-ustecky.cz)

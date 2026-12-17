@@ -1,0 +1,38 @@
+# German and Polish bus lines from DELFI (Mobility Database mdb-3215; Oběhy's delfi.py) that
+# call in Czechia and that the CIS export lacks. jrutil-rs adds their trips that call at a
+# Czech stop, with all their calls, to the Oběhy package only (OVL-R137).
+#
+# Reviewed line by line: DELFI also carries the Czech licences (Autobusy Karlovy Vary 5124xx,
+# ČSAD Liberec 630/691/692, the "Tschechische Republik (Sonstige)" 521 to 590, RVD's 398), the
+# coaches the CIS export has (FlixBus) and rail replacement buses. Those are the national
+# data's, which has them better, and are never listed here.
+#
+# [[line]]
+# agency = "<agency_name as DELFI writes it>"
+# route = "<route_short_name>"
+# reason = "<where it runs, and why the national data lacks it>"
+
+[[line]]
+agency = "Bus"
+route = "599"
+reason = "Landkreis Cham: Furth im Wald - Folmava - Domažlice and Furth - Lam - Lohberg; German licence, no CIS line (400831 serves Folmava at other times)"
+
+[[line]]
+agency = "Busübernahme OVPS"
+route = "217"
+reason = "Rosenthal - Jílové-Sněžník - Tisá - Petrovice - Grenzübergang Bahratal; German licence, meets CIS 001452 at Bahratal"
+
+[[line]]
+agency = "Karpacz Bus.PL"
+route = "74003"
+reason = "Karpacz - Kowary - Pomezní Boudy - Pec pod Sněžkou; Polish licence, no CIS line (000905 Praha - Karpacz is another line)"
+
+[[line]]
+agency = "OVPS-Stadtbus"
+route = "155"
+reason = "Sebnitz town loop via Dolní Poustevna; German licence"
+
+[[line]]
+agency = "OVPS-Stadtbus"
+route = "T (Sebnitz)"
+reason = "Sebnitz town loop Hainersdorf - Sebnitz - Dolní Poustevna střed; German licence"

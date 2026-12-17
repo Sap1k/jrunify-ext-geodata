@@ -1,0 +1,4 @@
+source_namespace,source_id,target_namespace,target_id,valid_from,valid_to,review_note
+delfi-stop-group,group:000018060001:ceska-kubice-skola-casino,jdf-stop-place-name,"Česká Kubice,škola",,,"DELFI truncates the name (""skola  (Casino""); national place 70 m off, beyond the automatic 25 m identity"
+delfi-stop-group,group:000018060002:ceska-kubice-skola-casino,jdf-stop-place-name,"Česká Kubice,škola",,,"DELFI truncates the name (""skola  (Casino""); national place 70 m off, beyond the automatic 25 m identity"
+delfi-stop-group,group:cz:55525:9825:horni-mala-upa-pomezni-boudy,jdf-stop-place-name,"Malá Úpa,Pomezní Boudy",,,"DELFI names the stop after Horní Malá Úpa; national place 165 m off, past the automatic name match"

@@ -171,10 +171,14 @@ Check changes with `python routes.py`.
 
 # Regional overlay overrides
 
-`overlay/` holds reviewed identity overrides of the regional GTFS overlay
-(`source_namespace,source_id,target_namespace,target_id,valid_from,valid_to,review_note`).
-The overlay policies name these files; Oběhy passes
-`--overrides-root=overlay` to `regional-gtfs-overlay`.
+`overlay/` holds reviewed stop identities for jrutil-rs's regional overlay (OVL-R040), one file
+per source (`pid-stop-overrides.csv`, `delfi-stop-overrides.csv`), which Oběhy's build passes as
+the source's `overrides`:
+`source_namespace,source_id,target_namespace,target_id,valid_from,valid_to,review_note`.
+A row binds a source stop group to the national place it names (`jdf-stop-place-name`, the
+place's name as the national data writes it). The dates are optional and empty means open: a
+station's identity does not change with the timetable year, so leave them empty unless a stop
+really moves. A row whose dates miss the build's is reported (`stop_override_out_of_horizon`).
 
 # Filtered JDF rules
 
@@ -186,9 +190,25 @@ regional feeds already publish them.
 
 `through-runs/through-runs-v1.toml` lists cross-border lines whose buses change their public
 line at a stop abroad (`[jdf.through_runs] runs`). For each, jrutil-rs cuts the national trip at
-the join stop, takes the foreign part from the foreign GTFS feed (DELFI via gtfs.de) and links
-the two in seat. The foreign agency, line and join stop are given by name, because gtfs.de
-regenerates its IDs with every release; the national join stop by its published name.
+the join stop, takes the foreign part from DELFI's GTFS (Mobility Database `mdb-3215`) and links
+the two in seat. The foreign agency, line and join stop are given by name, as both timetables
+print them: DELFI's trip IDs last a timetable release at best. The national join stop is given
+by its published name.
+
+# DELFI cross-border buses
+
+`delfi/cross-border-v1.toml` lists the German and Polish lines whose DELFI trips into Czechia
+enter the Oběhy package (jrutil-rs OVL-R137): `[[line]] agency, route, reason`, the agency and
+short name as DELFI writes them. A line goes in only once it is checked against the CIS export:
+DELFI also carries the Czech licences, FlixBus and rail replacement buses, which are the national
+data's and never listed. Of a listed line, the trips that call at a Czech stop are taken, with
+all their calls; a stop is Czech by its DHID (`cz:`), or by lying over 2 km inside the country
+polygon of `gazetteer/eur_countries.json.gz`.
+
+`overlay/delfi-stop-overrides.csv` (see Regional overlay overrides) binds the DELFI stops the
+overlay cannot place on their national place itself, such as a truncated or differently named
+stop beyond the automatic distances. Its `source_id` is the stop group as the overlay's
+`stop_group_matches.csv` names it, less its `group:delfi-gtfs:` prefix.
 
 # Curated JDF batches
 
