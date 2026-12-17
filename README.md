@@ -18,6 +18,13 @@ full inventory. See [SOURCE_AUDIT.md](SOURCE_AUDIT.md) for the DADOF audit and
 known retired endpoints. Pass the repository's `other` directory to JrUtil;
 the `rail` directory uses the separate SR70 four-column contract.
 
+`other/delfi.csv` is a hand-reviewed gap-fill like `other/gapfill.csv` (both
+listed as such in jrutil-rs `policy/jdf_fix.toml`, so they only fill stops no
+catalogue places): German stops of national lines, each at the mean of the DELFI
+platforms the same buses call at in DELFI's timetable (line 398, run on as VVO
+line 360: `Possendorf,Hauptstr.` is DELFI's `Possendorf Kastanienallee`, matched
+by the running times).
+
 For residual coordinates, `gapfill.py osm` accepts one or more Overpass
 bounding boxes and caches the batched extracts. OSM candidates without
 municipality tags may match through the preloaded okres index. `gapfill.py mapy`
