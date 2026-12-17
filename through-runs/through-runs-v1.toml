@@ -1,0 +1,12 @@
+# Cross-border lines whose buses change their public line at a stop abroad (jrutil-rs
+# docs/rules/through-runs.md). The national trip is cut at `join`; the other part is taken from
+# the foreign feed and joined in seat. The foreign side is named, not referenced by ID: gtfs.de
+# regenerates its IDs with every release.
+
+# 001398 Teplice – Altenberg is DÚK 398; the same bus runs on to Dresden as VVO 360
+# ("V úseku Altenberg-Dresden autobusy jezdí jako linka 360", timetable valid from 13.12.2026).
+[[run]]
+id = "001398-360"
+line = "001398"
+join = "Altenberg,Bahnhof"
+foreign = { agency = "Verkehrsverbund Oberelbe", route = "360", join = "Altenberg Bahnhof", country = "DE" }

@@ -1,0 +1,4 @@
+"001398","1","Na území ČR platí tarif DÚK, na území SRN platí tarif VVO. Při cestách z SRN do ČR jsou cestující při nástupu na území SRN odbaveni dle tarifu VVO. Při cestách z ČR do SRN jsou cestující při nástupu na území ČR odbaveni dle tarifu DÚK.","1";
+"001398","2","Provoz linky se řídí státními svátky v SRN a spolkové země Sasko.","1";
+"001398","3","V úseku Altenberg-Dresden autobusy jezdí jako linka 360.","1";
+"001398","4","Všeobecné informace: +49 03501 7111-0, Centrální dispečink DÚK: 475 657 657, aktuální odjezdy: tabule.dopravauk.cz; aktuální poloha spoje: provoz.dopravauk.cz; připomínky a stížnosti: podnety@dopravauk.cz","1";

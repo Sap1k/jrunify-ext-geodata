@@ -182,6 +182,30 @@ The overlay policies name these files; Oběhy passes
 line prefixes whose CIS lines the filtered national JDF feed omits because
 regional feeds already publish them.
 
+# Through runs
+
+`through-runs/through-runs-v1.toml` lists cross-border lines whose buses change their public
+line at a stop abroad (`[jdf.through_runs] runs`). For each, jrutil-rs cuts the national trip at
+the join stop, takes the foreign part from the foreign GTFS feed (DELFI via gtfs.de) and links
+the two in seat. The foreign agency, line and join stop are given by name, because gtfs.de
+regenerates its IDs with every release; the national join stop by its published name.
+
+# Curated JDF batches
+
+`jdf-curated/<licence>/` holds JDF 1.11 batches written by hand from a published timetable, for
+lines the CIS export does not carry. The files are UTF-8 with LF here; Oběhy packs each
+directory into a CP1250 batch ZIP for the build and skips one whose licence the national export
+has.
+
+- **`001398`** (Dresden – Altenberg – Zinnwald – Teplice, RVSOE, DÚK 398 / VVO 360): from the
+  line timetable `JR_001398_Ustecky-kraj_398Ln-261213.pdf` (valid 13.12.2026). Kilometres from
+  IDOS (trip 230). The operator has no Czech IČO, so it is given the pseudo-IČ `99000001`, as
+  CIS gives foreign operators (FlixBus DACH is `00000001`). German stops carry the zone `x` and
+  the country `D`; the border crossing (`Zinnwald,,ZOLL`, `Cínovec,,CLO`) is passed. One
+  deliberate difference from the PDF: the Saturday trips (6xx, 8xx) do not run on 26.12.2026.
+  That day is a Saturday and a holiday; the PDF lets both the Saturday and the holiday trips
+  run, which doubles the bus, and RVSOE runs its holiday timetable (DELFI).
+
 # Gazetteers
 
 `gazetteer/` holds the place-name data jrutil-rs matches JDF stops with (`[jdf] gazetteer`;
