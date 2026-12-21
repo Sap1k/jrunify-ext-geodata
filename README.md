@@ -121,7 +121,8 @@ and `regional-gtfs-overlay`). All three files are append-only:
   its ordinal, so the ID survives changes in the evidence behind it.
 - **`overlay_places.csv`** (`source_id,group_key,place_id,status,note`) pins
   regional-overlay stop places that match no national stop. Their default ID is
-  a hash of the source group, and that hash changes when the stop is renamed.
+  the source's own (`pid:stop:1040`, PID's node), with a stop ID behind it where stops of
+  several names share a node; a pin keeps it when such a name comes or goes.
 
 Stops the registry does not know get a provisional number of at least
 `1000000000`. With `--stop-registry-candidates=FILE`, each JrUtil command writes

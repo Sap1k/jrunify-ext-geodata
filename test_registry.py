@@ -120,7 +120,7 @@ class RegistryTests(unittest.TestCase):
             self.write_registry(
                 root,
                 [stop(1, "A")],
-                places=[{"source_id": "pid", "group_key": "group:x:old", "place_id": "overlay:pid:stop-place:aa", "status": "active", "note": ""}],
+                places=[{"source_id": "pid", "group_key": "group:x:old", "place_id": "pid:stop:1", "status": "active", "note": ""}],
             )
             posts = Path(directory) / "posts.csv"
             self.write_candidates(posts, ["stop_id", "post_key", "lat", "lon", "reason"], [
@@ -131,13 +131,13 @@ class RegistryTests(unittest.TestCase):
             self.assertEqual([row["post_key"] for row in stored_posts], ["est:1", "est:2"])
             places = Path(directory) / "places.csv"
             self.write_candidates(places, ["source_id", "group_key", "place_id", "stop_name", "lat", "lon", "reason", "alias_of_suggestion", "decision"], [
-                {"source_id": "pid", "group_key": "group:x:new", "place_id": "overlay:pid:stop-place:bb", "stop_name": "X", "reason": "new", "alias_of_suggestion": "overlay:pid:stop-place:aa", "decision": "alias"},
-                {"source_id": "pid", "group_key": "group:y:", "place_id": "overlay:pid:stop-place:cc", "stop_name": "Y", "reason": "new", "decision": "new"},
+                {"source_id": "pid", "group_key": "group:x:new", "place_id": "pid:stop:2", "stop_name": "X", "reason": "new", "alias_of_suggestion": "pid:stop:1", "decision": "alias"},
+                {"source_id": "pid", "group_key": "group:y:", "place_id": "pid:stop:3", "stop_name": "Y", "reason": "new", "decision": "new"},
             ])
             _, _, stored_places = self.promote(root, places)
             self.assertEqual(
                 [(row["group_key"], row["place_id"]) for row in stored_places],
-                [("group:x:new", "overlay:pid:stop-place:aa"), ("group:x:old", "overlay:pid:stop-place:aa"), ("group:y:", "overlay:pid:stop-place:cc")],
+                [("group:x:new", "pid:stop:1"), ("group:x:old", "pid:stop:1"), ("group:y:", "pid:stop:3")],
             )
 
     def test_checked_registry_is_valid(self):
