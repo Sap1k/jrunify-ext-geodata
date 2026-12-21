@@ -12,6 +12,7 @@
 # agency = "<agency_name as DELFI writes it>"
 # route = "<route_short_name>"
 # operator = "<the name to publish the agency under, only where DELFI's says nothing>"
+# name = "<the line number to publish instead of DELFI's>"
 # reason = "<where it runs, and why the national data lacks it>"
 
 [[line]]
@@ -43,5 +44,6 @@ reason = "Sebnitz town loop Hainersdorf - Sebnitz - Dolní Poustevna střed; Ger
 [[line]]
 agency = "Nahreisezug"
 route = "U28"
+name = "xU28"
 operator = "České dráhy, a.s."
 reason = "Replacement buses of line 083 on closure Mondays, Děčín - Hřensko - Schmilka - Bad Schandau; CZPTT has only the shortened trains. DELFI repeats them as Ceske Drahy Bsv at the railway stations: never list that one"

@@ -208,7 +208,8 @@ by its published name.
 `delfi/cross-border-v1.toml` lists the German and Polish lines whose DELFI trips into Czechia
 enter the Oběhy package (jrutil-rs OVL-R137): `[[line]] agency, route, reason`, the agency and
 short name as DELFI writes them, and optionally `operator`, the name to publish the agency under
-where DELFI's says nothing (`Nahreisezug`, `Bus`). A line goes in only once it is checked against the
+where DELFI's says nothing (`Nahreisezug`, `Bus`), and `name`, the line number to publish instead
+of DELFI's (U28 as `xU28`). A line goes in only once it is checked against the
 CIS export: DELFI also carries the Czech licences, FlixBus and rail replacement buses, which are the national
 data's and never listed, except replacement buses checked to be missing from CZPTT (U28, line
 083). Of a listed line, the trips that call at a Czech stop are taken, with
