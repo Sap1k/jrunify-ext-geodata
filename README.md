@@ -304,6 +304,43 @@ GRAPP names and for compact passenger-facing CZPTT fallback route endpoints.
 Official values are retained verbatim; presentation-specific cleanup such as
 removing the standalone terminal ` z` or ` nz` happens in the consumer.
 
+## czptt-tracks.csv
+
+Which passenger platform and track each CZPTT track is, per station
+(`sr70,name,czptt_track,platform,track,board,calls,share,status,note`). CZPTT
+names tracks by SŽ's operational numbering; station boards show passengers their
+own, which can differ completely (Teplice v Čechách: CZPTT 2 is track 3). The
+map is learned from what boards showed for calls with a known CZPTT track, made
+with `rail_tracks.py` from two exports of the Oběhy database (the commands are
+in its docstring). The checked file was learned from the 2027 timetable's first
+week (13–21 December 2026). Regenerate it after each timetable change.
+
+That evidence had lost a platform whose number equals the track's (`2 / 2` was
+kept as track 2). Where the counts prove it, the platform was filled in
+afterwards (`platform read from the equal track number` in `note`); rows still
+noted `board shows no fixed platform` may lack one. Evidence recorded after the
+database's migration 0035 has both; for older evidence pass `--merged-labels`.
+The same export also covered only the first part of a train published as several
+trips, so tracks used mostly by later parts are missing or `too_few` here until
+the map is regenerated.
+
+- `board` is the station's board: `track` (`Kolej`), `platform`
+  (`Nástupiště`) or `platform+track` (`Nást./kolej`, both are published).
+- Values are what the board shows without sectors (`1J` is `1`) and direction
+  marks (`«10` is `10`).
+- `confident`: at least 10 calls, 70 % of them on this value. Above that share
+  the value held between the two halves of the week on 98–100 % of tracks.
+- `review` (50–70 %, or two CZPTT tracks on one board track), `unclear` (under
+  50 %) and `too_few` (under 10 calls) rows are not used. Promote one by
+  setting its status to `confident`.
+- `stub` rows (no `czptt_track`) are values the boards showed at least three
+  times that no confident CZPTT track covers. JrUtil publishes them as
+  stops without calls, so realtime can still point at them.
+
+JrUtil publishes every `confident` and `stub` value as a stop
+`czptt:stop:CZ:<sr70>:board:<platform>:<track>` (`-` for a missing side) and
+sends the calls of confident CZPTT tracks to it.
+
 # Other sources
 
 This includes anything other than railways. Buses, trams, funiculars...

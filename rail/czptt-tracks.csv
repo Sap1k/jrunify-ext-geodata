@@ -1,0 +1,2558 @@
+sr70,name,czptt_track,platform,track,board,calls,share,status,note
+33015,Adamov,2,,2,track,296,0.970,confident,same number as CZPTT
+33015,Adamov,1,,3,track,273,0.956,confident,
+33015,Adamov,4,,1,track,30,0.967,confident,
+33015,Adamov,3,,4,track,10,0.700,confident,
+73005,Aš,6,,2,track,254,0.996,confident,
+73005,Aš,1,,1,track,140,1.000,confident,same number as CZPTT
+73005,Aš,1a,,1,track,8,1.000,too_few,
+73005,Aš,8,,2,track,4,1.000,too_few,
+54361,Bakov nad Jizerou,3,,4,track,264,0.981,confident,
+54361,Bakov nad Jizerou,1,,3,track,34,0.794,review,another CZPTT track maps to the same board track
+54361,Bakov nad Jizerou,2,,3,track,11,0.909,review,another CZPTT track maps to the same board track
+54361,Bakov nad Jizerou,,,3,track,44,,stub,board value with no confident CZPTT track
+54361,Bakov nad Jizerou,,,2,track,7,,stub,board value with no confident CZPTT track
+54361,Bakov nad Jizerou,,,5,track,3,,stub,board value with no confident CZPTT track
+73792,Bavorov,1,,2,track,22,1.000,confident,
+73792,Bavorov,3,,3,track,17,1.000,confident,same number as CZPTT
+56209,Benešov nad Ploučnicí,2,2,3,platform+track,219,0.895,confident,
+56209,Benešov nad Ploučnicí,3,1,1,platform+track,144,0.993,confident,
+56209,Benešov nad Ploučnicí,1,2,2,platform+track,100,0.880,confident,
+56209,Benešov nad Ploučnicí,1a,2,2,platform+track,16,0.875,confident,
+55106,Benešov u Prahy,6,,2,track,451,0.907,confident,
+55106,Benešov u Prahy,1,,4,track,347,0.980,confident,
+55106,Benešov u Prahy,2,,3,track,324,1.000,confident,
+55106,Benešov u Prahy,8b,,1,track,270,0.981,confident,
+55106,Benešov u Prahy,5c,,5,track,222,0.869,confident,
+55106,Benešov u Prahy,8,,1,track,60,0.583,review,
+55106,Benešov u Prahy,5,,5,track,43,0.860,confident,same number as CZPTT
+73074,Beroun,1,,6,track,333,0.973,confident,
+73074,Beroun,0a,,5,track,248,0.851,confident,
+73074,Beroun,2,,4,track,218,0.950,confident,
+73074,Beroun,8,,2,track,213,0.803,confident,
+73074,Beroun,6,,3,track,191,0.817,confident,
+73074,Beroun,10,,1,track,171,0.801,confident,
+73074,Beroun,3,,7,track,136,0.868,confident,
+73074,Beroun,6a,,3,track,107,0.841,confident,
+73074,Beroun,4,,3,track,5,1.000,too_few,
+76084,Beroun-Závodí,3,2,3,platform+track,207,0.908,confident,same number as CZPTT
+76084,Beroun-Závodí,1,2,3,platform+track,95,0.663,review,
+76084,Beroun-Závodí,,1,,platform+track,100,,stub,board value with no confident CZPTT track
+76084,Beroun-Závodí,,2,2,platform+track,45,,stub,board value with no confident CZPTT track
+76084,Beroun-Závodí,,1,2,platform+track,7,,stub,board value with no confident CZPTT track
+56889,Bezděz,1,,1,track,166,1.000,confident,same number as CZPTT
+74505,Bečov nad Teplou,2,,3,track,192,0.604,review,
+74505,Bečov nad Teplou,5,,1,track,118,0.441,unclear,
+74505,Bečov nad Teplou,1a,,3,track,8,0.875,too_few,
+74505,Bečov nad Teplou,,,3,track,207,,stub,board value with no confident CZPTT track
+74505,Bečov nad Teplou,,,2,track,97,,stub,board value with no confident CZPTT track
+74505,Bečov nad Teplou,,,1,track,52,,stub,board value with no confident CZPTT track
+33095,Blansko,1,,3,track,447,0.971,confident,
+33095,Blansko,4,,1,track,403,0.970,confident,
+33095,Blansko,2,,2,track,86,0.605,review,same number as CZPTT
+33095,Blansko,5a,,4,track,17,0.529,review,
+33095,Blansko,,,2,track,56,,stub,board value with no confident CZPTT track
+33095,Blansko,,,4,track,25,,stub,board value with no confident CZPTT track
+33115,Blansko město,2a,,2,track,505,1.000,confident,
+33115,Blansko město,1a,,1,track,275,1.000,confident,
+75186,Blatno u Jesenice,1,,4,track,102,0.451,unclear,
+75186,Blatno u Jesenice,3,,2,track,52,0.365,unclear,
+75186,Blatno u Jesenice,2,,2,track,13,0.385,unclear,same number as CZPTT
+75186,Blatno u Jesenice,,,3,track,75,,stub,board value with no confident CZPTT track
+75186,Blatno u Jesenice,,,4,track,57,,stub,board value with no confident CZPTT track
+75186,Blatno u Jesenice,,,2,track,34,,stub,board value with no confident CZPTT track
+75186,Blatno u Jesenice,,,5,track,19,,stub,board value with no confident CZPTT track
+74722,Blatná,2,,3,track,185,0.551,review,
+74722,Blatná,4,,4,track,56,1.000,confident,same number as CZPTT
+74722,Blatná,1,,2,track,42,1.000,confident,
+74722,Blatná,,,3,track,102,,stub,board value with no confident CZPTT track
+33125,Blažovice,2,,4,track,128,0.898,confident,
+33125,Blažovice,1,,5,track,105,0.990,confident,
+33125,Blažovice,,,3,track,13,,stub,board value with no confident CZPTT track
+73955,Blovice,1,,2,track,257,0.988,confident,
+73955,Blovice,2,,1,track,128,0.898,confident,
+33042,Bludov,1,2,3,platform+track,178,0.921,confident,
+33042,Bludov,3,2,2,platform+track,91,0.615,review,
+33042,Bludov,5c,1,1,platform+track,57,0.877,confident,
+33042,Bludov,5,1,1,platform+track,36,0.917,confident,
+33042,Bludov,3a,2,2,platform+track,23,0.435,unclear,
+33042,Bludov,,2,2,platform+track,86,,stub,board value with no confident CZPTT track
+33072,Bohdíkov,1,2,,platform,131,0.969,confident,
+33072,Bohdíkov,2,1,,platform,27,0.630,review,
+33072,Bohdíkov,,1,,platform,21,,stub,board value with no confident CZPTT track
+34124,Bohumín,1,3,1,platform+track,522,0.931,confident,same number as CZPTT
+34124,Bohumín,2,2,2,platform+track,403,0.953,confident,same number as CZPTT; platform read from the equal track number
+34124,Bohumín,3,3,3,platform+track,245,0.763,confident,same number as CZPTT; platform read from the equal track number
+34124,Bohumín,4,2,4,platform+track,239,0.724,confident,same number as CZPTT
+34124,Bohumín,5,4,5,platform+track,134,0.746,confident,same number as CZPTT
+34124,Bohumín,6a,1,6,platform+track,131,0.908,confident,
+34124,Bohumín,8,1A,8,platform+track,106,0.991,confident,same number as CZPTT
+34124,Bohumín,9a,4,9,platform+track,43,0.651,review,
+34124,Bohumín,9,4,9,platform+track,18,0.889,confident,same number as CZPTT
+34124,Bohumín,,4,3,platform+track,10,,stub,board value with no confident CZPTT track
+34124,Bohumín,,3,2,platform+track,5,,stub,board value with no confident CZPTT track
+33145,Bohuslavice nad Vláří,1,,3,track,10,1.000,confident,
+33092,Bohuňovice,1,,2,track,13,1.000,confident,
+33092,Bohuňovice,3,,1,track,10,1.000,confident,
+55909,Bohušovice nad Ohří,1,3,,platform,137,1.000,confident,
+33185,Bojkovice,3,2,3,platform+track,208,0.663,review,same number as CZPTT
+33185,Bojkovice,1,2,3,platform+track,114,0.746,confident,
+33185,Bojkovice,,2,2,platform+track,57,,stub,board value with no confident CZPTT track
+33185,Bojkovice,,1,1,platform+track,42,,stub,board value with no confident CZPTT track
+74162,Borovany,2,,1,track,63,0.683,review,
+74162,Borovany,1,,2,track,38,0.842,confident,
+74162,Borovany,,,1,track,49,,stub,board value with no confident CZPTT track
+55073,Borová u Poličky,1,,2,track,104,0.808,confident,
+55073,Borová u Poličky,2,,2,track,6,1.000,too_few,same number as CZPTT
+55073,Borová u Poličky,,,3,track,20,,stub,board value with no confident CZPTT track
+76092,Boršov nad Vltavou,1,,2,track,32,0.969,confident,
+76092,Boršov nad Vltavou,3,,2,track,32,0.562,review,
+76092,Boršov nad Vltavou,,,3,track,15,,stub,board value with no confident CZPTT track
+33215,Boří les,1,,2,track,16,0.875,confident,
+54646,Brandýs nad Labem,5,,3,track,169,0.580,review,
+54646,Brandýs nad Labem,1,,1,track,100,0.930,confident,same number as CZPTT
+54646,Brandýs nad Labem,,,3,track,105,,stub,board value with no confident CZPTT track
+53843,Brandýs nad Orlicí,2b,,1,track,132,1.000,confident,
+53843,Brandýs nad Orlicí,1b,,2,track,38,1.000,confident,
+54546,Brandýsek,1,,2,track,44,0.886,confident,
+54546,Brandýsek,2,,1,track,15,0.533,review,
+54546,Brandýsek,,,1,track,16,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,1,2,1,platform+track,1128,0.565,review,same number as CZPTT
+33295,Brno hlavní nádraží,2,2,2,platform+track,867,0.606,review,same number as CZPTT; platform read from the equal track number
+33295,Brno hlavní nádraží,8,4,8,platform+track,783,0.549,review,same number as CZPTT
+33295,Brno hlavní nádraží,3,1,3,platform+track,725,0.661,review,same number as CZPTT
+33295,Brno hlavní nádraží,4,3,4,platform+track,404,0.485,unclear,same number as CZPTT
+33295,Brno hlavní nádraží,6,3,6,platform+track,352,0.520,review,same number as CZPTT
+33295,Brno hlavní nádraží,11,6,11,platform+track,281,0.769,confident,same number as CZPTT
+33295,Brno hlavní nádraží,13,6,13,platform+track,274,0.861,confident,same number as CZPTT
+33295,Brno hlavní nádraží,9,5,9,platform+track,180,0.789,confident,same number as CZPTT
+33295,Brno hlavní nádraží,5,5,5,platform+track,121,0.975,confident,same number as CZPTT; platform read from the equal track number
+33295,Brno hlavní nádraží,701,1,701,platform+track,92,0.761,confident,same number as CZPTT
+33295,Brno hlavní nádraží,1h,1,3,platform+track,2,1.000,too_few,
+33295,Brno hlavní nádraží,,1,3,platform+track,948,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,2,1,platform+track,905,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,2,2,platform+track,804,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,4,8,platform+track,677,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,3,4,platform+track,517,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,3,6,platform+track,505,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,1,2,platform+track,12,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,4,2,platform+track,12,,stub,board value with no confident CZPTT track
+33295,Brno hlavní nádraží,,3,2,platform+track,9,,stub,board value with no confident CZPTT track
+34075,Brno-Chrlice,1,,2,track,330,0.982,confident,
+34075,Brno-Chrlice,3,,1,track,8,1.000,too_few,
+34075,Brno-Chrlice,,,1,track,14,,stub,board value with no confident CZPTT track
+33305,Brno-Horní Heršpice,3,,3,track,149,0.812,confident,same number as CZPTT
+33305,Brno-Horní Heršpice,1,,4,track,52,0.904,confident,
+33305,Brno-Horní Heršpice,2,,5,track,9,1.000,too_few,
+33305,Brno-Horní Heršpice,5,,2,track,8,0.875,too_few,
+33305,Brno-Horní Heršpice,,,2,track,16,,stub,board value with no confident CZPTT track
+33305,Brno-Horní Heršpice,,,5,track,13,,stub,board value with no confident CZPTT track
+33315,Brno-Královo Pole,2,,4,track,838,1.000,confident,
+33315,Brno-Královo Pole,1,,3,track,757,0.974,confident,
+33315,Brno-Královo Pole,7,,1,track,220,0.986,confident,
+33315,Brno-Královo Pole,4,,5,track,16,0.875,confident,
+33315,Brno-Královo Pole,,,2,track,22,,stub,board value with no confident CZPTT track
+33395,Brno-Židenice,2,2,2,platform+track,740,1.000,confident,same number as CZPTT; platform read from the equal track number
+33395,Brno-Židenice,1a,3,1a,platform+track,357,1.000,confident,same number as CZPTT
+33395,Brno-Židenice,2b,2,2a,platform+track,343,1.000,confident,
+33395,Brno-Židenice,1,3,1,platform+track,207,0.995,confident,same number as CZPTT
+33395,Brno-Židenice,6,3,1a,platform+track,4,0.500,too_few,
+33395,Brno-Židenice,,1,,platform+track,173,,stub,board value with no confident CZPTT track
+74935,Brod nad Tichou,1,,1,track,48,1.000,confident,same number as CZPTT
+33142,Brodek u Přerova,1,3,1,platform+track,201,0.965,confident,same number as CZPTT
+33142,Brodek u Přerova,,2,,platform+track,102,,stub,board value with no confident CZPTT track
+33142,Brodek u Přerova,,1,,platform+track,22,,stub,board value with no confident CZPTT track
+33142,Brodek u Přerova,,3,3,platform+track,7,,stub,board value with no confident CZPTT track
+33505,Bučovice,2,,3,track,200,0.990,confident,
+33505,Bučovice,1,,4,track,136,1.000,confident,
+33535,Bylnice,1,2,3,platform+track,139,0.504,review,
+33535,Bylnice,4a,1,1,platform+track,125,0.880,confident,platform read from the equal track number
+33535,Bylnice,2,2,3,platform+track,8,0.875,too_few,
+33535,Bylnice,,2,3,platform+track,81,,stub,board value with no confident CZPTT track
+33535,Bylnice,,2,2a,platform+track,70,,stub,board value with no confident CZPTT track
+33535,Bylnice,,2,2,platform+track,5,,stub,board value with no confident CZPTT track
+33104,Bystřice,4,1,4,platform+track,346,1.000,confident,same number as CZPTT
+33104,Bystřice,1,2,1,platform+track,248,1.000,confident,same number as CZPTT
+33104,Bystřice,3,2,3,platform+track,48,0.917,confident,same number as CZPTT
+33585,Bystřice pod Hostýnem,1,,3,track,386,0.943,confident,
+33585,Bystřice pod Hostýnem,2,,2,track,182,0.929,confident,same number as CZPTT
+33585,Bystřice pod Hostýnem,3,,3,track,18,0.667,review,same number as CZPTT
+33585,Bystřice pod Hostýnem,,,4,track,14,,stub,board value with no confident CZPTT track
+33852,Bystřička,1,,1,track,101,0.960,confident,same number as CZPTT
+33852,Bystřička,2,,2,track,68,1.000,confident,same number as CZPTT
+54551,Byšice,1,,2,track,67,1.000,confident,
+54551,Byšice,3,,1,track,4,1.000,too_few,
+54551,Byšice,,,1,track,6,,stub,board value with no confident CZPTT track
+33615,Bzenec,6,,2,track,402,1.000,confident,
+33615,Bzenec,2,,4,track,261,1.000,confident,
+33615,Bzenec,1,,5,track,248,1.000,confident,
+36175,Bzenec přívoz,1,,2,track,1,1.000,too_few,
+54819,Bílina,2,2,,platform,651,0.963,confident,
+54819,Bílina,1,1,,platform,631,0.892,confident,
+54819,Bílina,5,1,,platform,20,0.900,confident,
+54819,Bílina,6,1,,platform,15,1.000,confident,
+56730,Bílá Třemešná,1,,2,track,96,1.000,confident,
+56898,Bělá pod Bezdězem,1,,2,track,94,1.000,confident,
+56898,Bělá pod Bezdězem,3,,3,track,39,1.000,confident,same number as CZPTT
+33425,Břeclav,1,2,1,platform+track,492,0.933,confident,same number as CZPTT
+33425,Břeclav,5,2,5,platform+track,306,0.765,confident,same number as CZPTT
+33425,Břeclav,2,3,2,platform+track,268,0.933,confident,same number as CZPTT
+33425,Břeclav,8,3,8,platform+track,258,0.903,confident,same number as CZPTT
+33425,Břeclav,7c,1B,7C,platform+track,229,0.917,confident,same number as CZPTT
+33425,Břeclav,7,1,7,platform+track,212,0.797,confident,same number as CZPTT
+33425,Břeclav,9a,1A,9A,platform+track,202,0.886,confident,same number as CZPTT
+33425,Břeclav,10,4,10,platform+track,156,0.788,confident,same number as CZPTT
+33425,Břeclav,14b,4,14,platform+track,81,0.840,confident,
+33425,Břeclav,10b,4,10,platform+track,17,1.000,confident,
+33425,Břeclav,11,1B,11,platform+track,17,0.882,confident,same number as CZPTT
+33425,Břeclav,4,3,4,platform+track,14,0.929,confident,same number as CZPTT
+33425,Břeclav,14,4,14,platform+track,9,0.556,too_few,same number as CZPTT
+33425,Břeclav,11a,1A,11A,platform+track,6,0.667,too_few,same number as CZPTT
+33425,Břeclav,,1A,11A,platform+track,27,,stub,board value with no confident CZPTT track
+76934,Březnice,2,,1,track,106,0.972,review,another CZPTT track maps to the same board track
+76934,Březnice,1,,2,track,86,0.930,confident,
+76934,Březnice,4,,1,track,34,0.882,review,another CZPTT track maps to the same board track
+76934,Březnice,3,,3,track,5,0.800,too_few,same number as CZPTT
+76934,Březnice,,,1,track,135,,stub,board value with no confident CZPTT track
+76934,Březnice,,,3,track,10,,stub,board value with no confident CZPTT track
+33437,Březová nad Svitavou,1,,3,track,51,0.922,confident,
+33437,Březová nad Svitavou,2,,2,track,33,0.970,confident,same number as CZPTT
+33437,Březová nad Svitavou,4,,1,track,8,0.875,too_few,
+33437,Březová nad Svitavou,,,1,track,11,,stub,board value with no confident CZPTT track
+55253,Cerekvice nad Loučnou,3,,2,track,10,0.800,confident,
+75035,Cheb,3,,4,track,225,0.978,confident,
+75035,Cheb,2,,5,track,164,0.878,confident,
+75035,Cheb,6,,8,track,164,0.811,confident,
+75035,Cheb,11,,1,track,163,0.945,confident,
+75035,Cheb,7a,,2,track,96,0.948,confident,
+75035,Cheb,7b,,2,track,86,0.884,confident,
+75035,Cheb,5,,3,track,72,0.694,review,
+75035,Cheb,4b,,7,track,26,0.962,confident,
+75035,Cheb,,,3,track,83,,stub,board value with no confident CZPTT track
+53050,Chlumec nad Cidlinou,4,,5,track,158,0.475,unclear,
+53050,Chlumec nad Cidlinou,3,,2,track,152,0.868,confident,
+53050,Chlumec nad Cidlinou,1,,3,track,131,0.977,confident,
+53050,Chlumec nad Cidlinou,5,,1,track,121,0.587,review,
+53050,Chlumec nad Cidlinou,2,,4,track,94,0.638,review,
+53050,Chlumec nad Cidlinou,,,1,track,147,,stub,board value with no confident CZPTT track
+53050,Chlumec nad Cidlinou,,,5,track,121,,stub,board value with no confident CZPTT track
+53050,Chlumec nad Cidlinou,,,4,track,87,,stub,board value with no confident CZPTT track
+75335,Chlumčany u Dobřan,1a,,1,track,332,1.000,confident,
+75335,Chlumčany u Dobřan,3c,,2,track,61,1.000,confident,
+53813,Choceň,5a,1a,5a,platform+track,194,0.943,confident,same number as CZPTT
+53813,Choceň,8,3,8,platform+track,157,0.522,review,same number as CZPTT
+53813,Choceň,10,3,10,platform+track,133,0.526,review,same number as CZPTT
+53813,Choceň,1,1,1,platform+track,92,0.913,confident,same number as CZPTT; platform read from the equal track number
+53813,Choceň,2,2,2,platform+track,87,0.874,confident,same number as CZPTT; platform read from the equal track number
+53813,Choceň,4,2,4,platform+track,60,0.783,confident,same number as CZPTT
+53813,Choceň,3,1,3,platform+track,18,1.000,confident,same number as CZPTT
+53813,Choceň,,3,,platform+track,197,,stub,board value with no confident CZPTT track
+53813,Choceň,,2,,platform+track,166,,stub,board value with no confident CZPTT track
+53813,Choceň,,1,,platform+track,144,,stub,board value with no confident CZPTT track
+53813,Choceň,,3,8,platform+track,130,,stub,board value with no confident CZPTT track
+53813,Choceň,,1a,,platform+track,129,,stub,board value with no confident CZPTT track
+53813,Choceň,,3,10,platform+track,88,,stub,board value with no confident CZPTT track
+53813,Choceň,,3,10Z,platform+track,24,,stub,board value with no confident CZPTT track
+53813,Choceň,,1a,7a,platform+track,6,,stub,board value with no confident CZPTT track
+53813,Choceň,,3,8Z,platform+track,3,,stub,board value with no confident CZPTT track
+74055,Chodov,1,2,3,platform+track,383,0.875,confident,
+74055,Chodov,4,1,1,platform+track,120,0.967,confident,platform read from the equal track number
+74055,Chodov,,2,2,platform+track,51,,stub,board value with no confident CZPTT track
+74955,Chodová Planá,1,,1,track,56,0.982,confident,same number as CZPTT
+55276,Chotoviny,2,,1,track,168,0.958,confident,
+55276,Chotoviny,3,,3,track,63,0.984,confident,same number as CZPTT
+55276,Chotoviny,1,,2,track,52,0.808,confident,
+73492,Chotýčany,2,,2,track,57,0.526,review,same number as CZPTT
+73492,Chotýčany,4,,2,track,9,0.556,too_few,
+73492,Chotýčany,1,,3,track,7,1.000,too_few,
+73492,Chotýčany,,,3,track,38,,stub,board value with no confident CZPTT track
+73492,Chotýčany,,,2,track,35,,stub,board value with no confident CZPTT track
+54923,Chotěboř,1,,2,track,288,1.000,confident,
+54923,Chotěboř,5,,1,track,288,0.938,confident,
+54481,Chotětov,1,,3,track,54,1.000,confident,
+54481,Chotětov,3,,3,track,17,0.588,review,same number as CZPTT
+54481,Chotětov,,,2,track,13,,stub,board value with no confident CZPTT track
+54693,Chrast u Chrudimi,2,,3,track,145,0.607,review,
+54693,Chrast u Chrudimi,1,,4,track,140,0.679,review,
+54693,Chrast u Chrudimi,,,4,track,152,,stub,board value with no confident CZPTT track
+54693,Chrast u Chrudimi,,,3,track,133,,stub,board value with no confident CZPTT track
+57552,Chrastava,1,,1,track,122,0.648,review,same number as CZPTT
+57552,Chrastava,3,,1,track,98,0.653,review,
+57552,Chrastava,,,1,track,276,,stub,board value with no confident CZPTT track
+57552,Chrastava,,,2,track,113,,stub,board value with no confident CZPTT track
+73862,Chroboly,2,,3,track,38,1.000,confident,
+54653,Chrudim,1,2,3,platform+track,126,0.841,confident,
+54653,Chrudim,4,,1,platform+track,79,0.937,confident,board shows no fixed platform for this track
+54653,Chrudim,2,2,2,platform+track,68,0.515,review,same number as CZPTT
+54653,Chrudim,2a,2,3,platform+track,5,0.600,too_few,
+54653,Chrudim,,2,,platform+track,363,,stub,board value with no confident CZPTT track
+54653,Chrudim,,2,2,platform+track,55,,stub,board value with no confident CZPTT track
+54653,Chrudim,,1,,platform+track,54,,stub,board value with no confident CZPTT track
+54653,Chrudim,,1,1,platform+track,53,,stub,board value with no confident CZPTT track
+54653,Chrudim,,2,1,platform+track,21,,stub,board value with no confident CZPTT track
+74322,Chýnov,1,,2,track,2,1.000,too_few,
+74322,Chýnov,2,,3,track,2,1.000,too_few,
+74322,Chýnov,,,2,track,49,,stub,board value with no confident CZPTT track
+56749,Chřibská,3a,,1,track,67,0.925,confident,
+56749,Chřibská,1a,,2,track,43,1.000,confident,
+75905,Citice,2,,1,track,76,1.000,confident,
+75905,Citice,1,,2,track,36,1.000,confident,
+73445,Dalovice,1,,5,track,38,0.895,confident,
+73445,Dalovice,4,,3,track,29,1.000,confident,
+73445,Dalovice,,,4,track,31,,stub,board value with no confident CZPTT track
+55696,Davle,1,,2,track,41,0.732,confident,
+55696,Davle,3,,1,track,4,0.500,too_few,
+55696,Davle,,,1,track,13,,stub,board value with no confident CZPTT track
+53923,Dlouhá Třebová,2,1,2,platform+track,48,1.000,confident,same number as CZPTT
+53923,Dlouhá Třebová,1,2,1,platform+track,10,1.000,confident,same number as CZPTT
+53923,Dlouhá Třebová,,1,,platform+track,78,,stub,board value with no confident CZPTT track
+53923,Dlouhá Třebová,,2,,platform+track,63,,stub,board value with no confident CZPTT track
+33655,Dobronín,1,,4,track,104,0.981,confident,
+33655,Dobronín,2,,2,track,8,0.375,too_few,same number as CZPTT
+33655,Dobronín,4,,2,track,8,1.000,too_few,
+33655,Dobronín,,,2,track,17,,stub,board value with no confident CZPTT track
+33655,Dobronín,,,3,track,3,,stub,board value with no confident CZPTT track
+56191,Dobrovice,2,,1,track,26,0.615,review,
+56191,Dobrovice,1,,2,track,14,1.000,confident,
+56191,Dobrovice,,,1,track,16,,stub,board value with no confident CZPTT track
+75325,Dobřany,1,,2,track,144,0.972,confident,
+75325,Dobřany,,,1,track,4,,stub,board value with no confident CZPTT track
+53226,Dobřichovice,1,3,3,platform+track,434,0.993,confident,platform read from the equal track number
+53226,Dobřichovice,2,2,4,platform+track,428,0.995,confident,
+53226,Dobřichovice,,2,2,platform+track,3,,stub,board value with no confident CZPTT track
+56859,Doksy,1,,2,track,82,0.951,confident,
+56859,Doksy,3,,1,track,14,0.643,review,
+56859,Doksy,,,1,track,14,,stub,board value with no confident CZPTT track
+53460,Dolní Lipka,3,,2,track,136,0.971,confident,
+53460,Dolní Lipka,1,,3,track,42,1.000,confident,
+53460,Dolní Lipka,,,1,track,4,,stub,board value with no confident CZPTT track
+74985,Dolní Žandov,1,,1,track,152,0.967,confident,same number as CZPTT
+74985,Dolní Žandov,3,,3,track,60,1.000,confident,same number as CZPTT
+73515,Domažlice,1,,3,track,172,0.878,confident,
+73515,Domažlice,2,,2,track,121,0.587,review,same number as CZPTT
+73515,Domažlice,6,,1,track,96,0.969,confident,
+73515,Domažlice,4,,2,track,62,0.581,review,
+73515,Domažlice,3,,4,track,5,1.000,too_few,
+73515,Domažlice,,,2,track,139,,stub,board value with no confident CZPTT track
+73515,Domažlice,,,4,track,13,,stub,board value with no confident CZPTT track
+53260,Doudleby nad Orlicí,1,,5,track,182,0.846,confident,
+53260,Doudleby nad Orlicí,2,,4,track,120,0.775,confident,
+53260,Doudleby nad Orlicí,4,,3,track,9,0.556,too_few,
+53260,Doudleby nad Orlicí,,,3,track,17,,stub,board value with no confident CZPTT track
+53260,Doudleby nad Orlicí,,,6,track,9,,stub,board value with no confident CZPTT track
+33472,Drahotuše,2,2,3,platform+track,61,0.918,confident,
+33472,Drahotuše,1,2,2,platform+track,32,0.969,confident,platform read from the equal track number
+33472,Drahotuše,4,2,4,platform+track,8,1.000,too_few,same number as CZPTT
+33472,Drahotuše,,2,4,platform+track,12,,stub,board value with no confident CZPTT track
+56740,Dvůr Králové nad Labem,2,,1,track,151,0.974,confident,
+56740,Dvůr Králové nad Labem,1,,2,track,133,1.000,confident,
+73332,Dívčice,2,,3,track,124,0.855,confident,
+73332,Dívčice,1,,2,track,120,0.867,confident,
+73332,Dívčice,1b,,2,track,2,1.000,too_few,
+73332,Dívčice,,,1,track,20,,stub,board value with no confident CZPTT track
+33264,Děhylov,1,,2,track,236,0.932,confident,
+33264,Děhylov,2,,1,track,66,0.864,confident,
+33274,Dětmarovice,1,,2,track,188,0.995,confident,
+33274,Dětmarovice,2,,3,track,182,0.995,confident,
+33322,Dětřichov nad Bystřicí,1,,3,track,54,1.000,confident,
+55659,Děčín hlavní nádraží,3,1,1,platform+track,229,0.904,confident,platform read from the equal track number
+55659,Děčín hlavní nádraží,12,4,8,platform+track,156,0.724,confident,
+55659,Děčín hlavní nádraží,4,3,4,platform+track,142,0.859,confident,same number as CZPTT
+55659,Děčín hlavní nádraží,6a,3,5,platform+track,106,0.802,confident,
+55659,Děčín hlavní nádraží,1,,2,platform+track,68,0.603,review,board shows no fixed platform for this track
+55659,Děčín hlavní nádraží,2,2,3,platform+track,64,0.422,unclear,
+55659,Děčín hlavní nádraží,6,3,5,platform+track,18,0.778,confident,
+55659,Děčín hlavní nádraží,3a,,2,platform+track,8,0.625,too_few,board shows no fixed platform for this track
+55659,Děčín hlavní nádraží,,2,,platform+track,204,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,3,,platform+track,179,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,1,,platform+track,140,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,2,2,platform+track,114,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,4,,platform+track,94,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,2,3,platform+track,82,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,1,2,platform+track,11,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,2,1,platform+track,10,,stub,board value with no confident CZPTT track
+55659,Děčín hlavní nádraží,,3,2,platform+track,9,,stub,board value with no confident CZPTT track
+55689,Děčín východ,105,,3,track,212,0.962,confident,
+55689,Děčín východ,103,,2,track,10,0.600,review,
+55689,Děčín východ,,,2,track,14,,stub,board value with no confident CZPTT track
+55609,Děčín-Prostřední Žleb,7,,1,track,10,1.000,confident,
+73225,Ejpovice,1,1,1,platform+track,175,0.989,confident,same number as CZPTT; platform read from the equal track number
+73225,Ejpovice,4,2,4,platform+track,124,1.000,confident,same number as CZPTT
+73225,Ejpovice,2,2,2,platform+track,72,0.986,confident,same number as CZPTT; platform read from the equal track number
+74005,Františkovy Lázně,1,,1,track,107,0.533,review,same number as CZPTT
+74005,Františkovy Lázně,3,,1,track,78,0.679,review,
+74005,Františkovy Lázně,,,1,track,237,,stub,board value with no confident CZPTT track
+74005,Františkovy Lázně,,,2,track,108,,stub,board value with no confident CZPTT track
+74005,Františkovy Lázně,,,3,track,16,,stub,board value with no confident CZPTT track
+33334,Frenštát pod Radhoštěm,1,,3,track,494,0.937,confident,
+33334,Frenštát pod Radhoštěm,2,,2,track,151,0.642,review,same number as CZPTT
+33334,Frenštát pod Radhoštěm,3,,4,track,33,0.758,confident,
+33334,Frenštát pod Radhoštěm,5,,5,track,2,1.000,too_few,same number as CZPTT
+33334,Frenštát pod Radhoštěm,,,2,track,149,,stub,board value with no confident CZPTT track
+33334,Frenštát pod Radhoštěm,,,5,track,5,,stub,board value with no confident CZPTT track
+33344,Frýdek-Místek,2,2,3,platform+track,444,0.995,confident,
+33344,Frýdek-Místek,3,2,2,platform+track,427,1.000,confident,platform read from the equal track number
+33344,Frýdek-Místek,5,1,1,platform+track,360,0.989,confident,platform read from the equal track number
+33354,Frýdlant nad Ostravicí,1,1,1,platform+track,488,1.000,confident,same number as CZPTT; platform read from the equal track number
+33354,Frýdlant nad Ostravicí,3a,1,3a,platform+track,220,0.795,confident,same number as CZPTT
+33354,Frýdlant nad Ostravicí,3,1,3,platform+track,189,0.841,confident,same number as CZPTT
+33354,Frýdlant nad Ostravicí,4,2,4,platform+track,184,1.000,confident,same number as CZPTT
+33354,Frýdlant nad Ostravicí,2,2,2,platform+track,82,1.000,confident,same number as CZPTT; platform read from the equal track number
+54652,Frýdlant v Čechách,4,1,,platform,350,0.960,confident,
+54652,Frýdlant v Čechách,2,2,,platform,52,0.654,review,
+54652,Frýdlant v Čechách,1,3,,platform,28,0.393,unclear,
+54652,Frýdlant v Čechách,,2,,platform,55,,stub,board value with no confident CZPTT track
+54652,Frýdlant v Čechách,,3,,platform,25,,stub,board value with no confident CZPTT track
+54083,Golčův Jeníkov,1,,3,track,82,1.000,confident,
+54083,Golčův Jeníkov,,,4,track,82,,stub,board value with no confident CZPTT track
+33482,Grygov,1,3,1,platform+track,202,0.990,confident,same number as CZPTT
+33482,Grygov,2,3,1,platform+track,5,0.600,too_few,
+33482,Grygov,,2,,platform+track,137,,stub,board value with no confident CZPTT track
+33482,Grygov,,1,,platform+track,6,,stub,board value with no confident CZPTT track
+33482,Grygov,,3,3,platform+track,4,,stub,board value with no confident CZPTT track
+76985,Hamry-Hojsova Stráž,1,,1,track,31,1.000,confident,same number as CZPTT
+33542,Hanušovice,1b,2,1b,platform+track,196,0.730,confident,same number as CZPTT
+33542,Hanušovice,1,1,3,platform+track,161,0.329,unclear,
+33542,Hanušovice,4b,2,4b,platform+track,137,0.942,confident,same number as CZPTT
+33542,Hanušovice,3,1,3,platform+track,134,0.985,confident,same number as CZPTT
+33542,Hanušovice,4,2,4,platform+track,96,0.698,review,same number as CZPTT
+33542,Hanušovice,,2,4,platform+track,100,,stub,board value with no confident CZPTT track
+33542,Hanušovice,,2,1,platform+track,62,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,1,,1,platform+track,204,0.922,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+54213,Havlíčkův Brod,8,,1,platform+track,199,0.965,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+54213,Havlíčkův Brod,7,4,7,platform+track,158,0.943,confident,same number as CZPTT
+54213,Havlíčkův Brod,2,,2,platform+track,125,0.896,confident,same number as CZPTT; board shows no fixed platform for this track
+54213,Havlíčkův Brod,5,4,5,platform+track,118,0.847,confident,same number as CZPTT
+54213,Havlíčkův Brod,3,,3,platform+track,103,0.738,confident,same number as CZPTT; board shows no fixed platform for this track
+54213,Havlíčkův Brod,6,1,6,platform+track,73,0.849,confident,same number as CZPTT
+54213,Havlíčkův Brod,4,2,4,platform+track,45,0.644,review,same number as CZPTT
+54213,Havlíčkův Brod,12,,3,platform+track,8,0.875,too_few,board shows no fixed platform for this track
+54213,Havlíčkův Brod,,3,1,platform+track,213,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,5,1,platform+track,192,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,3,,platform+track,161,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,4,,platform+track,154,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,2,,platform+track,126,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,2,2,platform+track,95,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,5,,platform+track,90,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,3,3,platform+track,61,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,1,,platform+track,60,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,2,4,platform+track,59,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,3,2,platform+track,12,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,2,3,platform+track,8,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,5,3,platform+track,8,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,4,3,platform+track,6,,stub,board value with no confident CZPTT track
+54213,Havlíčkův Brod,,5,2,platform+track,5,,stub,board value with no confident CZPTT track
+33454,Havířov,1,,2,track,576,0.970,confident,
+33454,Havířov,2,,3,track,177,0.960,confident,
+33454,Havířov,6,,4,track,22,0.955,confident,
+33461,Havířov střed,101,1,,platform,329,0.997,confident,
+33461,Havířov střed,102,2,,platform,162,1.000,confident,
+73595,Hazlov,1,,1,track,100,0.950,review,same number as CZPTT; another CZPTT track maps to the same board track
+73595,Hazlov,2,,1,track,12,0.833,review,another CZPTT track maps to the same board track
+73595,Hazlov,,,1,track,184,,stub,board value with no confident CZPTT track
+73595,Hazlov,,,2,track,53,,stub,board value with no confident CZPTT track
+55713,Heřmanův Městec,1,,2,track,19,0.947,confident,
+54853,Hlinsko v Čechách,1,2,2,platform+track,271,0.967,confident,platform read from the equal track number
+54853,Hlinsko v Čechách,2a,,1,platform+track,164,0.927,confident,board shows no fixed platform for this track
+54853,Hlinsko v Čechách,2,,1,platform+track,34,0.912,confident,board shows no fixed platform for this track
+54853,Hlinsko v Čechách,,1a,1,platform+track,152,,stub,board value with no confident CZPTT track
+54853,Hlinsko v Čechách,,1,1,platform+track,40,,stub,board value with no confident CZPTT track
+54853,Hlinsko v Čechách,,1a,2,platform+track,13,,stub,board value with no confident CZPTT track
+54853,Hlinsko v Čechách,,1,2,platform+track,3,,stub,board value with no confident CZPTT track
+73302,Hluboká nad Vltavou,1,,2,track,46,0.891,confident,
+73302,Hluboká nad Vltavou,2,,1,track,46,0.913,confident,
+73302,Hluboká nad Vltavou,3,,1,track,2,1.000,too_few,
+73482,Hluboká nad Vltavou-Zámostí,1,,3,track,53,0.962,confident,
+73482,Hluboká nad Vltavou-Zámostí,3,,1,track,8,0.500,too_few,
+73482,Hluboká nad Vltavou-Zámostí,,,1,track,6,,stub,board value with no confident CZPTT track
+33602,Hlubočky-Mariánské Údolí,1,,2,track,317,1.000,confident,
+33602,Hlubočky-Mariánské Údolí,3,,3,track,14,0.857,confident,same number as CZPTT
+33514,Hnojník,2,,2,track,360,1.000,confident,same number as CZPTT
+33514,Hnojník,1,,1,track,314,0.994,confident,same number as CZPTT
+33845,Hodonín,2,3,2,platform+track,169,0.994,confident,same number as CZPTT
+33845,Hodonín,3a,3,8,platform+track,64,0.656,review,
+33845,Hodonín,5b,3,6,platform+track,59,0.797,review,another CZPTT track maps to the same board track
+33845,Hodonín,6b,3,6,platform+track,36,0.750,review,another CZPTT track maps to the same board track
+33845,Hodonín,1,3,2,platform+track,15,0.667,review,
+33845,Hodonín,8a,3,8,platform+track,10,0.900,confident,
+33845,Hodonín,,2,,platform+track,146,,stub,board value with no confident CZPTT track
+33845,Hodonín,,4,,platform+track,113,,stub,board value with no confident CZPTT track
+33845,Hodonín,,3,6,platform+track,83,,stub,board value with no confident CZPTT track
+33845,Hodonín,,1,,platform+track,45,,stub,board value with no confident CZPTT track
+33845,Hodonín,,4,2,platform+track,4,,stub,board value with no confident CZPTT track
+33845,Hodonín,,4,6,platform+track,3,,stub,board value with no confident CZPTT track
+33845,Hodonín,,4,8,platform+track,3,,stub,board value with no confident CZPTT track
+33855,Holešov,1,,2,track,523,1.000,confident,
+33855,Holešov,2,,1,track,183,0.896,confident,
+55513,Holice,1,,3,track,8,1.000,too_few,
+55513,Holice,,,3,track,8,,stub,board value with no confident CZPTT track
+75312,Holkov,1,,4,track,3,0.667,too_few,
+73185,Holoubkov,1,2,1,platform+track,108,0.991,confident,same number as CZPTT
+73185,Holoubkov,2,1,2,platform+track,10,1.000,confident,same number as CZPTT
+33885,Holubice,1,,4,track,73,0.575,review,
+33885,Holubice,2,,3,track,47,0.957,confident,
+33885,Holubice,,,4,track,44,,stub,board value with no confident CZPTT track
+74735,Holýšov,1,,3,track,215,0.884,confident,
+74735,Holýšov,3,,2,track,53,0.377,unclear,
+74735,Holýšov,,,2,track,45,,stub,board value with no confident CZPTT track
+74735,Holýšov,,,4,track,15,,stub,board value with no confident CZPTT track
+73605,Horažďovice,1,,2,track,185,1.000,confident,
+73605,Horažďovice,2,,1,track,14,0.643,review,
+73605,Horažďovice,,,1,track,9,,stub,board value with no confident CZPTT track
+73865,Horažďovice předměstí,1,2,1,platform+track,303,0.983,confident,same number as CZPTT
+73865,Horažďovice předměstí,5,2A,3,platform+track,205,0.556,review,
+73865,Horažďovice předměstí,7,2,5,platform+track,68,0.662,review,
+73865,Horažďovice předměstí,,2A,3,platform+track,165,,stub,board value with no confident CZPTT track
+73865,Horažďovice předměstí,,2,5,platform+track,132,,stub,board value with no confident CZPTT track
+73865,Horažďovice předměstí,,1,7b,platform+track,27,,stub,board value with no confident CZPTT track
+73865,Horažďovice předměstí,,1B,7b,platform+track,12,,stub,board value with no confident CZPTT track
+73865,Horažďovice předměstí,,1A,7,platform+track,5,,stub,board value with no confident CZPTT track
+75085,Horní Bříza,1,,2,track,41,1.000,confident,
+75085,Horní Bříza,2,,1,track,20,0.750,confident,
+75802,Horní Cerekev,3,,4,track,112,0.991,confident,
+75802,Horní Cerekev,1,,3,track,67,0.985,confident,
+75802,Horní Cerekev,2,,2,track,13,1.000,confident,same number as CZPTT
+75222,Horní Dvořiště,5,,1,track,39,0.923,confident,
+75222,Horní Dvořiště,3,,1,track,20,0.600,review,
+75222,Horní Dvořiště,,,2,track,11,,stub,board value with no confident CZPTT track
+75912,Horní Planá,1,,2,track,9,0.556,too_few,
+75912,Horní Planá,2,,3,track,5,0.600,too_few,
+75912,Horní Planá,,,2,track,7,,stub,board value with no confident CZPTT track
+75912,Horní Planá,,,3,track,7,,stub,board value with no confident CZPTT track
+53656,Hostivice,1,,5,track,172,0.616,review,
+53656,Hostivice,5,,4,track,118,0.602,review,
+53656,Hostivice,2,,6,track,116,0.716,confident,
+53656,Hostivice,3,,3,track,113,0.814,confident,same number as CZPTT
+53656,Hostivice,7,,2,track,20,0.350,unclear,
+53656,Hostivice,4,,4,track,8,1.000,too_few,same number as CZPTT
+53656,Hostivice,,,5,track,173,,stub,board value with no confident CZPTT track
+53656,Hostivice,,,4,track,122,,stub,board value with no confident CZPTT track
+53656,Hostivice,,,2,track,19,,stub,board value with no confident CZPTT track
+53749,Hořetice,1,1,,platform,6,0.667,too_few,
+53749,Hořetice,4b,1,,platform,2,0.500,too_few,
+53749,Hořetice,,1,,platform,5,,stub,board value with no confident CZPTT track
+53749,Hořetice,,2,,platform,3,,stub,board value with no confident CZPTT track
+75972,Hořice na Šumavě,1,,2,track,9,1.000,too_few,
+75972,Hořice na Šumavě,,,2,track,9,,stub,board value with no confident CZPTT track
+55580,Hořice v Podkrkonoší,1,,1,track,212,1.000,confident,same number as CZPTT
+55580,Hořice v Podkrkonoší,3,,1,track,5,1.000,too_few,
+73134,Hořovice,2,,3,track,264,0.996,confident,
+73134,Hořovice,3,,1,track,34,0.971,confident,
+73134,Hořovice,1b,,1,track,4,1.000,too_few,
+73134,Hořovice,,,2,track,22,,stub,board value with no confident CZPTT track
+53079,Hoštka,1,,3,track,82,0.939,confident,
+53079,Hoštka,2,,4,track,31,1.000,confident,
+53120,Hradec Králové hlavní nádraží,2,2,3,platform+track,414,0.442,unclear,
+53120,Hradec Králové hlavní nádraží,6,1,1,platform+track,303,0.614,review,platform read from the equal track number
+53120,Hradec Králové hlavní nádraží,1,3,4,platform+track,297,0.451,unclear,
+53120,Hradec Králové hlavní nádraží,10a,1a,2a,platform+track,205,0.727,confident,
+53120,Hradec Králové hlavní nádraží,5,3,4,platform+track,58,0.414,unclear,
+53120,Hradec Králové hlavní nádraží,5a,1a,1a,platform+track,37,0.486,unclear,platform read from the equal track number
+53120,Hradec Králové hlavní nádraží,7,3,4,platform+track,37,0.378,unclear,
+53120,Hradec Králové hlavní nádraží,8,2,3,platform+track,36,0.389,unclear,
+53120,Hradec Králové hlavní nádraží,12a,1a,1a,platform+track,1,1.000,too_few,platform read from the equal track number
+53120,Hradec Králové hlavní nádraží,,1,1,platform+track,313,,stub,board value with no confident CZPTT track
+53120,Hradec Králové hlavní nádraží,,2,3,platform+track,308,,stub,board value with no confident CZPTT track
+53120,Hradec Králové hlavní nádraží,,3,4,platform+track,281,,stub,board value with no confident CZPTT track
+53120,Hradec Králové hlavní nádraží,,2,2,platform+track,193,,stub,board value with no confident CZPTT track
+53120,Hradec Králové hlavní nádraží,,1a,1a,platform+track,84,,stub,board value with no confident CZPTT track
+53140,Hradec Králové-Slezské Předměstí,1,,2,track,160,1.000,confident,
+53140,Hradec Králové-Slezské Předměstí,2,,3,track,37,0.757,confident,
+33895,Hradčovice,1,,2,track,178,0.899,confident,
+33895,Hradčovice,2,,3,track,23,0.522,review,
+33895,Hradčovice,,,3,track,30,,stub,board value with no confident CZPTT track
+33722,Hranice na Moravě,1,3,7,platform+track,484,0.986,confident,
+33722,Hranice na Moravě,9,2,3,platform+track,264,0.977,confident,
+33722,Hranice na Moravě,7,2,4,platform+track,262,0.760,confident,
+33722,Hranice na Moravě,2,3,8,platform+track,185,0.827,confident,
+33722,Hranice na Moravě,13,1,1,platform+track,143,0.993,confident,platform read from the equal track number
+33722,Hranice na Moravě,,2,1,platform+track,5,,stub,board value with no confident CZPTT track
+33732,Hranice na Moravě město,2,,4,track,47,0.979,confident,
+33732,Hranice na Moravě město,1,,3,track,40,1.000,confident,
+53820,Hronov,1,,2,track,239,0.975,confident,
+53820,Hronov,2,,1,track,62,0.984,confident,
+33925,Hrušovany nad Jevišovkou-Šanov,1,,3,track,179,0.950,confident,
+33925,Hrušovany nad Jevišovkou-Šanov,3,,4,track,36,0.750,confident,
+33925,Hrušovany nad Jevišovkou-Šanov,2,,2,track,28,0.679,review,same number as CZPTT
+33925,Hrušovany nad Jevišovkou-Šanov,4,,1,track,9,0.889,too_few,
+33925,Hrušovany nad Jevišovkou-Šanov,,,2,track,21,,stub,board value with no confident CZPTT track
+33925,Hrušovany nad Jevišovkou-Šanov,,,1,track,9,,stub,board value with no confident CZPTT track
+33955,Hrušovany u Brna,4,,2,track,371,0.984,confident,
+33955,Hrušovany u Brna,6,,1,track,90,1.000,confident,
+33955,Hrušovany u Brna,2,,3,track,86,0.988,confident,
+33955,Hrušovany u Brna,1,,4,track,9,1.000,too_few,
+33955,Hrušovany u Brna,,,4,track,9,,stub,board value with no confident CZPTT track
+57522,Hrádek nad Nisou,1,,1,track,290,0.948,confident,same number as CZPTT
+57522,Hrádek nad Nisou,2,,2,track,30,0.933,confident,same number as CZPTT
+57522,Hrádek nad Nisou,,,3,track,8,,stub,board value with no confident CZPTT track
+33985,Hulín,13a,2,1a,platform+track,400,0.767,confident,
+33985,Hulín,2,,3,platform+track,382,0.950,confident,board shows no fixed platform for this track
+33985,Hulín,15,,2,platform+track,240,0.742,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+33985,Hulín,3,1,1,platform+track,186,0.898,confident,platform read from the equal track number
+33985,Hulín,1,,2,platform+track,138,0.739,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+33985,Hulín,6a,3,4,platform+track,122,0.984,confident,
+33985,Hulín,17,,2,platform+track,31,0.516,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+33985,Hulín,,3,3,platform+track,328,,stub,board value with no confident CZPTT track
+33985,Hulín,,2,2,platform+track,265,,stub,board value with no confident CZPTT track
+33985,Hulín,,1,2,platform+track,129,,stub,board value with no confident CZPTT track
+33985,Hulín,,2,3,platform+track,35,,stub,board value with no confident CZPTT track
+33985,Hulín,,2,1b,platform+track,3,,stub,board value with no confident CZPTT track
+33812,Hustopeče nad Bečvou,2,,2,track,110,1.000,confident,same number as CZPTT
+33812,Hustopeče nad Bečvou,1,,3,track,109,1.000,confident,
+34015,Hustopeče u Brna,3,,1,track,353,0.949,confident,
+34015,Hustopeče u Brna,1,,2,track,75,0.813,confident,
+34025,Huštěnovice,2,,4,track,126,1.000,confident,
+34025,Huštěnovice,1,,3,track,53,0.981,confident,
+55926,Hvězdonice,1,,2,track,178,0.955,confident,
+55926,Hvězdonice,2,,3,track,18,1.000,confident,
+33424,Háj ve Slezsku,1,,3,track,360,0.994,confident,
+33424,Háj ve Slezsku,3,,2,track,82,0.988,confident,
+75865,Hájek,1,,1,track,84,0.964,confident,same number as CZPTT
+75865,Hájek,,,2,track,25,,stub,board value with no confident CZPTT track
+34125,Ivančice,1,,3,track,159,0.987,confident,
+34125,Ivančice,2,,3,track,9,0.889,too_few,
+34125,Ivančice,,,4,track,3,,stub,board value with no confident CZPTT track
+55092,Jablonec nad Nisou,3,1,,platform,164,0.970,confident,
+55092,Jablonec nad Nisou,1,2,,platform,19,0.947,confident,
+53400,Jablonné nad Orlicí,1,,2,track,334,0.982,confident,
+53400,Jablonné nad Orlicí,2,,1,track,117,0.855,confident,
+73765,Janovice nad Úhlavou,3,1,,platform,61,0.934,confident,
+73765,Janovice nad Úhlavou,1,2,,platform,59,1.000,confident,
+56770,Jaroměř,2,,3,track,495,0.857,confident,
+56770,Jaroměř,1,,2,track,376,0.997,confident,
+56770,Jaroměř,3,,4,track,105,0.524,review,
+56770,Jaroměř,4,,4,track,39,0.949,confident,same number as CZPTT
+56770,Jaroměř,4a,,4,track,27,0.963,confident,
+56770,Jaroměř,,,1,track,50,,stub,board value with no confident CZPTT track
+56759,Jedlová,1,,2,track,221,0.910,confident,
+56759,Jedlová,3,,3,track,129,0.992,confident,same number as CZPTT
+54318,Jeníkov-Oldřichov,2a,,2,track,202,0.995,confident,
+54318,Jeníkov-Oldřichov,1a,,1,track,34,0.971,confident,
+33892,Jeseník,2,2,2,platform+track,78,0.769,confident,same number as CZPTT; platform read from the equal track number
+33892,Jeseník,3,1,3,platform+track,60,0.900,confident,same number as CZPTT
+33892,Jeseník,1,1,3,platform+track,33,0.424,unclear,
+33892,Jeseník,,2,1,platform+track,17,,stub,board value with no confident CZPTT track
+34215,Jihlava,7,2,7,platform+track,162,0.852,confident,same number as CZPTT
+34215,Jihlava,5b,1,1,platform+track,112,0.777,confident,platform read from the equal track number
+34215,Jihlava,3,1,2,platform+track,62,0.661,review,
+34215,Jihlava,2a,1,4,platform+track,38,0.789,confident,
+34215,Jihlava,9,2,9,platform+track,6,1.000,too_few,same number as CZPTT
+34215,Jihlava,,1,,platform+track,508,,stub,board value with no confident CZPTT track
+34215,Jihlava,,2,,platform+track,105,,stub,board value with no confident CZPTT track
+34215,Jihlava,,1,2,platform+track,71,,stub,board value with no confident CZPTT track
+34215,Jihlava,,2,9,platform+track,38,,stub,board value with no confident CZPTT track
+34215,Jihlava,,2,1,platform+track,3,,stub,board value with no confident CZPTT track
+34225,Jihlava město,1,,1,track,296,0.939,confident,same number as CZPTT
+34225,Jihlava město,5,,3,track,172,0.977,confident,
+34225,Jihlava město,3,,2,track,119,0.975,confident,
+34225,Jihlava město,7,,4,track,119,0.849,confident,
+76884,Jince,1,,3,track,89,0.989,confident,
+76884,Jince,,,2,track,4,,stub,board value with no confident CZPTT track
+33644,Jindřichov ve Slezsku,3,,1,track,145,1.000,confident,
+33644,Jindřichov ve Slezsku,1,,1,track,7,1.000,too_few,same number as CZPTT
+74362,Jindřichův Hradec,1,,2,track,124,0.968,confident,
+74362,Jindřichův Hradec,3,,3,track,42,0.643,review,same number as CZPTT
+74362,Jindřichův Hradec,5,,4,track,36,0.639,review,
+74362,Jindřichův Hradec,,,3,track,40,,stub,board value with no confident CZPTT track
+74362,Jindřichův Hradec,,,4,track,32,,stub,board value with no confident CZPTT track
+33654,Jistebník,1,3,1,platform+track,146,0.986,confident,same number as CZPTT
+33654,Jistebník,,2,,platform+track,51,,stub,board value with no confident CZPTT track
+33654,Jistebník,,1,,platform+track,25,,stub,board value with no confident CZPTT track
+55420,Jičín,9,,1,track,152,0.882,confident,
+55420,Jičín,15,,4,track,146,0.952,confident,
+55420,Jičín,13,,3,track,81,0.877,confident,
+55420,Jičín,11,,2,track,42,0.619,review,
+55420,Jičín,,,2,track,38,,stub,board value with no confident CZPTT track
+74142,Jílovice,1,,2,track,92,0.978,confident,
+74142,Jílovice,2,,2,track,8,0.875,too_few,same number as CZPTT
+74142,Jílovice,,,1,track,3,,stub,board value with no confident CZPTT track
+55736,Jílové u Prahy,1,,2,track,44,0.932,review,another CZPTT track maps to the same board track
+55736,Jílové u Prahy,2,,2,track,42,0.714,review,same number as CZPTT; another CZPTT track maps to the same board track
+55736,Jílové u Prahy,,,2,track,71,,stub,board value with no confident CZPTT track
+55736,Jílové u Prahy,,,1,track,15,,stub,board value with no confident CZPTT track
+53799,Kadaň,1,,3,track,337,0.964,confident,
+53799,Kadaň,3,,1,track,223,0.848,confident,
+53569,Kadaň předměstí,101,,2,track,206,0.966,confident,
+53569,Kadaň předměstí,103,,1,track,114,0.763,confident,
+53549,Kadaň-Prunéřov,2,2,,platform,305,0.980,confident,
+53549,Kadaň-Prunéřov,1,2,,platform,189,0.984,confident,
+53549,Kadaň-Prunéřov,3,2a,,platform,113,0.938,confident,
+53549,Kadaň-Prunéřov,4,2,,platform,4,0.750,too_few,
+75332,Kamenný Újezd u Českých Budějovic,1,,2,track,70,0.971,confident,
+75332,Kamenný Újezd u Českých Budějovic,3,,1,track,9,0.778,too_few,
+75332,Kamenný Újezd u Českých Budějovic,,,1,track,9,,stub,board value with no confident CZPTT track
+75272,Kaplice,,,3,track,3,,stub,board value with no confident CZPTT track
+75682,Kardašova Řečice,1,,2,track,166,0.958,confident,
+75682,Kardašova Řečice,3,,2,track,59,0.525,review,
+75682,Kardašova Řečice,,,3,track,35,,stub,board value with no confident CZPTT track
+75875,Karlovy Vary,1,,2,track,458,0.723,confident,
+75875,Karlovy Vary,2,,3,track,213,0.488,unclear,
+75875,Karlovy Vary,3,,1,track,80,0.875,confident,
+75875,Karlovy Vary,4a,,4,track,67,1.000,confident,
+75875,Karlovy Vary,4,,4,track,21,0.762,confident,same number as CZPTT
+75875,Karlovy Vary,,,3,track,147,,stub,board value with no confident CZPTT track
+74585,Karlovy Vary dolní nádraží,1,2,3,platform+track,317,0.571,review,
+74585,Karlovy Vary dolní nádraží,2,1,1,platform+track,32,0.594,review,platform read from the equal track number
+74585,Karlovy Vary dolní nádraží,4,1,1,platform+track,3,0.333,too_few,platform read from the equal track number
+74585,Karlovy Vary dolní nádraží,,2,3,platform+track,196,,stub,board value with no confident CZPTT track
+74585,Karlovy Vary dolní nádraží,,1,1,platform+track,188,,stub,board value with no confident CZPTT track
+74585,Karlovy Vary dolní nádraží,,2,2,platform+track,9,,stub,board value with no confident CZPTT track
+74585,Karlovy Vary dolní nádraží,,2,1,platform+track,5,,stub,board value with no confident CZPTT track
+53186,Karlštejn,1,2,3,platform+track,284,0.954,confident,
+53186,Karlštejn,2,1,2,platform+track,276,1.000,confident,same number as CZPTT
+53186,Karlštejn,,2,4,platform+track,13,,stub,board value with no confident CZPTT track
+33674,Karviná hlavní nádraží,1,3,1,platform+track,470,0.996,confident,same number as CZPTT
+33674,Karviná hlavní nádraží,6,1,6,platform+track,41,0.878,confident,same number as CZPTT
+33674,Karviná hlavní nádraží,2,,2,platform+track,21,1.000,confident,same number as CZPTT; board shows no fixed platform for this track
+33674,Karviná hlavní nádraží,4,2,4,platform+track,10,0.600,review,same number as CZPTT
+33674,Karviná hlavní nádraží,,2,2,platform+track,21,,stub,board value with no confident CZPTT track
+33674,Karviná hlavní nádraží,,2,4,platform+track,6,,stub,board value with no confident CZPTT track
+75105,Kaznějov,1,,3,track,164,0.963,review,another CZPTT track maps to the same board track
+75105,Kaznějov,3,,3,track,29,1.000,review,same number as CZPTT; another CZPTT track maps to the same board track
+75105,Kaznějov,,,3,track,187,,stub,board value with no confident CZPTT track
+75105,Kaznějov,,,2,track,6,,stub,board value with no confident CZPTT track
+73165,Kařízek,1,2,1,platform+track,108,0.991,confident,same number as CZPTT
+73165,Kařízek,2,2,2,platform+track,10,1.000,confident,same number as CZPTT; platform read from the equal track number
+73835,Kdyně,1,,3,track,46,1.000,confident,
+53516,Kladno,50,,1,track,510,0.286,unclear,
+53516,Kladno,1,,3,track,294,0.412,unclear,
+53516,Kladno,5,,5,track,128,0.344,unclear,same number as CZPTT
+53516,Kladno,2,,2,track,96,0.729,confident,same number as CZPTT
+53516,Kladno,3,,5,track,89,0.820,confident,
+53516,Kladno,2a,,1,track,1,1.000,too_few,
+53516,Kladno,,,3,track,381,,stub,board value with no confident CZPTT track
+53516,Kladno,,,4,track,266,,stub,board value with no confident CZPTT track
+53516,Kladno,,,1,track,149,,stub,board value with no confident CZPTT track
+53556,Kladno město,2zb,,2,track,456,0.989,confident,
+53556,Kladno město,1zb,,1,track,179,1.000,confident,
+53616,Kladno-Ostrovec,1,,1,track,271,0.930,confident,same number as CZPTT
+53616,Kladno-Ostrovec,2,,2,track,237,0.692,review,same number as CZPTT
+53616,Kladno-Ostrovec,,,2,track,183,,stub,board value with no confident CZPTT track
+73745,Klatovy,1,2,1,platform+track,265,0.457,unclear,same number as CZPTT
+73745,Klatovy,4,3,4,platform+track,102,0.676,review,same number as CZPTT
+73745,Klatovy,5,2,3,platform+track,69,0.609,review,
+73745,Klatovy,3,2,3,platform+track,57,0.632,review,same number as CZPTT
+73745,Klatovy,2,3,4,platform+track,35,0.457,unclear,
+73745,Klatovy,,2,1,platform+track,142,,stub,board value with no confident CZPTT track
+73745,Klatovy,,2,3,platform+track,136,,stub,board value with no confident CZPTT track
+73745,Klatovy,,3,4,platform+track,115,,stub,board value with no confident CZPTT track
+73745,Klatovy,,1,5,platform+track,84,,stub,board value with no confident CZPTT track
+73745,Klatovy,,3,2,platform+track,44,,stub,board value with no confident CZPTT track
+73745,Klatovy,,2,3B,platform+track,5,,stub,board value with no confident CZPTT track
+73745,Klatovy,,1,5B,platform+track,4,,stub,board value with no confident CZPTT track
+73745,Klatovy,,2,3A,platform+track,4,,stub,board value with no confident CZPTT track
+53519,Klášterec nad Ohří,4,,1,track,212,0.844,confident,
+53519,Klášterec nad Ohří,2,,2,track,132,0.864,confident,same number as CZPTT
+53519,Klášterec nad Ohří,1,,3,track,44,1.000,confident,
+34306,Kojetín,4,,1,track,269,0.985,confident,
+34306,Kojetín,1,,3,track,147,0.864,confident,
+34306,Kojetín,2,,2,track,59,0.763,confident,same number as CZPTT
+53414,Kolín,101,2,,platform,653,0.989,confident,
+53414,Kolín,102,3,,platform,477,0.992,confident,
+53414,Kolín,110,4,,platform,406,0.911,confident,
+53414,Kolín,112,4,,platform,333,0.946,confident,
+53414,Kolín,114,5,,platform,247,0.518,review,
+53414,Kolín,116,5,,platform,177,0.977,confident,
+53414,Kolín,104a,3,,platform,145,0.379,unclear,
+53414,Kolín,105,1,,platform,116,0.793,confident,
+53414,Kolín,100,2,,platform,110,0.936,confident,
+53414,Kolín,107,2,,platform,49,0.490,unclear,
+53414,Kolín,104,2,,platform,18,0.556,review,
+53414,Kolín,,1a,,platform,64,,stub,board value with no confident CZPTT track
+53414,Kolín,,1b,,platform,21,,stub,board value with no confident CZPTT track
+56300,Kopidlno,1,,3,track,98,0.929,confident,
+56300,Kopidlno,2,,4,track,14,0.571,review,
+56300,Kopidlno,,,4,track,12,,stub,board value with no confident CZPTT track
+56300,Kopidlno,,,2,track,5,,stub,board value with no confident CZPTT track
+33704,Kopřivnice,4,,1,track,17,1.000,confident,
+34385,Kostelec na Hané,1,,2,track,362,0.994,confident,
+34385,Kostelec na Hané,2,,3,track,22,0.636,review,
+34385,Kostelec na Hané,,,3,track,16,,stub,board value with no confident CZPTT track
+75840,Kostelec u Jihlavy,4,2,5,platform+track,232,0.996,confident,
+75840,Kostelec u Jihlavy,1,1,3,platform+track,51,1.000,confident,
+75840,Kostelec u Jihlavy,2,2,4,platform+track,16,1.000,confident,
+75840,Kostelec u Jihlavy,5,1,1,platform+track,1,1.000,too_few,platform read from the equal track number
+75840,Kostelec u Jihlavy,,1,1,platform+track,33,,stub,board value with no confident CZPTT track
+75840,Kostelec u Jihlavy,,1,2,platform+track,15,,stub,board value with no confident CZPTT track
+53134,Kostomlaty nad Labem,2,,4,track,133,0.910,confident,
+53134,Kostomlaty nad Labem,1,,3,track,98,0.959,confident,
+53134,Kostomlaty nad Labem,,,2,track,9,,stub,board value with no confident CZPTT track
+53653,Kostěnice,2,1,3,platform+track,42,0.905,confident,
+53653,Kostěnice,1,2,4,platform+track,8,1.000,too_few,
+53653,Kostěnice,,1,,platform+track,73,,stub,board value with no confident CZPTT track
+53653,Kostěnice,,2,4,platform+track,63,,stub,board value with no confident CZPTT track
+53653,Kostěnice,,2,,platform+track,55,,stub,board value with no confident CZPTT track
+53653,Kostěnice,,2,5,platform+track,11,,stub,board value with no confident CZPTT track
+53653,Kostěnice,,1,2,platform+track,6,,stub,board value with no confident CZPTT track
+74835,Kozolupy,1,2,1,platform+track,122,1.000,confident,same number as CZPTT
+74835,Kozolupy,4,1,4,platform+track,50,0.960,confident,same number as CZPTT
+74835,Kozolupy,2,1,2,platform+track,31,1.000,confident,same number as CZPTT
+56610,Košťálov,1,,2,track,175,1.000,confident,
+34465,Kralice nad Oslavou,1,,1,track,101,1.000,confident,same number as CZPTT
+34465,Kralice nad Oslavou,3,,1,track,3,1.000,too_few,
+34465,Kralice nad Oslavou,,,2,track,5,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,4,3,5,platform+track,518,0.523,review,
+54396,Kralupy nad Vltavou,11a,4,11,platform+track,425,0.522,review,
+54396,Kralupy nad Vltavou,8,1,8,platform+track,153,0.680,review,same number as CZPTT
+54396,Kralupy nad Vltavou,3,3,3,platform+track,100,1.000,confident,same number as CZPTT; platform read from the equal track number
+54396,Kralupy nad Vltavou,2,,2,platform+track,69,0.986,confident,same number as CZPTT; board shows no fixed platform for this track
+54396,Kralupy nad Vltavou,13,4,13,platform+track,48,0.521,review,same number as CZPTT
+54396,Kralupy nad Vltavou,5,3,5,platform+track,39,0.513,review,same number as CZPTT
+54396,Kralupy nad Vltavou,13a,4,13,platform+track,38,0.895,confident,
+54396,Kralupy nad Vltavou,1,3,3,platform+track,16,0.688,review,platform read from the equal track number
+54396,Kralupy nad Vltavou,104,2,4,platform+track,14,0.857,confident,
+54396,Kralupy nad Vltavou,6,1,6,platform+track,10,0.800,confident,same number as CZPTT
+54396,Kralupy nad Vltavou,102,3,5,platform+track,8,0.750,too_few,
+54396,Kralupy nad Vltavou,,3,5,platform+track,323,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,4,11,platform+track,259,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,1,8,platform+track,105,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,4,11M,platform+track,89,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,2,2,platform+track,68,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,5,9,platform+track,57,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,4,13M,platform+track,42,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,2,4U,platform+track,11,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,3,,platform+track,4,,stub,board value with no confident CZPTT track
+54396,Kralupy nad Vltavou,,2,3,platform+track,3,,stub,board value with no confident CZPTT track
+33904,Krnov,3,,2,track,233,0.588,review,
+33904,Krnov,1,,3,track,82,0.537,review,
+33904,Krnov,4,,5,track,63,0.667,review,
+33904,Krnov,,,2,track,160,,stub,board value with no confident CZPTT track
+33904,Krnov,,,3,track,111,,stub,board value with no confident CZPTT track
+33904,Krnov,,,5,track,85,,stub,board value with no confident CZPTT track
+33904,Krnov,,,4,track,34,,stub,board value with no confident CZPTT track
+34475,Kroměříž,1,2,1,platform+track,604,0.929,confident,same number as CZPTT
+34475,Kroměříž,5,2,5,platform+track,274,0.631,review,same number as CZPTT
+34475,Kroměříž,9,2,5,platform+track,99,0.707,confident,
+34475,Kroměříž,,1,9,platform+track,110,,stub,board value with no confident CZPTT track
+34595,Kunovice,1,1,1,platform+track,209,0.641,review,same number as CZPTT; platform read from the equal track number
+34595,Kunovice,3,1,1,platform+track,84,0.738,confident,platform read from the equal track number
+34595,Kunovice,4,2,2,platform+track,37,0.405,unclear,platform read from the equal track number
+34595,Kunovice,,2,2,platform+track,83,,stub,board value with no confident CZPTT track
+34595,Kunovice,,2,3,platform+track,40,,stub,board value with no confident CZPTT track
+34636,Kunovice-Loučka,1,,3,track,269,0.996,confident,
+34636,Kunovice-Loučka,2,,2,track,2,1.000,too_few,same number as CZPTT
+34636,Kunovice-Loučka,,,2,track,3,,stub,board value with no confident CZPTT track
+56940,Kunčice nad Labem,1,,3,track,393,0.987,confident,
+56940,Kunčice nad Labem,3,,2,track,241,1.000,confident,
+56940,Kunčice nad Labem,5,,1,track,72,0.583,review,
+56940,Kunčice nad Labem,,,1,track,43,,stub,board value with no confident CZPTT track
+33934,Kunčice pod Ondřejníkem,1,1,,platform,8,1.000,too_few,
+33934,Kunčice pod Ondřejníkem,,1,,platform,8,,stub,board value with no confident CZPTT track
+54014,Kutná Hora hlavní nádraží,13,1,1,platform+track,239,0.954,confident,platform read from the equal track number
+54014,Kutná Hora hlavní nádraží,11,1,2,platform+track,96,0.708,confident,
+54014,Kutná Hora hlavní nádraží,,2,,platform+track,473,,stub,board value with no confident CZPTT track
+56346,Kutná Hora město,1,,3,track,353,0.938,confident,
+56346,Kutná Hora město,2,,2,track,105,0.981,confident,same number as CZPTT
+34655,Kuřim,1,,1,track,726,0.997,confident,same number as CZPTT
+34655,Kuřim,2,,2,track,722,0.996,confident,same number as CZPTT
+34655,Kuřim,,,4,track,3,,stub,board value with no confident CZPTT track
+55123,Květná,1,,2,track,99,1.000,confident,
+34675,Kyjov,2,,4,track,253,0.996,confident,
+34675,Kyjov,1,,5,track,117,0.983,confident,
+34675,Kyjov,7,,7,track,9,1.000,too_few,same number as CZPTT
+34675,Kyjov,4,,3,track,3,1.000,too_few,
+34675,Kyjov,,,7,track,9,,stub,board value with no confident CZPTT track
+34675,Kyjov,,,3,track,3,,stub,board value with no confident CZPTT track
+56066,Kácov,1,,2,track,78,1.000,confident,
+56066,Kácov,3,,2,track,8,0.750,too_few,
+75992,Kájov,1,,3,track,64,0.594,review,
+75992,Kájov,,,3,track,38,,stub,board value with no confident CZPTT track
+75992,Kájov,,,2,track,26,,stub,board value with no confident CZPTT track
+76062,Křemže,1,,2,track,127,0.874,confident,
+76062,Křemže,3,,1,track,11,0.727,confident,
+34545,Křenovice horní nádraží,1,,2,track,114,0.807,confident,
+34545,Křenovice horní nádraží,,,1,track,22,,stub,board value with no confident CZPTT track
+34575,Křižanov,1,,3,track,157,0.943,confident,
+34575,Křižanov,2,,2,track,138,0.949,confident,same number as CZPTT
+34575,Křižanov,4,,1,track,99,0.960,confident,
+34575,Křižanov,3,,4,track,92,0.978,confident,
+53380,Lanšperk,1,2,,platform,229,0.983,confident,
+53380,Lanšperk,2,1,,platform,24,0.958,confident,
+56006,Ledečko,1,,2,track,149,0.604,review,
+56006,Ledečko,2,,3,track,114,0.439,unclear,
+56006,Ledečko,4,,3,track,78,0.359,unclear,
+56006,Ledečko,,,2,track,127,,stub,board value with no confident CZPTT track
+56006,Ledečko,,,3,track,88,,stub,board value with no confident CZPTT track
+56006,Ledečko,,,4,track,74,,stub,board value with no confident CZPTT track
+56006,Ledečko,,,5,track,51,,stub,board value with no confident CZPTT track
+53330,Letohrad,3,,4,track,365,0.967,confident,
+53330,Letohrad,1,,3,track,257,0.770,confident,
+53330,Letohrad,2,,2,track,95,0.768,confident,same number as CZPTT
+53330,Letohrad,4,,1,track,79,0.949,confident,
+34725,Letovice,4,,2,track,253,0.913,confident,
+34725,Letovice,2,,3,track,145,0.986,confident,
+34725,Letovice,1,,4,track,10,1.000,confident,
+35202,Lhotka nad Bečvou,2,,2,track,97,1.000,confident,same number as CZPTT
+35202,Lhotka nad Bečvou,1,,1,track,81,1.000,confident,same number as CZPTT
+54212,Liberec,114,,1,platform+track,130,0.885,confident,board shows no fixed platform for this track
+54212,Liberec,116,1,2,platform+track,46,0.696,review,
+54212,Liberec,101,,1,platform+track,17,0.647,review,board shows no fixed platform for this track
+54212,Liberec,104,1,2,platform+track,9,0.556,too_few,
+54212,Liberec,107,,1,platform+track,3,1.000,too_few,board shows no fixed platform for this track
+54212,Liberec,102,,1,platform+track,2,1.000,too_few,board shows no fixed platform for this track
+54212,Liberec,105,,1,platform+track,1,1.000,too_few,board shows no fixed platform for this track
+54212,Liberec,108,,1,platform+track,1,1.000,too_few,board shows no fixed platform for this track
+54212,Liberec,,5,,platform+track,531,,stub,board value with no confident CZPTT track
+54212,Liberec,,2,,platform+track,526,,stub,board value with no confident CZPTT track
+54212,Liberec,,3,,platform+track,308,,stub,board value with no confident CZPTT track
+54212,Liberec,,4,,platform+track,133,,stub,board value with no confident CZPTT track
+54212,Liberec,,1,1,platform+track,117,,stub,board value with no confident CZPTT track
+54212,Liberec,,1,2,platform+track,55,,stub,board value with no confident CZPTT track
+54212,Liberec,,3A,,platform+track,20,,stub,board value with no confident CZPTT track
+54212,Liberec,,3,1,platform+track,8,,stub,board value with no confident CZPTT track
+54212,Liberec,,2,1,platform+track,4,,stub,board value with no confident CZPTT track
+54212,Liberec,,5,1,platform+track,4,,stub,board value with no confident CZPTT track
+53254,Libice nad Cidlinou,2,,2,track,105,1.000,confident,same number as CZPTT
+53254,Libice nad Cidlinou,1,,3,track,103,1.000,confident,
+33982,Libina,1,,2,track,258,1.000,confident,
+33982,Libina,3,,1,track,59,0.983,confident,
+55449,Libochovice,1,,2,track,149,0.973,confident,
+55449,Libochovice,2,,1,track,66,0.833,confident,
+54436,Libčice nad Vltavou,1b,1,2,platform+track,102,0.961,confident,
+54436,Libčice nad Vltavou,,2,,platform+track,321,,stub,board value with no confident CZPTT track
+54436,Libčice nad Vltavou,,1,,platform+track,6,,stub,board value with no confident CZPTT track
+54436,Libčice nad Vltavou,,1,1,platform+track,5,,stub,board value with no confident CZPTT track
+57039,Liběšice,1,,2,track,25,1.000,confident,
+57039,Liběšice,3,,3,track,10,0.900,confident,same number as CZPTT
+53430,Lichkov,1,,3,track,256,0.945,confident,
+53430,Lichkov,3,,2,track,175,0.920,confident,
+53430,Lichkov,5,,1,track,123,0.951,confident,
+34042,Lipník nad Bečvou,2,2,3,platform+track,205,0.834,confident,
+34042,Lipník nad Bečvou,1,2,2,platform+track,154,0.747,confident,platform read from the equal track number
+34042,Lipník nad Bečvou,,2,4,platform+track,46,,stub,board value with no confident CZPTT track
+34042,Lipník nad Bečvou,,1,1,platform+track,9,,stub,board value with no confident CZPTT track
+34052,Lipová Lázně,1,,3,track,201,0.642,review,
+34052,Lipová Lázně,3,,2,track,59,0.881,confident,
+34052,Lipová Lázně,2,,3,track,26,0.615,review,
+34052,Lipová Lázně,,,3,track,149,,stub,board value with no confident CZPTT track
+34052,Lipová Lázně,,,4,track,70,,stub,board value with no confident CZPTT track
+75005,Lipová u Chebu,3,1,3,platform+track,138,1.000,confident,same number as CZPTT
+75005,Lipová u Chebu,2,,2,platform+track,16,1.000,confident,same number as CZPTT; board shows no fixed platform for this track
+75005,Lipová u Chebu,,2,2,platform+track,16,,stub,board value with no confident CZPTT track
+53300,Litice nad Orlicí,1,,1,track,25,1.000,confident,same number as CZPTT
+53300,Litice nad Orlicí,3,,2,track,3,1.000,too_few,
+53300,Litice nad Orlicí,,,2,track,3,,stub,board value with no confident CZPTT track
+55213,Litomyšl,3a,,1,track,7,1.000,too_few,
+55213,Litomyšl,,,1,track,7,,stub,board value with no confident CZPTT track
+57019,Litoměřice horní nádraží,1,2,,platform,238,0.979,confident,
+57019,Litoměřice horní nádraží,2,1,,platform,180,0.972,confident,
+57019,Litoměřice horní nádraží,3,3,,platform,22,0.955,confident,
+34092,Litovel předměstí,1,,2,track,174,0.621,review,
+34092,Litovel předměstí,3,,3,track,103,0.563,review,same number as CZPTT
+34092,Litovel předměstí,,,2,track,153,,stub,board value with no confident CZPTT track
+34092,Litovel předměstí,,,3,track,124,,stub,board value with no confident CZPTT track
+76854,Lochovice,3,,2,track,70,0.743,confident,
+76854,Lochovice,1,,3,track,65,1.000,confident,
+76854,Lochovice,2,,4,track,38,0.816,confident,
+76854,Lochovice,,,1,track,18,,stub,board value with no confident CZPTT track
+54149,Louka u Litvínova,1,,2,track,635,0.957,confident,
+54149,Louka u Litvínova,2,,1,track,92,0.967,confident,
+54321,Loukov u Mnichova Hradiště,1,,2,track,147,1.000,confident,
+33984,Louky nad Olší,1,,1,track,155,0.987,confident,same number as CZPTT
+33984,Louky nad Olší,2,,2,track,155,0.994,confident,same number as CZPTT
+54599,Louny,1,,3,track,274,0.569,review,
+54599,Louny,5b,,1,track,256,0.930,confident,
+54599,Louny,3,,2,track,78,0.615,review,
+54599,Louny,2b,,4,track,53,0.792,confident,
+54599,Louny,4,,4,track,32,0.406,unclear,same number as CZPTT
+54599,Louny,2d,,3,track,11,0.909,confident,
+54599,Louny,5c,,3,track,9,0.556,too_few,
+54599,Louny,,,2,track,79,,stub,board value with no confident CZPTT track
+54599,Louny,,,5,track,16,,stub,board value with no confident CZPTT track
+55859,Lovosice,6,,2,track,530,0.506,review,
+55859,Lovosice,3,,6,track,141,0.773,confident,
+55859,Lovosice,7,,7,track,140,0.550,review,same number as CZPTT
+55859,Lovosice,1,,5,track,124,0.476,unclear,
+55859,Lovosice,4,,3,track,78,0.808,confident,
+55859,Lovosice,2,,4,track,76,1.000,confident,
+55859,Lovosice,9,,8,track,13,1.000,confident,
+55859,Lovosice,5,,6,track,3,1.000,too_few,
+55859,Lovosice,,,2,track,317,,stub,board value with no confident CZPTT track
+55859,Lovosice,,,7,track,185,,stub,board value with no confident CZPTT track
+55859,Lovosice,,,5,track,84,,stub,board value with no confident CZPTT track
+34755,Luhačovice,1,,1,track,104,1.000,review,same number as CZPTT; another CZPTT track maps to the same board track
+34755,Luhačovice,3,,1,track,44,1.000,review,another CZPTT track maps to the same board track
+34755,Luhačovice,,,1,track,148,,stub,board value with no confident CZPTT track
+34162,Lukavice na Moravě,1,2,1,platform+track,151,0.980,confident,same number as CZPTT
+34162,Lukavice na Moravě,2,2,2,platform+track,135,1.000,confident,same number as CZPTT; platform read from the equal track number
+34825,Lužice,1,,5,track,143,0.979,confident,
+34825,Lužice,2,,4,track,97,0.948,confident,
+53456,Lužná u Rakovníka,3,,3,track,148,0.703,confident,same number as CZPTT
+53456,Lužná u Rakovníka,5,,2,track,132,0.947,confident,
+53456,Lužná u Rakovníka,2,,5,track,13,1.000,confident,
+53114,Lysá nad Labem,5,2,5,platform+track,346,0.997,confident,same number as CZPTT
+53114,Lysá nad Labem,3,2,4,platform+track,195,0.938,confident,
+53114,Lysá nad Labem,4,1,1,platform+track,143,0.818,confident,
+53114,Lysá nad Labem,6,1,1,platform+track,119,0.529,review,
+53114,Lysá nad Labem,4a,1,1a,platform+track,72,0.972,confident,
+53114,Lysá nad Labem,2,1,2,platform+track,68,0.824,confident,same number as CZPTT
+53114,Lysá nad Labem,1,1,3,platform+track,12,0.833,confident,
+53114,Lysá nad Labem,,1,,platform+track,350,,stub,board value with no confident CZPTT track
+53114,Lysá nad Labem,,2,,platform+track,304,,stub,board value with no confident CZPTT track
+53114,Lysá nad Labem,,1,6,platform+track,60,,stub,board value with no confident CZPTT track
+74975,Lázně Kynžvart,1,1,1,platform+track,195,1.000,confident,same number as CZPTT; platform read from the equal track number
+74975,Lázně Kynžvart,2,1,2,platform+track,63,0.905,confident,same number as CZPTT
+33974,Lískovec u Frýdku,1,,4,track,16,1.000,confident,
+56552,Malá Skála,1,,1,track,279,0.982,confident,same number as CZPTT
+56552,Malá Skála,3,,2,track,28,0.536,review,
+56552,Malá Skála,,,2,track,20,,stub,board value with no confident CZPTT track
+74405,Mariánské Lázně,1,2,1,platform+track,322,0.975,confident,same number as CZPTT
+74405,Mariánské Lázně,2,2,2,platform+track,145,0.966,confident,same number as CZPTT; platform read from the equal track number
+74405,Mariánské Lázně,4,1,4,platform+track,81,0.926,confident,same number as CZPTT
+56279,Markvartice,1,,2,track,45,1.000,confident,
+56279,Markvartice,2,,1,track,7,1.000,too_few,
+56279,Markvartice,,,1,track,13,,stub,board value with no confident CZPTT track
+54663,Medlešice,1,,1,track,100,1.000,confident,same number as CZPTT
+54663,Medlešice,3,,2,track,2,1.000,too_few,
+53710,Meziměstí,1,,1,track,415,1.000,confident,same number as CZPTT
+53710,Meziměstí,3,,2,track,40,0.925,confident,
+53710,Meziměstí,5,,3,track,6,0.833,too_few,
+53710,Meziměstí,,,3,track,5,,stub,board value with no confident CZPTT track
+34855,Mikulov na Moravě,1,,1,track,176,0.977,confident,same number as CZPTT
+34855,Mikulov na Moravě,,,2,track,4,,stub,board value with no confident CZPTT track
+56549,Mikulášovice dolní nádraží,1,,1,track,197,1.000,confident,same number as CZPTT
+56549,Mikulášovice dolní nádraží,3,,2,track,15,0.867,confident,
+75552,Milevsko,1,,3,track,228,0.965,confident,
+75552,Milevsko,2,,2,track,11,1.000,confident,same number as CZPTT
+74895,Milíkov,1,,1,track,7,1.000,too_few,same number as CZPTT
+74895,Milíkov,2,,2,track,7,1.000,too_few,same number as CZPTT
+74895,Milíkov,,,1,track,7,,stub,board value with no confident CZPTT track
+74895,Milíkov,,,2,track,7,,stub,board value with no confident CZPTT track
+76914,Milín,1,,3,track,19,1.000,confident,
+76914,Milín,3,,2,track,11,0.818,confident,
+34875,Miroslav,1,,2,track,96,0.958,confident,
+34875,Miroslav,2,,1,track,8,1.000,too_few,
+34875,Miroslav,,,1,track,12,,stub,board value with no confident CZPTT track
+73022,Mirovice,1,,3,track,44,0.955,review,another CZPTT track maps to the same board track
+73022,Mirovice,3,,3,track,26,0.731,review,same number as CZPTT; another CZPTT track maps to the same board track
+73022,Mirovice,,,3,track,61,,stub,board value with no confident CZPTT track
+73022,Mirovice,,,2,track,9,,stub,board value with no confident CZPTT track
+76315,Mirošov,1,2,,platform,529,0.996,confident,
+76315,Mirošov,3,1,,platform,52,0.923,confident,
+75145,Mladotice,1,,3,track,2,1.000,too_few,
+54451,Mladá Boleslav hlavní nádraží,1,,2,track,290,0.228,unclear,
+54451,Mladá Boleslav hlavní nádraží,2,,2,track,213,0.587,review,same number as CZPTT
+54451,Mladá Boleslav hlavní nádraží,5,,5,track,120,0.342,unclear,same number as CZPTT
+54451,Mladá Boleslav hlavní nádraží,3,,2,track,113,0.248,unclear,
+54451,Mladá Boleslav hlavní nádraží,7,,5,track,54,0.407,unclear,
+54451,Mladá Boleslav hlavní nádraží,9,,5,track,3,0.667,too_few,
+54451,Mladá Boleslav hlavní nádraží,,,2,track,246,,stub,board value with no confident CZPTT track
+54451,Mladá Boleslav hlavní nádraží,,,5,track,175,,stub,board value with no confident CZPTT track
+54451,Mladá Boleslav hlavní nádraží,,,3,track,130,,stub,board value with no confident CZPTT track
+54451,Mladá Boleslav hlavní nádraží,,,4,track,118,,stub,board value with no confident CZPTT track
+54451,Mladá Boleslav hlavní nádraží,,,7,track,90,,stub,board value with no confident CZPTT track
+54451,Mladá Boleslav hlavní nádraží,,,6,track,65,,stub,board value with no confident CZPTT track
+55991,Mladá Boleslav město,1,,1,track,522,0.948,confident,same number as CZPTT
+55991,Mladá Boleslav město,3,,2,track,254,0.921,confident,
+54441,Mladá Boleslav-Debř,1,,2,track,41,0.976,confident,
+34907,Mladějov na Moravě,2,,2,track,123,0.772,confident,same number as CZPTT
+34907,Mladějov na Moravě,1,,1,track,46,1.000,confident,same number as CZPTT
+56419,Mlýny,1,,2,track,3,1.000,too_few,
+56419,Mlýny,,,2,track,4,,stub,board value with no confident CZPTT track
+54351,Mnichovo Hradiště,1,,2,track,238,0.958,confident,
+54351,Mnichovo Hradiště,3,,2,track,109,0.532,review,
+54351,Mnichovo Hradiště,,,1,track,65,,stub,board value with no confident CZPTT track
+34945,Modřice,1,3,4,platform+track,548,0.993,confident,
+34945,Modřice,2,2,3,platform+track,26,0.962,confident,
+34945,Modřice,,3,5,platform+track,8,,stub,board value with no confident CZPTT track
+34282,Mohelnice,2,2,2,platform+track,174,0.977,confident,same number as CZPTT; platform read from the equal track number
+34282,Mohelnice,1,1,3,platform+track,147,0.980,confident,
+34282,Mohelnice,,2,6,platform+track,4,,stub,board value with no confident CZPTT track
+53673,Moravany,3,1,1,platform+track,57,1.000,confident,platform read from the equal track number
+53673,Moravany,1,1,2,platform+track,7,1.000,too_few,
+53673,Moravany,6,1,1,platform+track,1,1.000,too_few,platform read from the equal track number
+53673,Moravany,,2,,platform+track,125,,stub,board value with no confident CZPTT track
+53673,Moravany,,3,,platform+track,123,,stub,board value with no confident CZPTT track
+53673,Moravany,,1,,platform+track,97,,stub,board value with no confident CZPTT track
+53673,Moravany,,1,2,platform+track,66,,stub,board value with no confident CZPTT track
+34292,Moravičany,1,2,1,platform+track,134,1.000,confident,same number as CZPTT
+34292,Moravičany,2,2,2,platform+track,127,1.000,confident,same number as CZPTT; platform read from the equal track number
+34955,Moravská Nová Ves,1,,3,track,274,0.828,confident,
+34955,Moravská Nová Ves,2,,2,track,128,0.977,confident,same number as CZPTT
+34955,Moravská Nová Ves,,,1,track,10,,stub,board value with no confident CZPTT track
+34967,Moravská Třebová,1,,1,track,130,0.938,confident,same number as CZPTT
+34967,Moravská Třebová,2,,2,track,39,0.513,review,same number as CZPTT
+34967,Moravská Třebová,,,2,track,28,,stub,board value with no confident CZPTT track
+34985,Moravské Bránice,1,,2,track,197,0.878,confident,
+34985,Moravské Bránice,2,,3,track,173,0.896,confident,
+34985,Moravské Bránice,3,,1,track,83,0.892,confident,
+34985,Moravské Bránice,,,4,track,9,,stub,board value with no confident CZPTT track
+34302,Moravský Beroun,3,,1,track,56,0.857,review,another CZPTT track maps to the same board track
+34302,Moravský Beroun,1,,2,track,38,0.842,confident,
+34302,Moravský Beroun,2,,1,track,10,0.700,review,another CZPTT track maps to the same board track
+34302,Moravský Beroun,,,1,track,60,,stub,board value with no confident CZPTT track
+34302,Moravský Beroun,,,3,track,11,,stub,board value with no confident CZPTT track
+35105,Moravský Krumlov,1,,1,track,160,1.000,confident,same number as CZPTT
+35105,Moravský Krumlov,3,,1,track,13,0.538,review,
+35105,Moravský Krumlov,,,2,track,6,,stub,board value with no confident CZPTT track
+35125,Moravský Písek,6c,1,1,platform+track,422,1.000,confident,platform read from the equal track number
+35125,Moravský Písek,1,2,4,platform+track,342,0.982,confident,
+35125,Moravský Písek,2,1,3,platform+track,60,1.000,confident,
+53399,Most,1,3,1,platform+track,590,0.746,confident,same number as CZPTT
+53399,Most,2,3,2,platform+track,302,0.758,confident,same number as CZPTT
+53399,Most,9,2,3,platform+track,258,0.450,unclear,
+53399,Most,7,1,9,platform+track,195,0.472,unclear,
+53399,Most,3,2,3,platform+track,185,0.481,unclear,same number as CZPTT
+53399,Most,11,1A,11,platform+track,89,0.775,confident,same number as CZPTT
+53399,Most,4,1,9,platform+track,71,0.451,unclear,
+53399,Most,8,4,8,platform+track,24,0.958,confident,same number as CZPTT
+53399,Most,,2,3,platform+track,334,,stub,board value with no confident CZPTT track
+53399,Most,,1,9,platform+track,313,,stub,board value with no confident CZPTT track
+53399,Most,,2,7,platform+track,132,,stub,board value with no confident CZPTT track
+53399,Most,,1B,13,platform+track,13,,stub,board value with no confident CZPTT track
+53399,Most,,4,4,platform+track,13,,stub,board value with no confident CZPTT track
+56710,Mostek,1,1,,platform,105,0.962,confident,
+56710,Mostek,3,2,,platform,32,0.938,confident,
+34104,Mosty u Jablunkova,4,1,4,platform+track,213,0.944,confident,same number as CZPTT
+34104,Mosty u Jablunkova,1,2,1,platform+track,57,0.947,confident,same number as CZPTT
+34104,Mosty u Jablunkova,2,2,2,platform+track,41,0.683,review,same number as CZPTT; platform read from the equal track number
+34104,Mosty u Jablunkova,3,,3,platform+track,8,0.625,too_few,same number as CZPTT; board shows no fixed platform for this track
+34104,Mosty u Jablunkova,4a,1,4,platform+track,8,1.000,too_few,
+34104,Mosty u Jablunkova,,2,2,platform+track,71,,stub,board value with no confident CZPTT track
+34104,Mosty u Jablunkova,,1,3,platform+track,7,,stub,board value with no confident CZPTT track
+34104,Mosty u Jablunkova,,3,3,platform+track,5,,stub,board value with no confident CZPTT track
+34104,Mosty u Jablunkova,,1,2,platform+track,3,,stub,board value with no confident CZPTT track
+54806,Mstětice,1,,2,track,410,1.000,confident,
+54806,Mstětice,2,,1,track,408,0.995,confident,
+55576,Měchenice,1,,1,track,101,1.000,confident,same number as CZPTT
+55576,Měchenice,3,,2,track,5,1.000,too_few,
+55576,Měchenice,,,2,track,5,,stub,board value with no confident CZPTT track
+53018,Mělník,3,,2,track,163,0.840,confident,
+53018,Mělník,2,,4,track,91,0.978,confident,
+53018,Mělník,1,,3,track,78,0.885,confident,
+53018,Mělník,4,,2,track,3,1.000,too_few,
+34034,Město Albrechtice,1,,3,track,19,0.842,confident,
+34034,Město Albrechtice,3,,3,track,2,1.000,too_few,same number as CZPTT
+34034,Město Albrechtice,,,2,track,3,,stub,board value with no confident CZPTT track
+35185,Napajedla,2,,3,track,126,1.000,confident,
+35185,Napajedla,1,,2,track,80,1.000,confident,
+35205,Nedakonice,2,,3,track,95,1.000,confident,
+35205,Nedakonice,1,,2,track,27,1.000,confident,
+35215,Nedvědice,1,,3,track,58,0.966,confident,
+35215,Nedvědice,2,,2,track,27,0.963,confident,same number as CZPTT
+74205,Nejdek,1,,2,track,119,0.891,confident,
+74205,Nejdek,3,,2,track,16,0.500,review,
+74205,Nejdek,,,3,track,39,,stub,board value with no confident CZPTT track
+35245,Nemotice,1,,3,track,162,1.000,review,another CZPTT track maps to the same board track
+35245,Nemotice,2,,4,track,146,1.000,confident,
+35245,Nemotice,3,,3,track,30,0.867,review,same number as CZPTT; another CZPTT track maps to the same board track
+35245,Nemotice,,,3,track,188,,stub,board value with no confident CZPTT track
+35245,Nemotice,,,2,track,4,,stub,board value with no confident CZPTT track
+73925,Nepomuk,2,,4,track,173,0.919,confident,
+73925,Nepomuk,1,,3,track,120,0.967,confident,
+73925,Nepomuk,3,,2,track,42,0.714,confident,
+73925,Nepomuk,4,,5,track,32,0.531,review,
+73925,Nepomuk,6,,6,track,9,1.000,too_few,same number as CZPTT
+73925,Nepomuk,,,6,track,40,,stub,board value with no confident CZPTT track
+73925,Nepomuk,,,5,track,27,,stub,board value with no confident CZPTT track
+54686,Neratovice,2,,1,track,332,0.892,confident,
+54686,Neratovice,1,,2,track,208,0.894,confident,
+54686,Neratovice,6,,1B,track,171,1.000,confident,
+54686,Neratovice,3,,1,track,114,0.491,unclear,
+54686,Neratovice,,,3,track,60,,stub,board value with no confident CZPTT track
+54686,Neratovice,,,4,track,28,,stub,board value with no confident CZPTT track
+35265,Nesovice,2,2,3,platform+track,238,0.996,confident,
+35265,Nesovice,3a,1,1,platform+track,177,0.949,confident,platform read from the equal track number
+35265,Nesovice,1,2,2,platform+track,76,0.342,unclear,platform read from the equal track number
+35265,Nesovice,,2,2,platform+track,27,,stub,board value with no confident CZPTT track
+35285,Nezamyslice,1,,3,track,198,0.889,confident,
+35285,Nezamyslice,4,,1,track,112,0.786,confident,
+35285,Nezamyslice,2,,2,track,73,0.795,confident,same number as CZPTT
+35285,Nezamyslice,,,4,track,8,,stub,board value with no confident CZPTT track
+35365,Nezdenice,1,,2,track,237,0.979,confident,
+35365,Nezdenice,2,,1,track,21,0.762,confident,
+76405,Nezvěstice,2,,4,track,200,0.965,confident,
+76405,Nezvěstice,1,,5,track,147,1.000,confident,
+76405,Nezvěstice,6,,2,track,131,1.000,confident,
+74272,Nová Cerekev,2,,3,track,33,0.939,confident,
+74272,Nová Cerekev,1,,2,track,8,1.000,too_few,
+74272,Nová Cerekev,,,2,track,43,,stub,board value with no confident CZPTT track
+76295,Nová Huť,91a,,1,track,22,1.000,confident,
+75892,Nová Pec,1,,3,track,24,0.917,confident,
+75892,Nová Pec,3,,3,track,2,1.000,too_few,same number as CZPTT
+74085,Nová Role,1,,3,track,129,0.581,review,
+74085,Nová Role,2,,2,track,52,0.750,confident,same number as CZPTT
+74085,Nová Role,,,3,track,112,,stub,board value with no confident CZPTT track
+74085,Nová Role,,,4,track,17,,stub,board value with no confident CZPTT track
+74182,Nová Ves u Českých Budějovic,1,,2,track,26,1.000,confident,
+74122,Nové Hrady,1,,3,track,121,1.000,confident,
+35385,Nové Město na Moravě,1,,2,track,280,0.975,confident,
+35385,Nové Město na Moravě,3,,1,track,9,1.000,too_few,
+35385,Nové Město na Moravě,,,1,track,73,,stub,board value with no confident CZPTT track
+53890,Nové Město nad Metují,2a,,1,track,37,1.000,confident,
+56789,Nový Bor,1,,2,track,162,0.975,confident,
+56789,Nový Bor,3,,3,track,34,0.706,confident,same number as CZPTT
+56430,Nový Bydžov,1,,2,track,199,0.925,confident,
+56430,Nový Bydžov,2,,2,track,5,1.000,too_few,same number as CZPTT
+56430,Nový Bydžov,,,3,track,15,,stub,board value with no confident CZPTT track
+54856,Nučice,1,1,,platform,211,1.000,confident,
+54856,Nučice,3,2,,platform,2,1.000,too_few,
+53214,Nymburk hlavní nádraží,12,2,8,platform+track,307,0.550,review,
+53214,Nymburk hlavní nádraží,3,1,2,platform+track,236,0.780,confident,
+53214,Nymburk hlavní nádraží,18,3,18,platform+track,210,0.762,confident,same number as CZPTT
+53214,Nymburk hlavní nádraží,1,1,3,platform+track,149,0.872,confident,
+53214,Nymburk hlavní nádraží,14,3,14,platform+track,144,0.757,confident,same number as CZPTT
+53214,Nymburk hlavní nádraží,2,1,4,platform+track,116,0.552,review,
+53214,Nymburk hlavní nádraží,8,2,8,platform+track,90,0.356,unclear,same number as CZPTT
+53214,Nymburk hlavní nádraží,,2,8,platform+track,218,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,2,12,platform+track,196,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,1,4,platform+track,86,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,1,2Z,platform+track,30,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,2,8V,platform+track,7,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,3,18Z,platform+track,7,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,3,18V,platform+track,5,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,2,12Z,platform+track,4,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,3,14V,platform+track,4,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,3,14Z,platform+track,4,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,1,2V,platform+track,3,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,1,3V,platform+track,3,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,2,12V,platform+track,3,,stub,board value with no confident CZPTT track
+53214,Nymburk hlavní nádraží,,2,8Z,platform+track,3,,stub,board value with no confident CZPTT track
+53840,Náchod,1,,4,track,384,0.951,confident,
+53840,Náchod,5,,2,track,289,0.955,confident,
+53840,Náchod,7a,,1,track,153,0.941,confident,
+35175,Náměšť nad Oslavou,2,,1,track,77,0.922,confident,
+35175,Náměšť nad Oslavou,3,,3,track,59,0.678,review,same number as CZPTT
+35175,Náměšť nad Oslavou,1,,2,track,22,0.455,unclear,
+35175,Náměšť nad Oslavou,,,3,track,53,,stub,board value with no confident CZPTT track
+35175,Náměšť nad Oslavou,,,2,track,22,,stub,board value with no confident CZPTT track
+33624,Návsí,4,1,4,platform+track,466,0.996,confident,same number as CZPTT
+33624,Návsí,1,2,1,platform+track,223,0.852,confident,same number as CZPTT
+33624,Návsí,5,2,5,platform+track,120,0.975,confident,same number as CZPTT
+76955,Nýrsko,1,,1,track,30,1.000,confident,same number as CZPTT
+76955,Nýrsko,2,,2,track,9,1.000,too_few,same number as CZPTT
+76955,Nýrsko,,,2,track,9,,stub,board value with no confident CZPTT track
+74595,Nýřany,1,,2,track,325,0.895,confident,
+74595,Nýřany,2,,3,track,281,1.000,confident,
+74595,Nýřany,10,,7,track,221,1.000,confident,
+74632,Obrataň,1,,2,track,1,1.000,too_few,
+56879,Okna,1,,2,track,28,1.000,confident,
+35445,Okříšky,1,1,2,platform+track,400,0.882,confident,
+35445,Okříšky,3,1,3,platform+track,56,0.571,review,same number as CZPTT
+35445,Okříšky,2,,1,platform+track,30,0.900,confident,board shows no fixed platform for this track
+35445,Okříšky,10,,1,platform+track,9,1.000,too_few,board shows no fixed platform for this track
+35445,Okříšky,,1,3,platform+track,98,,stub,board value with no confident CZPTT track
+35445,Okříšky,,2,1,platform+track,25,,stub,board value with no confident CZPTT track
+35445,Okříšky,,1,1,platform+track,11,,stub,board value with no confident CZPTT track
+55136,Olbramovice,5,,5,track,403,0.990,confident,same number as CZPTT
+55136,Olbramovice,1,,3,track,327,0.994,confident,
+55136,Olbramovice,2,,2,track,306,0.951,confident,same number as CZPTT
+55136,Olbramovice,4,,1,track,211,0.796,confident,
+55136,Olbramovice,3,,4,track,10,0.900,confident,
+34362,Olomouc hlavní nádraží,3,2,3,platform+track,700,0.830,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,1,2,1,platform+track,472,0.898,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,8,4,8,platform+track,388,0.802,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,6,4,6,platform+track,363,0.890,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,5,1,5,platform+track,323,0.854,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,2,3,2,platform+track,277,0.946,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,10,5,10,platform+track,271,0.697,review,same number as CZPTT
+34362,Olomouc hlavní nádraží,4,3,4,platform+track,270,0.819,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,12,5,12,platform+track,115,0.922,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,9,1A,9,platform+track,113,0.885,confident,same number as CZPTT
+34362,Olomouc hlavní nádraží,9b,1A,7,platform+track,9,1.000,too_few,
+34362,Olomouc hlavní nádraží,7,1A,7,platform+track,5,1.000,too_few,same number as CZPTT
+34362,Olomouc hlavní nádraží,,5,10,platform+track,212,,stub,board value with no confident CZPTT track
+34362,Olomouc hlavní nádraží,,1A,7,platform+track,28,,stub,board value with no confident CZPTT track
+75262,Omlenice,1,,2,track,55,1.000,confident,
+56880,Opatovice nad Labem-Pohřebačka,1,,3,track,208,1.000,confident,
+56880,Opatovice nad Labem-Pohřebačka,2,,2,track,10,1.000,confident,same number as CZPTT
+34194,Opava východ,9,2,9,platform+track,423,0.395,unclear,same number as CZPTT
+34194,Opava východ,11,2,11,platform+track,283,0.484,unclear,same number as CZPTT
+34194,Opava východ,15,3,15,platform+track,278,0.996,confident,same number as CZPTT
+34194,Opava východ,7,2,9,platform+track,89,0.404,unclear,
+34194,Opava východ,5,2,9,platform+track,42,0.429,unclear,
+34194,Opava východ,3,1,3,platform+track,5,0.800,too_few,same number as CZPTT
+34194,Opava východ,,2,9,platform+track,315,,stub,board value with no confident CZPTT track
+34194,Opava východ,,2,11,platform+track,254,,stub,board value with no confident CZPTT track
+34194,Opava východ,,1,7a,platform+track,164,,stub,board value with no confident CZPTT track
+34194,Opava východ,,1,3a,platform+track,71,,stub,board value with no confident CZPTT track
+34194,Opava východ,,3,13,platform+track,53,,stub,board value with no confident CZPTT track
+34194,Opava východ,,1,3,platform+track,9,,stub,board value with no confident CZPTT track
+34194,Opava východ,,1,3b,platform+track,8,,stub,board value with no confident CZPTT track
+34194,Opava východ,,1,7,platform+track,4,,stub,board value with no confident CZPTT track
+34234,Opava západ,1,2,,platform,144,0.958,confident,
+34234,Opava západ,2,1,,platform,28,1.000,confident,
+34204,Opava-Komárov,1,,1,track,299,0.990,confident,same number as CZPTT
+34204,Opava-Komárov,3,,3,track,15,0.867,confident,same number as CZPTT
+54119,Osek,1,,2,track,235,0.996,confident,
+54119,Osek,2,,1,track,18,0.889,confident,
+34364,Ostrava hlavní nádraží,1,1,1,platform+track,322,0.894,confident,same number as CZPTT; platform read from the equal track number
+34364,Ostrava hlavní nádraží,2,2,2,platform+track,244,0.787,confident,same number as CZPTT; platform read from the equal track number
+34364,Ostrava hlavní nádraží,4,2,4,platform+track,40,0.525,review,same number as CZPTT
+34364,Ostrava hlavní nádraží,3,1,1,platform+track,6,1.000,too_few,platform read from the equal track number
+34364,Ostrava hlavní nádraží,,1,,platform+track,376,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,2,,platform+track,151,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,1,3,platform+track,52,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,2,4,platform+track,31,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,4,2,platform+track,9,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,2,1,platform+track,6,,stub,board value with no confident CZPTT track
+34364,Ostrava hlavní nádraží,,4,,platform+track,5,,stub,board value with no confident CZPTT track
+34394,Ostrava střed,702,2,2,platform+track,379,0.644,review,platform read from the equal track number
+34394,Ostrava střed,701,2,3,platform+track,370,0.981,confident,
+34394,Ostrava střed,704,1,1,platform+track,339,0.903,confident,platform read from the equal track number
+34394,Ostrava střed,,2,2,platform+track,279,,stub,board value with no confident CZPTT track
+34424,Ostrava-Bartovice,8,2,8,platform+track,120,1.000,confident,same number as CZPTT
+34424,Ostrava-Bartovice,3,1,3,platform+track,93,1.000,confident,same number as CZPTT
+34414,Ostrava-Kunčice,3,,4,track,710,0.986,confident,
+34414,Ostrava-Kunčice,1,,3,track,601,0.854,confident,
+34414,Ostrava-Kunčice,2,,2,track,416,1.000,confident,same number as CZPTT
+34414,Ostrava-Kunčice,5,,5,track,398,0.997,confident,same number as CZPTT
+34414,Ostrava-Kunčice,,,1,track,3,,stub,board value with no confident CZPTT track
+34393,Ostrava-Stodolní,91,,1,track,381,0.976,confident,
+34393,Ostrava-Stodolní,92,,2,track,29,1.000,confident,
+34434,Ostrava-Svinov,6,2,8,platform+track,1000,0.431,unclear,
+34434,Ostrava-Svinov,1,4,1,platform+track,712,0.930,confident,same number as CZPTT
+34434,Ostrava-Svinov,2,3,2,platform+track,648,0.927,confident,same number as CZPTT
+34434,Ostrava-Svinov,8,2,8,platform+track,332,0.584,review,same number as CZPTT
+34434,Ostrava-Svinov,3,4,3,platform+track,265,0.392,unclear,same number as CZPTT
+34434,Ostrava-Svinov,12,1,12,platform+track,171,0.532,review,same number as CZPTT
+34434,Ostrava-Svinov,4,3,4,platform+track,19,0.632,review,same number as CZPTT
+34434,Ostrava-Svinov,14,2,6,platform+track,5,0.800,too_few,
+34434,Ostrava-Svinov,,2,8,platform+track,714,,stub,board value with no confident CZPTT track
+34434,Ostrava-Svinov,,2,6,platform+track,405,,stub,board value with no confident CZPTT track
+34434,Ostrava-Svinov,,3,4,platform+track,366,,stub,board value with no confident CZPTT track
+34434,Ostrava-Svinov,,4,3,platform+track,254,,stub,board value with no confident CZPTT track
+34434,Ostrava-Svinov,,1,12,platform+track,94,,stub,board value with no confident CZPTT track
+34434,Ostrava-Svinov,,1,14,platform+track,45,,stub,board value with no confident CZPTT track
+34444,Ostrava-Třebovice,1,,1,track,31,1.000,confident,same number as CZPTT
+35044,Ostrava-Vítkovice,1,2,1,platform+track,497,1.000,confident,same number as CZPTT
+35044,Ostrava-Vítkovice,2,2,2,platform+track,12,1.000,confident,same number as CZPTT; platform read from the equal track number
+34464,Ostravice,1,,1,track,40,1.000,confident,same number as CZPTT
+55540,Ostroměř,1,,4,track,56,0.929,confident,
+55540,Ostroměř,2,,3,track,49,0.939,confident,
+55540,Ostroměř,5,,6,track,35,0.829,confident,
+55540,Ostroměř,4,,2,track,29,0.966,confident,
+55540,Ostroměř,3,,5,track,7,0.857,too_few,
+55540,Ostroměř,,,5,track,11,,stub,board value with no confident CZPTT track
+75855,Ostrov nad Ohří,1,,4,track,43,0.907,confident,
+75855,Ostrov nad Ohří,,,3,track,18,,stub,board value with no confident CZPTT track
+35505,Ostrov nad Oslavou,1,,1,track,99,1.000,confident,same number as CZPTT
+35505,Ostrov nad Oslavou,2,,2,track,98,0.959,confident,same number as CZPTT
+35555,Ostrožská Nová Ves,1,,2,track,245,0.963,confident,
+35555,Ostrožská Nová Ves,3,,1,track,49,0.898,confident,
+34472,Ostružná,1,,2,track,252,0.996,confident,
+34472,Ostružná,3,,2,track,16,0.625,review,
+34472,Ostružná,,,1,track,7,,stub,board value with no confident CZPTT track
+35575,Otrokovice,5b,1,1,platform+track,424,0.974,confident,platform read from the equal track number
+35575,Otrokovice,2,2,4,platform+track,402,0.943,confident,
+35575,Otrokovice,1,1,3,platform+track,109,0.734,confident,
+35575,Otrokovice,4,2,5,platform+track,65,0.862,confident,
+35575,Otrokovice,3,1,1,platform+track,33,0.545,review,platform read from the equal track number
+35575,Otrokovice,,1,2,platform+track,32,,stub,board value with no confident CZPTT track
+54516,Otvovice,1,,2,track,46,0.891,confident,
+54516,Otvovice,2,,1,track,3,1.000,too_few,
+54516,Otvovice,,,1,track,22,,stub,board value with no confident CZPTT track
+74915,Ošelín,1,,1,track,38,1.000,confident,same number as CZPTT
+74915,Ošelín,2,,2,track,32,1.000,confident,same number as CZPTT
+53644,Pardubice centrum,12a,,2,track,584,0.769,review,another CZPTT track maps to the same board track
+53644,Pardubice centrum,10a,,2,track,427,0.766,review,another CZPTT track maps to the same board track
+53644,Pardubice centrum,,,2,track,842,,stub,board value with no confident CZPTT track
+53644,Pardubice centrum,,,1,track,238,,stub,board value with no confident CZPTT track
+53613,Pardubice hlavní nádraží,2,,7,track,758,0.917,confident,
+53613,Pardubice hlavní nádraží,12,,3,track,675,0.920,confident,
+53613,Pardubice hlavní nádraží,1,,8,track,656,0.925,confident,
+53613,Pardubice hlavní nádraží,10,,3,track,622,0.534,review,
+53613,Pardubice hlavní nádraží,3,,9,track,498,0.771,confident,
+53613,Pardubice hlavní nádraží,4,,6,track,295,0.749,confident,
+53613,Pardubice hlavní nádraží,8,,6,track,44,0.341,unclear,
+53613,Pardubice hlavní nádraží,16,,1,track,19,0.684,review,
+53613,Pardubice hlavní nádraží,17,,11,track,10,0.600,review,
+53613,Pardubice hlavní nádraží,,,4,track,354,,stub,board value with no confident CZPTT track
+53613,Pardubice hlavní nádraží,,,5,track,52,,stub,board value with no confident CZPTT track
+53613,Pardubice hlavní nádraží,,,11,track,29,,stub,board value with no confident CZPTT track
+53613,Pardubice hlavní nádraží,,,1,track,13,,stub,board value with no confident CZPTT track
+53613,Pardubice hlavní nádraží,,,10,track,12,,stub,board value with no confident CZPTT track
+54613,Pardubice-Rosice nad Labem,2,,2,track,689,0.977,confident,same number as CZPTT
+54613,Pardubice-Rosice nad Labem,1,,3,track,221,0.928,confident,
+54613,Pardubice-Rosice nad Labem,4,,1,track,63,0.825,confident,
+54613,Pardubice-Rosice nad Labem,3,,4,track,29,0.828,confident,
+34514,Paskov,1,,2,track,108,1.000,confident,
+34514,Paskov,2,,3,track,45,0.600,review,
+34514,Paskov,,,3,track,27,,stub,board value with no confident CZPTT track
+74925,Pavlovice,1a,,1,track,47,1.000,confident,
+74925,Pavlovice,3,,3,track,47,1.000,confident,same number as CZPTT
+73895,Pačejov,1,,2,track,83,1.000,confident,
+73895,Pačejov,2,,1,track,24,1.000,confident,
+74252,Pelhřimov,1,,2,track,50,0.780,review,another CZPTT track maps to the same board track
+74252,Pelhřimov,3,,2,track,10,0.700,review,another CZPTT track maps to the same board track
+74252,Pelhřimov,,,2,track,53,,stub,board value with no confident CZPTT track
+74252,Pelhřimov,,,3,track,18,,stub,board value with no confident CZPTT track
+75816,Perštejn,2,,1,track,85,1.000,confident,
+75816,Perštejn,1,,2,track,31,1.000,confident,
+53116,Pečky,4,,1,platform+track,127,0.732,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53116,Pečky,5a,3,5,platform+track,98,0.847,confident,
+53116,Pečky,1,,1,platform+track,27,0.704,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53116,Pečky,3,2,3,platform+track,4,1.000,too_few,same number as CZPTT
+53116,Pečky,,1,,platform+track,216,,stub,board value with no confident CZPTT track
+53116,Pečky,,2,,platform+track,161,,stub,board value with no confident CZPTT track
+53116,Pečky,,3,,platform+track,100,,stub,board value with no confident CZPTT track
+53116,Pečky,,1,1,platform+track,98,,stub,board value with no confident CZPTT track
+53116,Pečky,,1,2,platform+track,34,,stub,board value with no confident CZPTT track
+53116,Pečky,,2,1,platform+track,19,,stub,board value with no confident CZPTT track
+53116,Pečky,,3,7,platform+track,15,,stub,board value with no confident CZPTT track
+53116,Pečky,,2,3,platform+track,12,,stub,board value with no confident CZPTT track
+73602,Planá nad Lužnicí,2,,3,track,428,1.000,confident,
+73602,Planá nad Lužnicí,1,,2,track,388,1.000,confident,
+74945,Planá u Mariánských Lázní,3a,2,3,platform+track,235,0.911,confident,
+74945,Planá u Mariánských Lázní,1,2,1,platform+track,152,0.901,confident,same number as CZPTT
+74945,Planá u Mariánských Lázní,3,2,3,platform+track,17,0.941,confident,same number as CZPTT
+74945,Planá u Mariánských Lázní,,1,2,platform+track,21,,stub,board value with no confident CZPTT track
+75115,Plasy,1,,2,track,104,0.808,confident,
+75115,Plasy,2,,1,track,97,1.000,confident,
+73275,Plzeň hlavní nádraží,6,,2,track,501,0.916,confident,
+73275,Plzeň hlavní nádraží,103,,12,track,443,0.971,confident,
+73275,Plzeň hlavní nádraží,4,,3,track,423,0.960,confident,
+73275,Plzeň hlavní nádraží,102a,,10,track,271,0.893,confident,
+73275,Plzeň hlavní nádraží,8,,1,track,255,0.894,confident,
+73275,Plzeň hlavní nádraží,2,,4,track,247,0.895,confident,
+73275,Plzeň hlavní nádraží,1,,5,track,142,0.866,confident,
+73275,Plzeň hlavní nádraží,101a,,11,track,132,0.848,confident,
+73275,Plzeň hlavní nádraží,102,,10,track,119,0.924,confident,
+73275,Plzeň hlavní nádraží,3,,6,track,119,0.924,confident,
+73275,Plzeň hlavní nádraží,5,,7,track,78,0.885,confident,
+73275,Plzeň hlavní nádraží,101,,11,track,72,0.833,confident,
+73275,Plzeň hlavní nádraží,106,,8,track,57,0.789,confident,
+73275,Plzeň hlavní nádraží,104,,9,track,56,0.857,confident,
+73275,Plzeň hlavní nádraží,1b,,5,track,20,0.600,review,
+74655,Plzeň-Jižní Předměstí,511,4,,platform,338,0.956,confident,
+74655,Plzeň-Jižní Předměstí,512,3,,platform,330,0.994,confident,
+74655,Plzeň-Jižní Předměstí,502,1,,platform,293,0.997,confident,
+74655,Plzeň-Jižní Předměstí,501,2,,platform,224,0.973,confident,
+74815,Plzeň-Křimice,1,,2,track,93,1.000,confident,
+74815,Plzeň-Křimice,2,,1,track,60,0.933,confident,
+74815,Plzeň-Křimice,,,3,track,3,,stub,board value with no confident CZPTT track
+75525,Poběžovice,2,,3,track,137,0.854,confident,
+75525,Poběžovice,1,,2,track,111,0.829,confident,
+75525,Poběžovice,4,,4,track,49,0.816,confident,same number as CZPTT
+73795,Pocinovice,1,,1,track,169,1.000,confident,same number as CZPTT
+73795,Pocinovice,2,,2,track,2,1.000,too_few,same number as CZPTT
+75236,Podbořany,1,,2,track,42,1.000,confident,
+35605,Podivín,2,3,5,platform+track,202,0.990,confident,
+35605,Podivín,1,2,4,platform+track,76,0.961,confident,
+35605,Podivín,6,3,6,platform+track,5,0.800,too_few,same number as CZPTT
+35605,Podivín,,3,6,platform+track,5,,stub,board value with no confident CZPTT track
+35605,Podivín,,1,3,platform+track,4,,stub,board value with no confident CZPTT track
+53234,Poděbrady,2,2,4,platform+track,232,0.927,confident,
+53234,Poděbrady,1,1,3,platform+track,124,0.984,confident,
+53234,Poděbrady,4,2,5,platform+track,9,1.000,too_few,
+53234,Poděbrady,,2,,platform+track,452,,stub,board value with no confident CZPTT track
+53234,Poděbrady,,1,,platform+track,115,,stub,board value with no confident CZPTT track
+53234,Poděbrady,,2,5,platform+track,31,,stub,board value with no confident CZPTT track
+35637,Pohled,1,,2,track,89,1.000,confident,
+35637,Pohled,2,,1,track,82,1.000,confident,
+55063,Polička,2,,2,track,87,0.805,review,same number as CZPTT; another CZPTT track maps to the same board track
+55063,Polička,1,,2,track,57,0.982,review,another CZPTT track maps to the same board track
+55063,Polička,,,2,track,126,,stub,board value with no confident CZPTT track
+55063,Polička,,,3,track,19,,stub,board value with no confident CZPTT track
+75962,Polná na Šumavě,1,,1,track,51,0.961,confident,same number as CZPTT
+34544,Polom,1,3,1,platform+track,84,1.000,confident,same number as CZPTT
+34544,Polom,,2,,platform+track,45,,stub,board value with no confident CZPTT track
+34544,Polom,,1,,platform+track,8,,stub,board value with no confident CZPTT track
+35512,Postřelmov,1,,1,track,168,0.827,confident,same number as CZPTT
+35512,Postřelmov,2,,2,track,108,0.870,confident,same number as CZPTT
+53280,Potštejn,1,,2,track,58,0.948,confident,
+53280,Potštejn,2,,3,track,35,0.771,confident,
+55769,Povrly,1,,2,track,203,0.985,confident,
+55769,Povrly,2,,3,track,191,0.979,confident,
+55769,Povrly,,,4,track,4,,stub,board value with no confident CZPTT track
+55769,Povrly,,,1,track,3,,stub,board value with no confident CZPTT track
+53096,Poříčany,4,,5,track,364,0.986,confident,
+53096,Poříčany,2,,4,track,183,0.727,confident,
+53096,Poříčany,1,,3,track,70,0.857,confident,
+53096,Poříčany,3,,2,track,53,0.792,confident,
+53096,Poříčany,6,,6,track,20,0.850,confident,same number as CZPTT
+53096,Poříčany,5,,1,track,5,0.800,too_few,
+53096,Poříčany,8,,6,track,5,0.600,too_few,
+53096,Poříčany,,,1,track,36,,stub,board value with no confident CZPTT track
+73832,Prachatice,1,,2,track,92,0.674,review,
+73832,Prachatice,3,,2,track,15,1.000,confident,
+73832,Prachatice,,,3,track,30,,stub,board value with no confident CZPTT track
+55819,Prackovice nad Labem,1,2,,platform,131,0.985,confident,
+55819,Prackovice nad Labem,2,3,,platform,62,1.000,confident,
+57236,Praha Masarykovo nádraží,1,,1,track,146,0.774,confident,same number as CZPTT
+57236,Praha Masarykovo nádraží,2,,2,track,137,0.504,review,same number as CZPTT
+57236,Praha Masarykovo nádraží,9,,10,track,133,1.000,review,another CZPTT track maps to the same board track
+57236,Praha Masarykovo nádraží,309,,1a,track,76,0.987,confident,
+57236,Praha Masarykovo nádraží,8,,10,track,17,1.000,review,another CZPTT track maps to the same board track
+57236,Praha Masarykovo nádraží,,,10,track,155,,stub,board value with no confident CZPTT track
+57236,Praha Masarykovo nádraží,,,2,track,102,,stub,board value with no confident CZPTT track
+57076,Praha hlavní nádraží,9,1,,platform,617,0.699,review,
+57076,Praha hlavní nádraží,7,2,,platform,414,0.688,review,
+57076,Praha hlavní nádraží,1,2,,platform,400,0.850,confident,
+57076,Praha hlavní nádraží,2b,3,,platform,357,0.745,confident,
+57076,Praha hlavní nádraží,14b,4,,platform,353,0.782,confident,
+57076,Praha hlavní nádraží,8b,3,,platform,347,0.885,confident,
+57076,Praha hlavní nádraží,32b,7,,platform,333,0.787,confident,
+57076,Praha hlavní nádraží,24,5,,platform,321,0.794,confident,
+57076,Praha hlavní nádraží,26b,6,,platform,309,0.874,confident,
+57076,Praha hlavní nádraží,20,4,,platform,299,0.819,confident,
+57076,Praha hlavní nádraží,24b,5,,platform,281,0.858,confident,
+57076,Praha hlavní nádraží,2,3,,platform,279,0.771,confident,
+57076,Praha hlavní nádraží,30b,7,,platform,262,0.760,confident,
+57076,Praha hlavní nádraží,22b,5,,platform,258,0.829,confident,
+57076,Praha hlavní nádraží,28,6,,platform,244,0.898,confident,
+57076,Praha hlavní nádraží,20b,4,,platform,241,0.830,confident,
+57076,Praha hlavní nádraží,1b,2,,platform,225,0.693,review,
+57076,Praha hlavní nádraží,26,6,,platform,223,0.834,confident,
+57076,Praha hlavní nádraží,30,7,,platform,211,0.810,confident,
+57076,Praha hlavní nádraží,28b,6,,platform,199,0.693,review,
+57076,Praha hlavní nádraží,11a,1A,,platform,168,0.857,confident,
+57076,Praha hlavní nádraží,8,3,,platform,133,0.684,review,
+57076,Praha hlavní nádraží,22,5,,platform,124,0.927,confident,
+57076,Praha hlavní nádraží,14,4,,platform,108,0.722,confident,
+57076,Praha hlavní nádraží,32,7,,platform,107,0.916,confident,
+57076,Praha hlavní nádraží,13a,1A,,platform,91,0.703,confident,
+57076,Praha hlavní nádraží,9b,1,,platform,55,0.600,review,
+57076,Praha hlavní nádraží,13b,1B,,platform,52,1.000,confident,
+57076,Praha hlavní nádraží,7b,2,,platform,22,0.818,confident,
+57076,Praha hlavní nádraží,,1,,platform,633,,stub,board value with no confident CZPTT track
+57016,Praha-Braník,1,2,,platform,79,0.975,confident,
+57016,Praha-Braník,3,1,,platform,3,0.667,too_few,
+57016,Praha-Braník,,1,,platform,4,,stub,board value with no confident CZPTT track
+57036,Praha-Bubny,3,,2,track,148,0.655,review,
+57036,Praha-Bubny,1,,4,track,89,0.528,review,
+57036,Praha-Bubny,5,,1,track,52,0.846,confident,
+57036,Praha-Bubny,2,,3,track,8,0.625,too_few,
+57036,Praha-Bubny,,,2,track,108,,stub,board value with no confident CZPTT track
+57036,Praha-Bubny,,,3,track,53,,stub,board value with no confident CZPTT track
+57036,Praha-Bubny,,,4,track,50,,stub,board value with no confident CZPTT track
+53016,Praha-Běchovice,2,2,,platform,726,1.000,confident,
+53016,Praha-Běchovice,1,1,,platform,459,1.000,confident,
+53016,Praha-Běchovice,3,1,,platform,244,1.000,confident,
+53006,Praha-Běchovice střed,1b,1,,platform,376,1.000,confident,
+53006,Praha-Běchovice střed,2b,2,,platform,358,1.000,confident,
+57066,Praha-Dejvice,1,,4,track,149,0.879,confident,
+57066,Praha-Dejvice,2,,3,track,19,0.842,confident,
+57261,Praha-Eden,101,,2,track,482,1.000,confident,
+57261,Praha-Eden,102,,1,track,424,0.983,confident,
+57261,Praha-Eden,,,3,track,7,,stub,board value with no confident CZPTT track
+57256,Praha-Holešovice,2,3,,platform,445,1.000,confident,
+57256,Praha-Holešovice,4,3,,platform,37,0.784,confident,
+57256,Praha-Holešovice,5,1,,platform,28,0.821,confident,
+57256,Praha-Holešovice,3,2,,platform,12,0.500,review,
+57256,Praha-Holešovice,1,2,,platform,8,1.000,too_few,
+57256,Praha-Holešovice,,2,,platform,51,,stub,board value with no confident CZPTT track
+54826,Praha-Horní Počernice,1,,1,track,412,1.000,confident,same number as CZPTT
+54826,Praha-Horní Počernice,2,,2,track,408,0.998,confident,same number as CZPTT
+57096,Praha-Hostivař,1,1,1,platform+track,485,0.988,confident,same number as CZPTT; platform read from the equal track number
+57096,Praha-Hostivař,2,2,2,platform+track,456,1.000,confident,same number as CZPTT; platform read from the equal track number
+57096,Praha-Hostivař,6,2,6,platform+track,133,0.992,confident,same number as CZPTT
+57096,Praha-Hostivař,,1,3,platform+track,6,,stub,board value with no confident CZPTT track
+57287,Praha-Kačerov,102,,2,track,28,1.000,confident,
+57176,Praha-Libeň,1,3,,platform,1184,1.000,confident,
+57176,Praha-Libeň,3,3,,platform,1033,0.998,confident,
+57176,Praha-Libeň,2,2,,platform,700,0.996,confident,
+57176,Praha-Libeň,0,2,,platform,587,0.954,confident,
+57176,Praha-Libeň,6,1,,platform,455,0.892,confident,
+57176,Praha-Libeň,8,1,,platform,75,1.000,confident,
+57386,Praha-Modřany zastávka,1a,,1,track,220,0.686,review,
+57386,Praha-Modřany zastávka,3a,,2,track,209,0.995,confident,
+57386,Praha-Modřany zastávka,,,1,track,152,,stub,board value with no confident CZPTT track
+53256,Praha-Radotín,6,,5,track,440,0.877,confident,
+53256,Praha-Radotín,3,,2,track,50,0.460,unclear,
+53256,Praha-Radotín,,,3,track,45,,stub,board value with no confident CZPTT track
+53256,Praha-Radotín,,,2,track,31,,stub,board value with no confident CZPTT track
+53256,Praha-Radotín,,,1,track,25,,stub,board value with no confident CZPTT track
+53256,Praha-Radotín,,,4,track,3,,stub,board value with no confident CZPTT track
+57206,Praha-Ruzyně,1,,4,track,53,0.925,confident,
+57206,Praha-Ruzyně,2,,3,track,29,0.793,confident,
+54766,Praha-Satalice,1,,1,track,240,0.767,confident,same number as CZPTT
+54766,Praha-Satalice,3,,2,track,170,0.635,review,
+54766,Praha-Satalice,,,2,track,180,,stub,board value with no confident CZPTT track
+57226,Praha-Smíchov,8,,8,track,413,0.794,confident,same number as CZPTT
+57226,Praha-Smíchov,4,,6,track,329,0.982,confident,
+57226,Praha-Smíchov,50,,4,track,222,0.932,confident,
+57226,Praha-Smíchov,6,,7,track,207,0.860,confident,
+57226,Praha-Smíchov,2,,5,track,95,0.958,confident,
+57146,Praha-Stodůlky,3,,2,track,268,1.000,confident,
+57146,Praha-Stodůlky,1,,1,track,96,0.948,confident,same number as CZPTT
+54956,Praha-Uhříněves,1,2,3,platform+track,479,0.996,confident,
+54956,Praha-Uhříněves,2,1,1,platform+track,458,0.993,confident,platform read from the equal track number
+54956,Praha-Uhříněves,0,,2,platform+track,8,1.000,too_few,board shows no fixed platform for this track
+54956,Praha-Uhříněves,,2,2,platform+track,13,,stub,board value with no confident CZPTT track
+57266,Praha-Veleslavín,3,,2,track,64,0.984,review,another CZPTT track maps to the same board track
+57266,Praha-Veleslavín,5,,2,track,29,0.724,review,another CZPTT track maps to the same board track
+57266,Praha-Veleslavín,1,,1,track,1,1.000,too_few,same number as CZPTT
+57266,Praha-Veleslavín,,,2,track,116,,stub,board value with no confident CZPTT track
+57266,Praha-Veleslavín,,,1,track,12,,stub,board value with no confident CZPTT track
+57276,Praha-Vršovice,1,,2,track,881,0.963,confident,
+57276,Praha-Vršovice,2,,1,track,419,1.000,confident,
+57276,Praha-Vršovice,5,,4,track,407,0.860,confident,
+57276,Praha-Vršovice,7,,5,track,255,0.973,confident,
+57276,Praha-Vršovice,11,,7,track,246,0.825,confident,
+57276,Praha-Vršovice,9,,6,track,141,0.929,confident,
+57276,Praha-Vršovice,3,,3,track,97,0.876,confident,same number as CZPTT
+57316,Praha-Vysočany,1,,2,track,730,0.967,confident,
+57316,Praha-Vysočany,0,,3,track,369,0.984,confident,
+57316,Praha-Vysočany,3,,1,track,181,0.884,confident,
+57316,Praha-Vysočany,2,,4,track,173,0.936,confident,
+57316,Praha-Vysočany,,,5,track,3,,stub,board value with no confident CZPTT track
+57037,Praha-Výstaviště,3c,,2,track,185,1.000,confident,
+57037,Praha-Výstaviště,5c,,1,track,20,1.000,confident,
+57279,Praha-Zahradní Město,101,,2,track,615,1.000,confident,
+57279,Praha-Zahradní Město,102,,1,track,563,0.986,confident,
+57279,Praha-Zahradní Město,201,,4,track,145,0.924,confident,
+57279,Praha-Zahradní Město,202,,3,track,24,1.000,confident,
+55536,Praha-Zbraslav,1,,2,track,139,0.928,confident,
+55536,Praha-Zbraslav,3,,2,track,4,1.000,too_few,
+55536,Praha-Zbraslav,,,1,track,10,,stub,board value with no confident CZPTT track
+54046,Praha-Zličín,1a,,2,track,335,0.988,confident,
+54046,Praha-Zličín,2,,1,track,29,1.000,confident,
+57336,Praha-Čakovice,1,,2,track,280,0.946,review,another CZPTT track maps to the same board track
+57336,Praha-Čakovice,5,,4,track,51,1.000,confident,
+57336,Praha-Čakovice,3,,2,track,46,0.957,review,another CZPTT track maps to the same board track
+57336,Praha-Čakovice,,,2,track,324,,stub,board value with no confident CZPTT track
+57336,Praha-Čakovice,,,3,track,17,,stub,board value with no confident CZPTT track
+54926,Praha-Řeporyje,1,1,,platform,212,1.000,confident,
+54926,Praha-Řeporyje,4,2,,platform,147,1.000,confident,
+53026,Praha-Žvahov,1,,1,track,298,0.980,confident,same number as CZPTT
+53026,Praha-Žvahov,3,,2,track,72,1.000,confident,
+34652,Prosenice,1,2,1,platform+track,119,1.000,confident,same number as CZPTT
+34652,Prosenice,2,2,2,platform+track,71,1.000,confident,same number as CZPTT; platform read from the equal track number
+35705,Prostějov hlavní nádraží,1,,5,track,216,0.903,confident,
+35705,Prostějov hlavní nádraží,3,,6,track,110,0.709,confident,
+35705,Prostějov hlavní nádraží,6,,2,track,82,0.720,confident,
+35705,Prostějov hlavní nádraží,4,,3,track,51,0.667,review,
+35705,Prostějov hlavní nádraží,2,,4,track,36,0.556,review,
+35705,Prostějov hlavní nádraží,,,4,track,55,,stub,board value with no confident CZPTT track
+35705,Prostějov hlavní nádraží,,,3,track,48,,stub,board value with no confident CZPTT track
+73382,Protivín,1,,3,track,157,0.611,review,
+73382,Protivín,3,,2,track,80,0.475,unclear,
+73382,Protivín,5,,1,track,39,0.692,review,
+73382,Protivín,2,,4,track,33,0.818,confident,
+73382,Protivín,5b,,1,track,7,1.000,too_few,
+73382,Protivín,,,3,track,141,,stub,board value with no confident CZPTT track
+73382,Protivín,,,2,track,50,,stub,board value with no confident CZPTT track
+73382,Protivín,,,1,track,43,,stub,board value with no confident CZPTT track
+33394,Pržno,3,,1,track,15,1.000,confident,
+35775,Ptení,3,,1,track,31,1.000,confident,
+75652,Písek,1,,3,track,301,0.814,confident,
+75652,Písek,3,,2,track,216,0.718,confident,
+75652,Písek,4,,5,track,94,0.830,confident,
+75652,Písek,2,,4,track,60,0.800,confident,
+75425,Pňovany,4,2,4,platform+track,120,1.000,confident,same number as CZPTT
+75425,Pňovany,2,2,2,platform+track,31,0.903,confident,same number as CZPTT; platform read from the equal track number
+75425,Pňovany,3,1,3,platform+track,12,1.000,confident,same number as CZPTT
+53513,Přelouč,5,1,1,platform+track,105,0.990,confident,platform read from the equal track number
+53513,Přelouč,3,1,2,platform+track,90,0.922,confident,
+53513,Přelouč,2,2,4,platform+track,89,0.944,confident,
+53513,Přelouč,4,2,5,platform+track,65,0.969,confident,
+53513,Přelouč,1,1,3,platform+track,37,0.892,confident,
+53513,Přelouč,,1,,platform+track,327,,stub,board value with no confident CZPTT track
+53513,Přelouč,,2,,platform+track,98,,stub,board value with no confident CZPTT track
+34662,Přerov,3,1,3,platform+track,470,0.694,review,same number as CZPTT
+34662,Přerov,12a,4,12,platform+track,338,0.624,review,
+34662,Přerov,4,2,4,platform+track,336,0.509,review,same number as CZPTT
+34662,Přerov,8,3,8,platform+track,271,0.539,review,same number as CZPTT
+34662,Přerov,5,1A,5,platform+track,204,0.721,confident,same number as CZPTT
+34662,Přerov,12,4,12,platform+track,145,0.448,unclear,same number as CZPTT
+34662,Přerov,10,4,14,platform+track,133,0.504,review,
+34662,Přerov,6,2,6,platform+track,1,1.000,too_few,same number as CZPTT
+34662,Přerov,,1,3,platform+track,408,,stub,board value with no confident CZPTT track
+34662,Přerov,,2,4,platform+track,384,,stub,board value with no confident CZPTT track
+34662,Přerov,,4,12,platform+track,303,,stub,board value with no confident CZPTT track
+34662,Přerov,,3,10,platform+track,285,,stub,board value with no confident CZPTT track
+34662,Přerov,,3,8,platform+track,245,,stub,board value with no confident CZPTT track
+34662,Přerov,,2,6,platform+track,181,,stub,board value with no confident CZPTT track
+34662,Přerov,,4,14,platform+track,166,,stub,board value with no confident CZPTT track
+75355,Přeštice,1,,2,track,153,0.967,confident,
+75355,Přeštice,3,,1,track,68,0.897,confident,
+75355,Přeštice,,,3,track,6,,stub,board value with no confident CZPTT track
+35737,Přibyslav,2,,2,track,309,0.997,confident,same number as CZPTT
+35737,Přibyslav,1,,3,track,86,1.000,confident,
+34574,Příbor,3,,1,track,267,0.959,confident,
+34574,Příbor,1,,2,track,47,1.000,confident,
+76904,Příbram,1,,2,track,62,0.677,review,
+76904,Příbram,3,,3,track,29,0.966,confident,same number as CZPTT
+76904,Příbram,,,2,track,48,,stub,board value with no confident CZPTT track
+76345,Příkosice,1,,2,track,218,0.977,confident,
+76345,Příkosice,3,,1,track,145,0.910,confident,
+54332,Příšovice,1,,1,track,22,1.000,confident,same number as CZPTT
+76094,Rakovník,5,,2,track,151,0.629,review,
+76094,Rakovník,2,,5,track,111,0.595,review,
+76094,Rakovník,3,,3,track,111,0.405,unclear,same number as CZPTT
+76094,Rakovník,1,,4,track,80,0.362,unclear,
+76094,Rakovník,4,,2,track,14,0.357,unclear,
+76094,Rakovník,,,5,track,134,,stub,board value with no confident CZPTT track
+76094,Rakovník,,,2,track,124,,stub,board value with no confident CZPTT track
+76094,Rakovník,,,3,track,88,,stub,board value with no confident CZPTT track
+76094,Rakovník,,,4,track,79,,stub,board value with no confident CZPTT track
+76094,Rakovník,,,6,track,74,,stub,board value with no confident CZPTT track
+35835,Rakšice,1,,2,track,277,0.982,confident,
+35835,Rakšice,3,,1,track,5,1.000,too_few,
+35835,Rakšice,,,1,track,10,,stub,board value with no confident CZPTT track
+35855,Rapotice,1,,2,track,110,1.000,confident,
+35855,Rapotice,2,,2,track,5,1.000,too_few,same number as CZPTT
+35855,Rapotice,3,,3,track,3,1.000,too_few,same number as CZPTT
+35855,Rapotice,,,3,track,16,,stub,board value with no confident CZPTT track
+54812,Raspenava,1,1,,platform,144,0.965,confident,
+54812,Raspenava,3,2,,platform,26,0.962,confident,
+54812,Raspenava,5,1,,platform,20,0.400,unclear,
+54812,Raspenava,,3,,platform,8,,stub,board value with no confident CZPTT track
+73412,Ražice,1,,3,track,76,0.711,confident,
+73412,Ražice,2,,3,track,16,0.562,review,
+73412,Ražice,,,2,track,22,,stub,board value with no confident CZPTT track
+73412,Ražice,,,1,track,4,,stub,board value with no confident CZPTT track
+73412,Ražice,,,4,track,3,,stub,board value with no confident CZPTT track
+35875,Rohatec,1,,3,track,136,0.610,review,
+35875,Rohatec,2,,4,track,101,0.980,confident,
+35875,Rohatec,3,,2,track,16,0.562,review,
+35875,Rohatec,,,3,track,83,,stub,board value with no confident CZPTT track
+35875,Rohatec,,,2,track,77,,stub,board value with no confident CZPTT track
+73205,Rokycany,2,2,2,platform+track,284,0.982,confident,same number as CZPTT; platform read from the equal track number
+73205,Rokycany,1,3,1,platform+track,280,0.982,confident,same number as CZPTT
+73205,Rokycany,3,,3,platform+track,245,0.984,confident,same number as CZPTT; board shows no fixed platform for this track
+73205,Rokycany,6,1,6,platform+track,103,0.981,confident,same number as CZPTT
+73205,Rokycany,4,2,4,platform+track,71,0.845,confident,same number as CZPTT
+73205,Rokycany,3a,,3,platform+track,36,1.000,confident,board shows no fixed platform for this track
+73205,Rokycany,,3,3,platform+track,229,,stub,board value with no confident CZPTT track
+73205,Rokycany,,3A,3,platform+track,48,,stub,board value with no confident CZPTT track
+54257,Roudnice nad Labem,1,,3,track,226,0.889,confident,
+54257,Roudnice nad Labem,2,,4,track,136,0.949,confident,
+54257,Roudnice nad Labem,5,,1,track,136,1.000,confident,
+54257,Roudnice nad Labem,3,,2,track,54,0.556,review,
+54257,Roudnice nad Labem,4,,2,track,37,0.676,review,
+54257,Roudnice nad Labem,,,2,track,94,,stub,board value with no confident CZPTT track
+54257,Roudnice nad Labem,,,5,track,38,,stub,board value with no confident CZPTT track
+54943,Rozsochatec,1,,2,track,122,0.943,review,another CZPTT track maps to the same board track
+54943,Rozsochatec,3,,2,track,30,1.000,review,another CZPTT track maps to the same board track
+54943,Rozsochatec,,,2,track,145,,stub,board value with no confident CZPTT track
+54943,Rozsochatec,,,1,track,7,,stub,board value with no confident CZPTT track
+54466,Roztoky u Prahy,2,,3,track,328,0.988,confident,
+54466,Roztoky u Prahy,1,,2,track,298,0.983,confident,
+54466,Roztoky u Prahy,4,,1,track,225,0.920,review,another CZPTT track maps to the same board track
+54466,Roztoky u Prahy,3,,1,track,13,1.000,review,another CZPTT track maps to the same board track
+54466,Roztoky u Prahy,,,1,track,224,,stub,board value with no confident CZPTT track
+54466,Roztoky u Prahy,,,4,track,17,,stub,board value with no confident CZPTT track
+34782,Rožnov pod Radhoštěm,1,,1,track,34,1.000,confident,same number as CZPTT
+34812,Ruda nad Moravou,1,,2,track,181,0.994,confident,
+34812,Ruda nad Moravou,2a,,2,track,10,0.600,review,
+34812,Ruda nad Moravou,2,,1,track,9,1.000,too_few,
+34812,Ruda nad Moravou,,,1,track,14,,stub,board value with no confident CZPTT track
+54916,Rudná u Prahy,2,2,3,platform+track,96,1.000,confident,
+54916,Rudná u Prahy,1a,2,2,platform+track,93,1.000,confident,platform read from the equal track number
+54916,Rudná u Prahy,,1,,platform+track,412,,stub,board value with no confident CZPTT track
+53943,Rudoltice v Čechách,8,,1,track,214,0.678,review,
+53943,Rudoltice v Čechách,6,,2,track,52,0.981,confident,
+53943,Rudoltice v Čechách,1,,1,track,10,1.000,confident,same number as CZPTT
+53943,Rudoltice v Čechách,,,3,track,6,,stub,board value with no confident CZPTT track
+56459,Rumburk,1,,1,track,162,0.846,confident,same number as CZPTT
+56459,Rumburk,3,,2,track,78,0.859,confident,
+56459,Rumburk,5,,3,track,19,0.579,review,
+56459,Rumburk,,,3,track,34,,stub,board value with no confident CZPTT track
+56719,Rybniště,1,,3,track,177,1.000,confident,
+56719,Rybniště,2,,2,track,5,0.600,too_few,same number as CZPTT
+56719,Rybniště,,,2,track,4,,stub,board value with no confident CZPTT track
+75232,Rybník,7,,7,track,82,0.500,review,same number as CZPTT
+75232,Rybník,1,,3,track,48,0.792,confident,
+75232,Rybník,9,,6,track,11,0.818,confident,
+75232,Rybník,11,,8,track,2,1.000,too_few,
+75232,Rybník,,,7,track,43,,stub,board value with no confident CZPTT track
+75232,Rybník,,,8,track,10,,stub,board value with no confident CZPTT track
+75232,Rybník,,,2,track,7,,stub,board value with no confident CZPTT track
+54110,Rychnov nad Kněžnou,1,1,,platform,208,0.909,confident,
+54110,Rychnov nad Kněžnou,3,2,,platform,173,0.832,confident,
+54232,Rychnov u Jablonce nad Nisou,1,,3,track,221,0.986,confident,
+54232,Rychnov u Jablonce nad Nisou,2,,2,track,16,0.750,confident,same number as CZPTT
+35805,Rájec-Jestřebí,3,,1,track,124,0.815,confident,
+35805,Rájec-Jestřebí,1,,2,track,102,0.833,confident,
+35805,Rájec-Jestřebí,2,,3,track,88,0.955,confident,
+54514,Sadská,1,,2,track,72,1.000,confident,
+54514,Sadská,3,,3,track,19,1.000,confident,same number as CZPTT
+53149,Sebuzín,1,,2,track,7,1.000,too_few,
+53149,Sebuzín,,,2,track,7,,stub,board value with no confident CZPTT track
+53149,Sebuzín,,,3,track,6,,stub,board value with no confident CZPTT track
+36665,Sedlec u Mikulova,3,,2,track,141,1.000,confident,
+36665,Sedlec u Mikulova,1,,1,track,96,1.000,confident,same number as CZPTT
+56590,Semily,1,,1,track,166,0.988,confident,same number as CZPTT
+56590,Semily,4,,2,track,43,0.884,confident,
+34862,Senice na Hané,1,,2,track,83,0.602,review,
+34862,Senice na Hané,2,,3,track,37,0.595,review,
+34862,Senice na Hané,4,,4,track,37,0.541,review,same number as CZPTT
+34862,Senice na Hané,6,,3,track,6,0.500,too_few,
+34862,Senice na Hané,,,2,track,73,,stub,board value with no confident CZPTT track
+34862,Senice na Hané,,,3,track,56,,stub,board value with no confident CZPTT track
+34862,Senice na Hané,,,4,track,33,,stub,board value with no confident CZPTT track
+55026,Senohraby,1,2,3,platform+track,129,0.992,confident,
+55026,Senohraby,2,1,1,platform+track,108,0.963,confident,platform read from the equal track number
+55026,Senohraby,0,,2,platform+track,5,0.800,too_few,board shows no fixed platform for this track
+55026,Senohraby,,1,,platform+track,240,,stub,board value with no confident CZPTT track
+55026,Senohraby,,2,,platform+track,227,,stub,board value with no confident CZPTT track
+55026,Senohraby,,2,2,platform+track,5,,stub,board value with no confident CZPTT track
+55026,Senohraby,,1,2,platform+track,4,,stub,board value with no confident CZPTT track
+35985,Skalice nad Svitavou,4,3,5,platform+track,196,0.862,confident,
+35985,Skalice nad Svitavou,2,3,4,platform+track,193,0.839,confident,
+35985,Skalice nad Svitavou,3,1,2,platform+track,161,0.714,confident,
+35985,Skalice nad Svitavou,1,2,3,platform+track,89,0.865,confident,
+35985,Skalice nad Svitavou,,3,,platform+track,322,,stub,board value with no confident CZPTT track
+35985,Skalice nad Svitavou,,1,,platform+track,121,,stub,board value with no confident CZPTT track
+35985,Skalice nad Svitavou,,2,,platform+track,40,,stub,board value with no confident CZPTT track
+36055,Sklené nad Oslavou,1,,3,track,99,1.000,confident,
+36055,Sklené nad Oslavou,2,,2,track,98,1.000,confident,same number as CZPTT
+34664,Skrochovice,3,1,,platform,183,0.962,confident,
+34664,Skrochovice,1,2,,platform,71,0.986,confident,
+55013,Skuteč,1,,2,track,59,0.797,confident,
+55013,Skuteč,3,,3,track,17,0.588,review,same number as CZPTT
+55013,Skuteč,,,3,track,22,,stub,board value with no confident CZPTT track
+53806,Slaný,1,,3,track,146,0.596,review,
+53806,Slaný,2,,1,track,25,0.760,confident,
+53806,Slaný,,,3,track,88,,stub,board value with no confident CZPTT track
+53806,Slaný,,,2,track,17,,stub,board value with no confident CZPTT track
+53806,Slaný,,,4,track,8,,stub,board value with no confident CZPTT track
+54683,Slatiňany,1,,3,track,435,0.977,confident,
+54683,Slatiňany,5a,,2,track,13,1.000,confident,
+36075,Slavičín,1,,2,track,187,0.941,confident,
+36075,Slavičín,2,,2,track,38,0.553,review,same number as CZPTT
+36075,Slavičín,,,1,track,28,,stub,board value with no confident CZPTT track
+36105,Slavkov u Brna,1,,2,track,345,0.997,confident,
+36105,Slavkov u Brna,2,,3,track,241,1.000,confident,
+56800,Smiřice,2,,1,track,72,0.986,confident,
+56800,Smiřice,1,,2,track,40,1.000,confident,
+55022,Smržovka,1,1,1,platform+track,247,0.911,confident,same number as CZPTT; platform read from the equal track number
+55022,Smržovka,3,1a,2,platform+track,203,0.936,confident,
+55022,Smržovka,5,1,3,platform+track,170,0.900,confident,
+73572,Soběslav,2,,3,track,226,1.000,confident,
+73572,Soběslav,1,,2,track,176,1.000,confident,
+36125,Sokolnice-Telnice,1,,3,track,178,0.899,confident,
+36125,Sokolnice-Telnice,2,,2,track,59,0.966,confident,same number as CZPTT
+76455,Sokolov,1,2,1,platform+track,608,0.893,confident,same number as CZPTT
+76455,Sokolov,2,2,2,platform+track,75,0.987,confident,same number as CZPTT; platform read from the equal track number
+76455,Sokolov,,1,1,platform+track,29,,stub,board value with no confident CZPTT track
+57480,Starkoč,1,,3,track,278,0.960,confident,
+57480,Starkoč,7,,1k,track,178,0.989,confident,
+57480,Starkoč,5,,3,track,7,1.000,too_few,
+57480,Starkoč,,,2,track,7,,stub,board value with no confident CZPTT track
+57480,Starkoč,,,1,track,5,,stub,board value with no confident CZPTT track
+53044,Stará Boleslav,1,,2,track,138,1.000,confident,
+53044,Stará Boleslav,2,,3,track,114,1.000,confident,
+56640,Stará Paka,1,2,1,platform+track,148,0.824,confident,same number as CZPTT
+56640,Stará Paka,4,,4,platform+track,119,0.765,confident,same number as CZPTT; board shows no fixed platform for this track
+56640,Stará Paka,2,3,2,platform+track,109,0.817,confident,same number as CZPTT
+56640,Stará Paka,1a,3,1a,platform+track,90,0.533,review,same number as CZPTT
+56640,Stará Paka,5,1,5,platform+track,63,0.794,confident,same number as CZPTT
+56640,Stará Paka,3,1,3,platform+track,16,0.500,review,same number as CZPTT
+56640,Stará Paka,,3,,platform+track,201,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,2,,platform+track,121,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,4,4,platform+track,77,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,4,,platform+track,68,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,1,,platform+track,63,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,3,1a,platform+track,51,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,1,3,platform+track,36,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,3,a,platform+track,35,,stub,board value with no confident CZPTT track
+56640,Stará Paka,,3,4,platform+track,14,,stub,board value with no confident CZPTT track
+74165,Stará Role,1,,3,track,3,1.000,too_few,
+74165,Stará Role,,,3,track,3,,stub,board value with no confident CZPTT track
+36145,Staré Město u Uherského Hradiště,2,2,4,platform+track,336,0.932,confident,
+36145,Staré Město u Uherského Hradiště,7a,,1,platform+track,280,0.946,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+36145,Staré Město u Uherského Hradiště,3,1,2,platform+track,157,0.631,review,
+36145,Staré Město u Uherského Hradiště,1,1,3,platform+track,142,0.669,review,
+36145,Staré Město u Uherského Hradiště,6,2,5,platform+track,133,0.850,confident,
+36145,Staré Město u Uherského Hradiště,5a,,1,platform+track,118,0.737,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+36145,Staré Město u Uherského Hradiště,5,,1,platform+track,34,0.853,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+36145,Staré Město u Uherského Hradiště,,H,1,platform+track,294,,stub,board value with no confident CZPTT track
+36145,Staré Město u Uherského Hradiště,,1,1,platform+track,136,,stub,board value with no confident CZPTT track
+36145,Staré Město u Uherského Hradiště,,1,2,platform+track,136,,stub,board value with no confident CZPTT track
+36145,Staré Město u Uherského Hradiště,,1,3,platform+track,121,,stub,board value with no confident CZPTT track
+73985,Starý Plzenec,1,,3,track,81,0.901,review,another CZPTT track maps to the same board track
+73985,Starý Plzenec,3,,3,track,24,0.833,review,same number as CZPTT; another CZPTT track maps to the same board track
+73985,Starý Plzenec,,,3,track,93,,stub,board value with no confident CZPTT track
+73985,Starý Plzenec,,,4,track,12,,stub,board value with no confident CZPTT track
+74715,Stod,1,,3,track,343,0.933,confident,
+74715,Stod,3,,2,track,6,1.000,too_few,
+74715,Stod,,,2,track,29,,stub,board value with no confident CZPTT track
+76102,Strakonice,1,2,1,platform+track,237,0.397,unclear,same number as CZPTT
+76102,Strakonice,4,1,4,platform+track,122,0.713,confident,same number as CZPTT
+76102,Strakonice,4a,1,4a,platform+track,113,1.000,confident,same number as CZPTT
+76102,Strakonice,2,1,2,platform+track,52,0.865,confident,same number as CZPTT
+76102,Strakonice,5,2,5,platform+track,8,1.000,too_few,same number as CZPTT
+76102,Strakonice,,2,1,platform+track,125,,stub,board value with no confident CZPTT track
+76102,Strakonice,,2,5,platform+track,105,,stub,board value with no confident CZPTT track
+55006,Strančice,2,2,2,platform+track,186,0.957,confident,same number as CZPTT; platform read from the equal track number
+55006,Strančice,1,1,1,platform+track,117,0.974,confident,same number as CZPTT; platform read from the equal track number
+55006,Strančice,4,2,4,platform+track,82,0.841,confident,same number as CZPTT
+55006,Strančice,,2,,platform+track,187,,stub,board value with no confident CZPTT track
+55006,Strančice,,1,,platform+track,171,,stub,board value with no confident CZPTT track
+55006,Strančice,,1,3,platform+track,16,,stub,board value with no confident CZPTT track
+73812,Strunkovice nad Blanicí,3,,3,track,100,1.000,confident,same number as CZPTT
+73812,Strunkovice nad Blanicí,1,,2,track,16,1.000,confident,
+75835,Stráž nad Ohří,2,,2,track,2,1.000,too_few,same number as CZPTT
+75835,Stráž nad Ohří,,,2,track,4,,stub,board value with no confident CZPTT track
+37095,Strážnice,3,,1,track,334,1.000,confident,
+37095,Strážnice,1,,2,track,32,0.938,confident,
+36225,Studenec,6,,4,track,78,0.936,confident,
+36225,Studenec,1,,1,track,64,0.969,confident,same number as CZPTT
+36225,Studenec,2,,2,track,50,0.960,confident,same number as CZPTT
+36225,Studenec,,,3,track,5,,stub,board value with no confident CZPTT track
+34694,Studénka,2,2,2,platform+track,370,0.992,confident,same number as CZPTT; platform read from the equal track number
+34694,Studénka,12,3,12,platform+track,245,1.000,confident,same number as CZPTT
+34694,Studénka,3,1,3,platform+track,210,0.938,confident,same number as CZPTT
+34694,Studénka,4,2,4,platform+track,150,0.833,confident,same number as CZPTT
+34694,Studénka,1,1,1,platform+track,105,0.943,confident,same number as CZPTT; platform read from the equal track number
+34694,Studénka,,4,15,platform+track,11,,stub,board value with no confident CZPTT track
+56890,Stéblová,1,,1,track,95,1.000,confident,same number as CZPTT
+56890,Stéblová,2a,,2,track,95,1.000,confident,
+36185,Střelice,2,,1,track,289,0.990,confident,
+36185,Střelice,1,,2,track,216,1.000,confident,
+36185,Střelice,3,,3,track,28,0.893,confident,same number as CZPTT
+55226,Střezimíř,2a,,2,track,74,1.000,confident,
+55226,Střezimíř,1a,,1,track,21,1.000,confident,
+74785,Stříbro,1,2,1,platform+track,316,0.946,confident,same number as CZPTT
+74785,Stříbro,,2,3,platform+track,13,,stub,board value with no confident CZPTT track
+74785,Stříbro,,1,4,platform+track,4,,stub,board value with no confident CZPTT track
+34804,Suchdol nad Odrou,1,,1,platform+track,425,0.986,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,2,2,2,platform+track,150,0.987,confident,same number as CZPTT; platform read from the equal track number
+34804,Suchdol nad Odrou,17a,J#4,17,platform+track,136,1.000,confident,
+34804,Suchdol nad Odrou,17,J#4,17,platform+track,134,1.000,confident,same number as CZPTT
+34804,Suchdol nad Odrou,8,,1,platform+track,117,0.812,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,12b,,3,platform+track,94,0.904,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,4,,1,platform+track,41,0.951,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,3,,3,platform+track,32,0.906,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,10,,3,platform+track,7,1.000,too_few,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+34804,Suchdol nad Odrou,,3,1,platform+track,416,,stub,board value with no confident CZPTT track
+34804,Suchdol nad Odrou,,B#5,3,platform+track,113,,stub,board value with no confident CZPTT track
+34804,Suchdol nad Odrou,,B#5,1,platform+track,111,,stub,board value with no confident CZPTT track
+34804,Suchdol nad Odrou,,1,1,platform+track,66,,stub,board value with no confident CZPTT track
+34804,Suchdol nad Odrou,,3,3,platform+track,33,,stub,board value with no confident CZPTT track
+73635,Sušice,1,,2,track,96,0.812,confident,
+73635,Sušice,2,,2,track,38,0.526,review,same number as CZPTT
+73635,Sušice,,,3,track,25,,stub,board value with no confident CZPTT track
+73635,Sušice,,,1,track,11,,stub,board value with no confident CZPTT track
+54333,Svitavy,5,1,1,platform+track,98,0.765,confident,platform read from the equal track number
+54333,Svitavy,2,2,4,platform+track,77,0.831,confident,
+54333,Svitavy,1,1,3,platform+track,57,0.860,confident,
+54333,Svitavy,6,2,4,platform+track,23,0.391,unclear,
+54333,Svitavy,3,1,1,platform+track,8,0.500,too_few,platform read from the equal track number
+54333,Svitavy,,1,,platform+track,171,,stub,board value with no confident CZPTT track
+54333,Svitavy,,2,,platform+track,150,,stub,board value with no confident CZPTT track
+54333,Svitavy,,1,2,platform+track,51,,stub,board value with no confident CZPTT track
+54333,Svitavy,,2,6,platform+track,44,,stub,board value with no confident CZPTT track
+74905,Svojšín,1,,1,track,101,0.990,confident,same number as CZPTT
+74905,Svojšín,3,,3,track,2,1.000,too_few,same number as CZPTT
+74905,Svojšín,,,3,track,3,,stub,board value with no confident CZPTT track
+54133,Světlá nad Sázavou,1,,6,track,114,1.000,confident,
+54133,Světlá nad Sázavou,2,,7,track,110,0.982,confident,
+54133,Světlá nad Sázavou,7,,3,track,53,0.981,confident,
+54133,Světlá nad Sázavou,3,,5,track,33,0.909,confident,
+55966,Sázava,1,,2,track,200,0.950,confident,
+55966,Sázava,2,,3,track,24,0.625,review,
+55966,Sázava,4,,4,track,3,0.667,too_few,same number as CZPTT
+55966,Sázava,,,3,track,17,,stub,board value with no confident CZPTT track
+55966,Sázava,,,4,track,13,,stub,board value with no confident CZPTT track
+75685,Tachov,2,,3,track,237,1.000,confident,
+75685,Tachov,1,,2,track,103,1.000,confident,
+54952,Tanvald,5b,2,4a,platform+track,163,0.540,review,
+54952,Tanvald,3,2,4a,platform+track,157,0.382,unclear,
+54952,Tanvald,1,1,2,platform+track,90,0.356,unclear,
+54952,Tanvald,2,1,1,platform+track,88,0.432,unclear,platform read from the equal track number
+54952,Tanvald,1a,1,2,platform+track,72,0.611,review,
+54952,Tanvald,5,2,4a,platform+track,48,0.417,unclear,
+54952,Tanvald,,2,4a,platform+track,249,,stub,board value with no confident CZPTT track
+54952,Tanvald,,1,2,platform+track,163,,stub,board value with no confident CZPTT track
+54952,Tanvald,,2,3,platform+track,108,,stub,board value with no confident CZPTT track
+54952,Tanvald,,1a,2a,platform+track,78,,stub,board value with no confident CZPTT track
+54952,Tanvald,,1,1,platform+track,57,,stub,board value with no confident CZPTT track
+54952,Tanvald,,2,4,platform+track,23,,stub,board value with no confident CZPTT track
+54952,Tanvald,,1a,1a,platform+track,7,,stub,board value with no confident CZPTT track
+74930,Telč,1,,1,track,265,1.000,confident,same number as CZPTT
+74930,Telč,2,,2,track,113,0.788,confident,same number as CZPTT
+53770,Teplice nad Metují,3,,1,track,234,0.996,confident,
+53770,Teplice nad Metují,4,,4,track,230,0.974,confident,same number as CZPTT
+53770,Teplice nad Metují,1,,2,track,196,0.990,confident,
+53289,Teplice v Čechách,2,2,3,platform+track,724,0.986,confident,
+53289,Teplice v Čechách,1,2,2,platform+track,465,0.972,confident,platform read from the equal track number
+53289,Teplice v Čechách,3,1,1,platform+track,379,0.945,confident,platform read from the equal track number
+53289,Teplice v Čechách,,1a,2,platform+track,6,,stub,board value with no confident CZPTT track
+36374,Tetčice,1a,,1,track,280,1.000,confident,
+36374,Tetčice,2a,,2,track,238,1.000,confident,
+36395,Tišnov,1,3,1,platform+track,468,0.932,confident,same number as CZPTT
+36395,Tišnov,2,2,2,platform+track,397,0.935,confident,same number as CZPTT; platform read from the equal track number
+36395,Tišnov,4,2,4,platform+track,302,0.692,review,same number as CZPTT
+36395,Tišnov,3,3,3,platform+track,200,0.765,confident,same number as CZPTT; platform read from the equal track number
+36395,Tišnov,,2,4,platform+track,302,,stub,board value with no confident CZPTT track
+36395,Tišnov,,2,3,platform+track,7,,stub,board value with no confident CZPTT track
+36395,Tišnov,,3,2,platform+track,3,,stub,board value with no confident CZPTT track
+36475,Tlumačov,1,,4,track,152,0.993,confident,
+36475,Tlumačov,2,,3,track,98,0.939,confident,
+76924,Tochovice,1,,1,track,133,1.000,confident,same number as CZPTT
+76924,Tochovice,3,,1,track,1,1.000,too_few,
+57020,Trutnov hlavní nádraží,1,,3,track,193,0.912,confident,
+57020,Trutnov hlavní nádraží,4,,5,track,118,0.992,confident,
+57020,Trutnov hlavní nádraží,2,,4,track,53,0.830,confident,
+57020,Trutnov hlavní nádraží,3,,2,track,39,0.718,confident,
+57040,Trutnov střed,1,,5,track,122,1.000,confident,
+57040,Trutnov střed,3,,4,track,50,1.000,confident,
+54300,Turnov,2,1,1,platform+track,208,0.962,confident,
+54300,Turnov,1,2,2,platform+track,138,0.891,confident,
+54300,Turnov,5,2,3,platform+track,126,0.929,confident,
+54300,Turnov,7,3,4,platform+track,120,0.942,confident,
+54300,Turnov,11,3,5,platform+track,119,0.992,confident,
+73622,Tábor,1,,3,track,466,0.961,confident,
+73622,Tábor,2,,4,track,379,0.966,confident,
+73622,Tábor,5,,1,track,214,0.967,confident,
+73622,Tábor,403,,B,track,169,1.000,confident,
+73622,Tábor,4,,5,track,141,0.858,confident,
+73622,Tábor,3,,2,track,129,0.876,confident,
+73622,Tábor,3a,,2,track,106,0.632,review,
+73622,Tábor,4a,,5,track,100,0.840,confident,
+55786,Týnec nad Sázavou,1,,2,track,112,0.875,confident,
+55786,Týnec nad Sázavou,2,,2,track,55,0.600,review,same number as CZPTT
+55786,Týnec nad Sázavou,,,1,track,36,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,1,2,1,platform+track,333,0.889,confident,same number as CZPTT
+53180,Týniště nad Orlicí,3,2,3,platform+track,171,0.942,confident,same number as CZPTT
+53180,Týniště nad Orlicí,2,3,2,platform+track,151,0.907,confident,same number as CZPTT
+53180,Týniště nad Orlicí,5,1,5,platform+track,130,0.708,confident,same number as CZPTT
+53180,Týniště nad Orlicí,6,3,6,platform+track,85,0.871,confident,same number as CZPTT
+53180,Týniště nad Orlicí,,2,,platform+track,171,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,,3,,platform+track,80,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,,1,,platform+track,30,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,,1,5v,platform+track,15,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,,1,5z,platform+track,10,,stub,board value with no confident CZPTT track
+53180,Týniště nad Orlicí,,3,2z,platform+track,5,,stub,board value with no confident CZPTT track
+53420,Těchonín,1,,1,track,243,0.996,confident,same number as CZPTT
+53160,Třebechovice pod Orebem,1,,3,track,186,0.903,confident,
+53160,Třebechovice pod Orebem,2,,3,track,28,0.607,review,
+53160,Třebechovice pod Orebem,,,2,track,29,,stub,board value with no confident CZPTT track
+53933,Třebovice v Čechách,2,,2,platform+track,164,0.988,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53933,Třebovice v Čechách,1,4,4,platform+track,37,0.838,confident,platform read from the equal track number
+53933,Třebovice v Čechách,3,,2,platform+track,21,1.000,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53933,Třebovice v Čechách,5,,2,platform+track,5,1.000,too_few,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53933,Třebovice v Čechách,,5,2,platform+track,170,,stub,board value with no confident CZPTT track
+53933,Třebovice v Čechách,,2,2,platform+track,27,,stub,board value with no confident CZPTT track
+73712,Třeboň,1,,2,track,206,0.981,confident,
+73712,Třeboň,2,,3,track,39,0.949,confident,
+36555,Třebíč,1,2,1,platform+track,175,0.949,confident,same number as CZPTT
+36555,Třebíč,2b,1,2,platform+track,88,0.955,confident,
+36555,Třebíč,3,2,3,platform+track,67,0.687,review,same number as CZPTT
+36555,Třebíč,2,1,2,platform+track,66,0.970,confident,same number as CZPTT
+36555,Třebíč,,2,3,platform+track,81,,stub,board value with no confident CZPTT track
+34894,Třemešná ve Slezsku,1,,2,track,49,0.939,confident,
+34894,Třemešná ve Slezsku,,,3,track,3,,stub,board value with no confident CZPTT track
+75065,Třemošná u Plzně,1,,2,track,73,0.932,confident,
+75065,Třemošná u Plzně,2,,3,track,27,0.593,review,
+75065,Třemošná u Plzně,,,3,track,21,,stub,board value with no confident CZPTT track
+34924,Třinec,1,3,1,platform+track,402,0.995,confident,same number as CZPTT
+34924,Třinec,2,,2,platform+track,16,1.000,confident,same number as CZPTT; board shows no fixed platform for this track
+34924,Třinec,,2,2,platform+track,16,,stub,board value with no confident CZPTT track
+53683,Uhersko,6,2,,platform,111,1.000,confident,
+53683,Uhersko,3,1,,platform,13,1.000,confident,
+36575,Uherské Hradiště,1,,2,track,308,0.864,confident,
+36575,Uherské Hradiště,5,,4,track,189,0.810,confident,
+36575,Uherské Hradiště,3,,3,track,109,0.697,review,same number as CZPTT
+36575,Uherské Hradiště,,,3,track,122,,stub,board value with no confident CZPTT track
+36585,Uherský Brod,2a,,1,track,205,0.815,confident,
+36585,Uherský Brod,1,,2,track,161,0.876,confident,
+36585,Uherský Brod,2,,1,track,53,0.547,review,
+35495,Uherský Ostroh,1,,2,track,285,0.972,confident,
+35495,Uherský Ostroh,2,,2,track,5,0.600,too_few,same number as CZPTT
+35495,Uherský Ostroh,,,1,track,10,,stub,board value with no confident CZPTT track
+56386,Uhlířské Janovice,1,,2,track,134,1.000,confident,
+56386,Uhlířské Janovice,2,,3,track,25,0.920,confident,
+35112,Uničov,1,,3,track,468,0.932,confident,
+35112,Uničov,4,,2,track,175,0.949,confident,
+35112,Uničov,4a,,3,track,9,0.556,too_few,
+35112,Uničov,,,1,track,14,,stub,board value with no confident CZPTT track
+35162,Valašské Meziříčí,8,1,8,platform+track,345,0.928,confident,same number as CZPTT
+35162,Valašské Meziříčí,1,3,1,platform+track,311,0.955,confident,same number as CZPTT
+35162,Valašské Meziříčí,2,3,2,platform+track,130,0.977,confident,same number as CZPTT
+35162,Valašské Meziříčí,4,2,4,platform+track,90,0.711,confident,same number as CZPTT
+35162,Valašské Meziříčí,6,1,8,platform+track,74,0.365,unclear,
+35162,Valašské Meziříčí,3,3,2,platform+track,2,1.000,too_few,
+35162,Valašské Meziříčí,,2,,platform+track,63,,stub,board value with no confident CZPTT track
+35162,Valašské Meziříčí,,3,,platform+track,57,,stub,board value with no confident CZPTT track
+35162,Valašské Meziříčí,,2,6,platform+track,50,,stub,board value with no confident CZPTT track
+35162,Valašské Meziříčí,,1,,platform+track,41,,stub,board value with no confident CZPTT track
+36655,Valtice,1,,3,track,51,0.980,confident,
+36655,Valtice,2,,3,track,6,0.833,too_few,
+74965,Valy u Mariánských Lázní,1,,2,track,108,1.000,confident,
+74965,Valy u Mariánských Lázní,3,,1,track,99,1.000,confident,
+56689,Varnsdorf,3,,1,track,17,0.824,confident,
+56689,Varnsdorf,2,,3,track,15,0.933,confident,
+56689,Varnsdorf,1a,,1,track,6,0.667,too_few,
+56689,Varnsdorf,,,2,track,50,,stub,board value with no confident CZPTT track
+54424,Veleliby,2,,4,track,93,0.935,confident,
+54424,Veleliby,1,,5,track,81,0.889,confident,
+54424,Veleliby,,,3,track,3,,stub,board value with no confident CZPTT track
+75292,Velešín,2,,3,track,37,0.568,review,
+75292,Velešín,1,,3,track,7,0.857,too_few,
+75292,Velešín,,,3,track,28,,stub,board value with no confident CZPTT track
+75292,Velešín,,,2,track,18,,stub,board value with no confident CZPTT track
+53156,Velim,4,,1,track,354,0.986,confident,
+53156,Velim,1,,2,track,220,0.941,confident,
+53156,Velim,3,,3,track,5,0.600,too_few,same number as CZPTT
+53156,Velim,,,3,track,20,,stub,board value with no confident CZPTT track
+55242,Velké Hamry,1,,2,track,63,1.000,confident,
+55242,Velké Hamry,3,,2,track,4,0.500,too_few,
+36685,Velké Meziříčí,1,,1,track,407,0.961,confident,same number as CZPTT
+36685,Velké Meziříčí,3,,3,track,76,0.921,confident,same number as CZPTT
+53314,Velký Osek,2,,4,track,141,0.979,confident,
+53314,Velký Osek,1,,3,track,67,1.000,confident,
+53314,Velký Osek,4,,5,track,21,0.619,review,
+53314,Velký Osek,3,,2,track,8,1.000,too_few,
+53314,Velký Osek,,,5,track,14,,stub,board value with no confident CZPTT track
+53314,Velký Osek,,,2,track,9,,stub,board value with no confident CZPTT track
+73552,Veselí nad Lužnicí,1,,2,track,408,0.968,confident,
+73552,Veselí nad Lužnicí,2,,3,track,286,0.948,confident,
+73552,Veselí nad Lužnicí,4,,4,track,162,0.494,unclear,same number as CZPTT
+73552,Veselí nad Lužnicí,4a,,4,track,135,0.837,confident,
+73552,Veselí nad Lužnicí,3,,1,track,80,0.900,confident,
+73552,Veselí nad Lužnicí,8a,,5,track,62,0.887,confident,
+73552,Veselí nad Lužnicí,8,,5,track,51,0.863,confident,
+36795,Veselí nad Moravou,1,,3,track,456,0.864,confident,
+36795,Veselí nad Moravou,4,,1,track,245,0.959,confident,
+36795,Veselí nad Moravou,3,,4,track,223,0.969,confident,
+36795,Veselí nad Moravou,5,,5,track,128,0.969,confident,same number as CZPTT
+36795,Veselí nad Moravou,2,,2,track,61,0.934,confident,same number as CZPTT
+34984,Veřovice,101,,1Š,track,146,1.000,confident,
+34984,Veřovice,1,,2,track,142,0.901,confident,
+34984,Veřovice,2,,1,track,97,0.814,confident,
+34984,Veřovice,,,3,track,8,,stub,board value with no confident CZPTT track
+75612,Vlastec,1,,1,track,32,0.969,confident,same number as CZPTT
+75612,Vlastec,3,,2,track,10,0.900,confident,
+55356,Vlašim,1,,2,track,253,1.000,confident,
+36846,Vlkov-Osová,102,,2,track,100,1.000,confident,
+36846,Vlkov-Osová,101,,1,track,96,1.000,confident,
+37185,Vlárský průsmyk,1b,,1,track,14,1.000,confident,
+37185,Vlárský průsmyk,1a,,1,track,4,1.000,too_few,
+73762,Vodňany,1,,1,track,64,1.000,confident,same number as CZPTT
+73762,Vodňany,3,,2,track,32,1.000,confident,
+75845,Vojkovice nad Ohří,1,,3,track,48,0.875,confident,
+75845,Vojkovice nad Ohří,,,4,track,19,,stub,board value with no confident CZPTT track
+73912,Volary,1,,2,track,61,0.508,review,
+73912,Volary,3,,5,track,46,0.435,unclear,
+73912,Volary,,,2,track,39,,stub,board value with no confident CZPTT track
+73912,Volary,,,3,track,24,,stub,board value with no confident CZPTT track
+73912,Volary,,,4,track,24,,stub,board value with no confident CZPTT track
+73912,Volary,,,5,track,20,,stub,board value with no confident CZPTT track
+55206,Votice,102a,,1,track,209,0.909,confident,
+55206,Votice,101a,,2,track,155,0.968,confident,
+74875,Vranov u Stříbra,2,,2,track,25,1.000,confident,same number as CZPTT
+74875,Vranov u Stříbra,1,,1,track,2,1.000,too_few,same number as CZPTT
+36875,Vranovice,2,,2,track,116,0.974,confident,same number as CZPTT
+36875,Vranovice,1,,3,track,61,0.934,confident,
+36875,Vranovice,4,,1,track,25,0.920,confident,
+36875,Vranovice,,,4,track,5,,stub,board value with no confident CZPTT track
+55546,Vrané nad Vltavou,1,2,3,platform+track,57,0.982,review,another CZPTT track maps to the same board track
+55546,Vrané nad Vltavou,4,2,3,platform+track,27,1.000,review,another CZPTT track maps to the same board track
+55546,Vrané nad Vltavou,2,2,3,platform+track,16,0.875,review,another CZPTT track maps to the same board track
+55546,Vrané nad Vltavou,,2,3,platform+track,97,,stub,board value with no confident CZPTT track
+55546,Vrané nad Vltavou,,1,,platform+track,89,,stub,board value with no confident CZPTT track
+55546,Vrané nad Vltavou,,2,2,platform+track,3,,stub,board value with no confident CZPTT track
+35034,Vratimov,1,1,,platform,130,0.985,confident,
+35034,Vratimov,2,1,,platform,82,0.890,confident,
+35034,Vratimov,,2,,platform,11,,stub,board value with no confident CZPTT track
+54836,Vráž u Berouna,1,1,,platform,113,1.000,confident,
+54836,Vráž u Berouna,2,2,,platform,23,1.000,confident,
+73072,Vráž u Písku,1,,2,track,48,1.000,confident,
+73072,Vráž u Písku,3,,1,track,6,1.000,too_few,
+73072,Vráž u Písku,,,1,track,6,,stub,board value with no confident CZPTT track
+35442,Vsetín,6,,1,track,264,0.814,confident,
+35442,Vsetín,4b,,2,track,249,0.920,confident,
+35442,Vsetín,2,,3,track,73,0.466,unclear,
+35442,Vsetín,1,,1,track,52,0.635,review,same number as CZPTT
+35442,Vsetín,9,,2,track,32,0.406,unclear,
+35442,Vsetín,4,,2,track,17,0.529,review,
+35442,Vsetín,,,5,track,48,,stub,board value with no confident CZPTT track
+35442,Vsetín,,,3,track,47,,stub,board value with no confident CZPTT track
+35442,Vsetín,,,4,track,32,,stub,board value with no confident CZPTT track
+55283,Vysoké Mýto,1,,3,track,312,0.936,confident,
+55283,Vysoké Mýto,2,,3,track,5,0.800,too_few,
+55283,Vysoké Mýto,,,2,track,21,,stub,board value with no confident CZPTT track
+36895,Vyškov na Moravě,1,,3,track,162,0.926,confident,
+36895,Vyškov na Moravě,3,,2,track,115,0.809,confident,
+36895,Vyškov na Moravě,5,,1,track,35,0.914,confident,
+36895,Vyškov na Moravě,4,,5,track,14,0.786,confident,
+53880,Václavice,1,,3,track,619,0.979,confident,
+53880,Václavice,2,,2,track,198,0.939,confident,same number as CZPTT
+53880,Václavice,4,,1,track,192,0.943,confident,
+75352,Včelná,1,,2,track,1,1.000,too_few,
+53014,Všetaty,16a,,1,platform+track,345,0.922,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53014,Všetaty,18,,1,platform+track,124,0.702,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53014,Všetaty,2,,1,platform+track,89,1.000,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53014,Všetaty,1,,2,platform+track,34,0.971,confident,board shows no fixed platform for this track
+53014,Všetaty,,1,1,platform+track,408,,stub,board value with no confident CZPTT track
+53014,Všetaty,,2,1,platform+track,90,,stub,board value with no confident CZPTT track
+53014,Všetaty,,1,2,platform+track,59,,stub,board value with no confident CZPTT track
+53014,Všetaty,,1,3,platform+track,8,,stub,board value with no confident CZPTT track
+53206,Zadní Třebaň,1,4,4,platform+track,275,1.000,confident,platform read from the equal track number
+53206,Zadní Třebaň,2,2,5,platform+track,275,1.000,confident,
+53206,Zadní Třebaň,5,2,2,platform+track,238,1.000,confident,platform read from the equal track number
+36905,Zaječí,6,4,6,platform+track,206,0.650,review,same number as CZPTT
+36905,Zaječí,2,3,3,platform+track,199,0.980,confident,platform read from the equal track number
+36905,Zaječí,1,2,2,platform+track,105,0.933,confident,
+36905,Zaječí,10,4,6,platform+track,16,0.875,confident,
+36905,Zaječí,,3,4,platform+track,78,,stub,board value with no confident CZPTT track
+36905,Zaječí,,1,1,platform+track,6,,stub,board value with no confident CZPTT track
+36915,Zastávka u Brna,1,,3,track,279,0.946,confident,
+36915,Zastávka u Brna,4,,1,track,186,0.957,confident,
+36915,Zastávka u Brna,2,,2,track,132,0.947,confident,same number as CZPTT
+36915,Zastávka u Brna,3,,4,track,24,0.875,confident,
+36915,Zastávka u Brna,4b,,1,track,6,1.000,too_few,
+35212,Zašová,,,1,track,42,,stub,board value with no confident CZPTT track
+56266,Zbraslavice,1,,2,track,114,1.000,confident,
+56266,Zbraslavice,2,,3,track,53,0.981,confident,
+73892,Zbytiny,2,,1,track,11,1.000,confident,
+73892,Zbytiny,1,,2,track,9,1.000,too_few,
+73892,Zbytiny,,,2,track,9,,stub,board value with no confident CZPTT track
+73104,Zdice,2,3,2,platform+track,402,0.970,confident,same number as CZPTT
+73104,Zdice,3,2,3,platform+track,135,0.978,review,same number as CZPTT; another CZPTT track maps to the same board track
+73104,Zdice,1,2,3,platform+track,98,0.541,review,another CZPTT track maps to the same board track
+73104,Zdice,5,2,3,platform+track,24,0.833,review,another CZPTT track maps to the same board track
+73104,Zdice,,2,3,platform+track,346,,stub,board value with no confident CZPTT track
+73104,Zdice,,2,1,platform+track,113,,stub,board value with no confident CZPTT track
+73104,Zdice,,3,4,platform+track,12,,stub,board value with no confident CZPTT track
+73104,Zdice,,1,5,platform+track,5,,stub,board value with no confident CZPTT track
+76975,Zelená Lhota,1,,1,track,29,1.000,confident,same number as CZPTT
+76022,Zlatá Koruna,1,,2,track,28,0.929,confident,
+76022,Zlatá Koruna,3,,1,track,2,1.000,too_few,
+76022,Zlatá Koruna,,,1,track,4,,stub,board value with no confident CZPTT track
+73312,Zliv,1,,4,track,192,1.000,confident,
+73312,Zliv,2,,2,track,173,0.867,confident,same number as CZPTT
+73312,Zliv,4,,5,track,17,0.882,confident,
+73312,Zliv,,,3,track,23,,stub,board value with no confident CZPTT track
+33755,Zlín střed,1,,2,track,340,0.950,confident,
+33755,Zlín střed,3,,1,track,216,0.833,confident,
+33755,Zlín střed,,,3,track,6,,stub,board value with no confident CZPTT track
+36955,Znojmo,1,1,1,platform+track,120,0.950,confident,same number as CZPTT
+36955,Znojmo,1a,1,1,platform+track,75,0.987,confident,
+36955,Znojmo,2,2,4,platform+track,54,0.574,review,
+36955,Znojmo,4,2,4,platform+track,47,0.638,review,same number as CZPTT
+36955,Znojmo,2a,2,4,platform+track,7,0.571,too_few,
+36955,Znojmo,,2,4,platform+track,73,,stub,board value with no confident CZPTT track
+36955,Znojmo,,2,2,platform+track,40,,stub,board value with no confident CZPTT track
+56136,Zruč nad Sázavou,1,,3,track,94,0.660,review,
+56136,Zruč nad Sázavou,2,,2,track,92,0.935,confident,same number as CZPTT
+56136,Zruč nad Sázavou,5,,5,track,53,0.623,review,same number as CZPTT
+56136,Zruč nad Sázavou,3,,4,track,7,0.714,too_few,
+56136,Zruč nad Sázavou,,,3,track,92,,stub,board value with no confident CZPTT track
+56136,Zruč nad Sázavou,,,5,track,76,,stub,board value with no confident CZPTT track
+56136,Zruč nad Sázavou,,,4,track,26,,stub,board value with no confident CZPTT track
+53454,Záboří nad Labem,3,1,2,platform+track,29,0.897,confident,
+53454,Záboří nad Labem,1,1,3,platform+track,26,0.962,confident,
+53454,Záboří nad Labem,,2,,platform+track,128,,stub,board value with no confident CZPTT track
+53454,Záboří nad Labem,,1,,platform+track,76,,stub,board value with no confident CZPTT track
+53454,Záboří nad Labem,,2,5,platform+track,76,,stub,board value with no confident CZPTT track
+53454,Záboří nad Labem,,2,4,platform+track,27,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,1,3,1,platform+track,541,0.832,confident,same number as CZPTT
+35502,Zábřeh na Moravě,6d,3,1,platform+track,363,0.298,unclear,
+35502,Zábřeh na Moravě,2,2,2,platform+track,268,0.929,confident,same number as CZPTT; platform read from the equal track number
+35502,Zábřeh na Moravě,8a,1,8a,platform+track,58,0.672,review,same number as CZPTT
+35502,Zábřeh na Moravě,6,2,6,platform+track,54,1.000,confident,same number as CZPTT
+35502,Zábřeh na Moravě,6e,2,6D,platform+track,51,0.804,confident,
+35502,Zábřeh na Moravě,5b,3,5,platform+track,28,0.893,confident,
+35502,Zábřeh na Moravě,5a,3,5,platform+track,26,0.654,review,
+35502,Zábřeh na Moravě,,2,6Z,platform+track,71,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,,1,8a,platform+track,43,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,,2,6V,platform+track,43,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,,3,2,platform+track,4,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,,1,6E,platform+track,3,,stub,board value with no confident CZPTT track
+35502,Zábřeh na Moravě,,3,5Z,platform+track,3,,stub,board value with no confident CZPTT track
+53693,Zámrsk,4,2,5,platform+track,64,1.000,confident,
+53693,Zámrsk,3,1,2,platform+track,9,0.778,too_few,
+53693,Zámrsk,,1,,platform+track,68,,stub,board value with no confident CZPTT track
+53693,Zámrsk,,1,2,platform+track,54,,stub,board value with no confident CZPTT track
+53693,Zámrsk,,2,,platform+track,49,,stub,board value with no confident CZPTT track
+35122,Újezd u Uničova,1,,1,track,409,0.993,confident,same number as CZPTT
+35122,Újezd u Uničova,,,2,track,3,,stub,board value with no confident CZPTT track
+36615,Újezdec u Luhačovic,2,,1,track,334,1.000,confident,
+36615,Újezdec u Luhačovic,1,,2,track,209,0.947,review,another CZPTT track maps to the same board track
+36615,Újezdec u Luhačovic,3,,2,track,10,0.800,review,another CZPTT track maps to the same board track
+36615,Újezdec u Luhačovic,,,2,track,208,,stub,board value with no confident CZPTT track
+36615,Újezdec u Luhačovic,,,3,track,12,,stub,board value with no confident CZPTT track
+55139,Úpořiny,2,,3,track,139,1.000,confident,
+55139,Úpořiny,1,,4,track,127,1.000,confident,
+55139,Úpořiny,6,,1,track,92,1.000,confident,
+55139,Úpořiny,4,,2,track,91,1.000,confident,
+53179,Ústí nad Labem hlavní nádraží,5,2,5,platform+track,291,0.729,confident,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,3,2,3,platform+track,230,0.535,review,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,7,1,7,platform+track,221,0.882,confident,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,9,1a,9,platform+track,109,0.936,confident,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,2,3,2,platform+track,80,0.562,review,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,1,3,1,platform+track,79,0.873,confident,same number as CZPTT
+53179,Ústí nad Labem hlavní nádraží,,2,,platform+track,695,,stub,board value with no confident CZPTT track
+53179,Ústí nad Labem hlavní nádraží,,3,,platform+track,362,,stub,board value with no confident CZPTT track
+53179,Ústí nad Labem hlavní nádraží,,1,,platform+track,258,,stub,board value with no confident CZPTT track
+53179,Ústí nad Labem hlavní nádraží,,2,3,platform+track,214,,stub,board value with no confident CZPTT track
+53179,Ústí nad Labem hlavní nádraží,,1a,,platform+track,98,,stub,board value with no confident CZPTT track
+53179,Ústí nad Labem hlavní nádraží,,3,2,platform+track,86,,stub,board value with no confident CZPTT track
+53199,Ústí nad Labem sever,202a,1,,platform,154,1.000,confident,
+53199,Ústí nad Labem sever,201a,1,,platform,39,1.000,confident,
+53199,Ústí nad Labem sever,202,1,,platform,13,1.000,confident,
+53159,Ústí nad Labem západ,2b,,2,track,178,0.978,confident,
+53159,Ústí nad Labem západ,3b,,4,track,115,0.730,confident,
+53159,Ústí nad Labem západ,1a,,3,track,58,1.000,confident,
+53159,Ústí nad Labem západ,5b,,4,track,12,0.500,review,
+53159,Ústí nad Labem západ,,,5,track,40,,stub,board value with no confident CZPTT track
+53209,Ústí nad Labem-Střekov,3,,2,track,355,1.000,confident,
+53209,Ústí nad Labem-Střekov,2,,4,track,33,1.000,confident,
+53863,Ústí nad Orlicí,2,2,2,platform+track,157,0.949,confident,same number as CZPTT; platform read from the equal track number
+53863,Ústí nad Orlicí,12,3,12,platform+track,155,0.768,confident,same number as CZPTT
+53863,Ústí nad Orlicí,1,1,1,platform+track,89,0.921,confident,same number as CZPTT; platform read from the equal track number
+53863,Ústí nad Orlicí,4a,2,4V,platform+track,73,0.685,review,
+53863,Ústí nad Orlicí,3,1,3,platform+track,7,0.714,too_few,same number as CZPTT
+53863,Ústí nad Orlicí,4,2,4Z,platform+track,4,0.500,too_few,
+53863,Ústí nad Orlicí,,2,,platform+track,329,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,1,,platform+track,242,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,2,4V,platform+track,89,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,3,,platform+track,75,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,1,3,platform+track,49,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,2,4Z,platform+track,10,,stub,board value with no confident CZPTT track
+53863,Ústí nad Orlicí,,2,4,platform+track,4,,stub,board value with no confident CZPTT track
+53046,Úvaly,1c,1,1,platform+track,202,0.990,confident,platform read from the equal track number
+53046,Úvaly,2,2,2,platform+track,192,0.906,confident,same number as CZPTT; platform read from the equal track number
+53046,Úvaly,3,1A,3,platform+track,189,0.603,review,same number as CZPTT
+53046,Úvaly,,1,,platform+track,229,,stub,board value with no confident CZPTT track
+53046,Úvaly,,2,,platform+track,225,,stub,board value with no confident CZPTT track
+53046,Úvaly,,1A,,platform+track,129,,stub,board value with no confident CZPTT track
+53046,Úvaly,,1A,3,platform+track,125,,stub,board value with no confident CZPTT track
+53046,Úvaly,,2,4,platform+track,77,,stub,board value with no confident CZPTT track
+55033,Čachnov,1,,2,track,9,1.000,too_few,
+55033,Čachnov,2,,3,track,6,1.000,too_few,
+55033,Čachnov,,,2,track,10,,stub,board value with no confident CZPTT track
+55033,Čachnov,,,3,track,6,,stub,board value with no confident CZPTT track
+56231,Čachovice,1a,1,,platform,3,1.000,too_few,
+56231,Čachovice,,1,,platform,3,,stub,board value with no confident CZPTT track
+53200,Častolovice,1,2,2,platform+track,155,0.755,confident,platform read from the equal track number
+53200,Častolovice,2,,1,platform+track,100,0.970,confident,board shows no fixed platform for this track
+53200,Častolovice,4,1,1a,platform+track,43,0.930,confident,
+53200,Častolovice,,2,,platform+track,389,,stub,board value with no confident CZPTT track
+53200,Častolovice,,1,,platform+track,315,,stub,board value with no confident CZPTT track
+53200,Častolovice,,1,1,platform+track,62,,stub,board value with no confident CZPTT track
+53200,Častolovice,,2,1,platform+track,35,,stub,board value with no confident CZPTT track
+53200,Častolovice,,1,2,platform+track,3,,stub,board value with no confident CZPTT track
+73432,Čejetice,1,,2,track,211,0.976,confident,
+73432,Čejetice,2,,1,track,33,0.697,review,
+73432,Čejetice,,,1,track,28,,stub,board value with no confident CZPTT track
+54776,Čelákovice,1,,3,track,407,0.978,confident,
+54776,Čelákovice,2,,2,track,403,1.000,confident,same number as CZPTT
+54776,Čelákovice,4,,1,track,308,0.968,confident,
+54776,Čelákovice,,,4,track,8,,stub,board value with no confident CZPTT track
+54070,Čermná nad Orlicí,1,,2,track,156,0.962,confident,
+54070,Čermná nad Orlicí,2,,1,track,56,0.946,confident,
+75922,Černá v Pošumaví,1,,2,track,34,1.000,confident,
+73932,Černý Kříž,3,,3,track,42,0.714,confident,same number as CZPTT
+73932,Černý Kříž,1,,2,track,25,0.640,review,
+73932,Černý Kříž,,,2,track,28,,stub,board value with no confident CZPTT track
+33312,Červenka,7,1,1,platform+track,282,0.922,confident,platform read from the equal track number
+33312,Červenka,2,,2,platform+track,256,0.945,confident,same number as CZPTT; board shows no fixed platform for this track
+33312,Červenka,1,,4,platform+track,117,0.923,confident,board shows no fixed platform for this track
+33312,Červenka,,2,2,platform+track,217,,stub,board value with no confident CZPTT track
+33312,Červenka,,1,4,platform+track,108,,stub,board value with no confident CZPTT track
+33312,Červenka,,1,2,platform+track,25,,stub,board value with no confident CZPTT track
+33312,Červenka,,2,4,platform+track,14,,stub,board value with no confident CZPTT track
+33312,Červenka,,1,3,platform+track,4,,stub,board value with no confident CZPTT track
+75602,Červená nad Vltavou,1,,2,track,52,0.981,confident,
+55046,Čerčany,1,2,3,platform+track,138,0.978,confident,
+55046,Čerčany,5,2,4,platform+track,129,0.977,confident,
+55046,Čerčany,4a,1,1,platform+track,91,1.000,confident,platform read from the equal track number
+55046,Čerčany,2,1,2,platform+track,81,0.988,confident,same number as CZPTT
+55046,Čerčany,,1,,platform+track,393,,stub,board value with no confident CZPTT track
+55046,Čerčany,,2,,platform+track,281,,stub,board value with no confident CZPTT track
+56299,Česká Kamenice,3,,1,track,96,0.490,unclear,
+56299,Česká Kamenice,2,,3,track,24,1.000,confident,
+56299,Česká Kamenice,1,,2,track,9,1.000,too_few,
+56299,Česká Kamenice,,,2,track,90,,stub,board value with no confident CZPTT track
+56299,Česká Kamenice,,,1,track,52,,stub,board value with no confident CZPTT track
+56809,Česká Lípa hlavní nádraží,2,,1,platform+track,219,0.968,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+56809,Česká Lípa hlavní nádraží,1,,2,platform+track,209,0.967,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+56809,Česká Lípa hlavní nádraží,3,,1,platform+track,186,0.919,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+56809,Česká Lípa hlavní nádraží,5,,2,platform+track,136,0.949,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+56809,Česká Lípa hlavní nádraží,4,,2,platform+track,1,1.000,too_few,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+56809,Česká Lípa hlavní nádraží,,2,1,platform+track,243,,stub,board value with no confident CZPTT track
+56809,Česká Lípa hlavní nádraží,,2,2,platform+track,215,,stub,board value with no confident CZPTT track
+56809,Česká Lípa hlavní nádraží,,3,1,platform+track,180,,stub,board value with no confident CZPTT track
+56809,Česká Lípa hlavní nádraží,,3,2,platform+track,149,,stub,board value with no confident CZPTT track
+56809,Česká Lípa hlavní nádraží,,1,,platform+track,138,,stub,board value with no confident CZPTT track
+57500,Česká Skalice,1,,2,track,152,1.000,confident,
+57500,Česká Skalice,2,,3,track,59,0.932,confident,
+53913,Česká Třebová,1,,1,platform+track,302,0.841,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,8,,2,platform+track,275,0.753,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,2,,2,platform+track,190,0.800,review,same number as CZPTT; board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,16,,1,platform+track,185,0.968,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,6,,2,platform+track,142,0.556,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,12,,1,platform+track,82,0.927,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,5,,2,platform+track,56,0.661,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,5f,,1,platform+track,22,0.545,review,board shows no fixed platform for this track; another CZPTT track maps to the same board track
+53913,Česká Třebová,,1,1,platform+track,297,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,2,2,platform+track,269,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,2,1,platform+track,239,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,3,2,platform+track,211,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,4,1,platform+track,202,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,4,2,platform+track,125,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,3,1,platform+track,110,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,1,,platform+track,49,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,2,,platform+track,27,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,3,,platform+track,22,,stub,board value with no confident CZPTT track
+53913,Česká Třebová,,4,,platform+track,21,,stub,board value with no confident CZPTT track
+73282,České Budějovice,5,,2,track,290,0.834,confident,
+73282,České Budějovice,4,,6,track,257,0.724,confident,
+73282,České Budějovice,7,,1,track,253,0.893,confident,
+73282,České Budějovice,6,,7,track,243,0.733,confident,
+73282,České Budějovice,2,,5,track,194,0.856,confident,
+73282,České Budějovice,1,,4,track,193,0.798,confident,
+73282,České Budějovice,3,,3,track,177,0.650,review,same number as CZPTT
+73282,České Budějovice,10,,8,track,158,0.810,confident,
+73282,České Budějovice,,,3,track,123,,stub,board value with no confident CZPTT track
+73632,České Velenice,6,1,6,platform+track,227,0.863,confident,same number as CZPTT
+73632,České Velenice,2,2,2,platform+track,176,0.795,confident,same number as CZPTT; platform read from the equal track number
+73632,České Velenice,1,3,1,platform+track,161,0.758,confident,same number as CZPTT
+73632,České Velenice,4,2,4,platform+track,63,0.683,review,same number as CZPTT
+73632,České Velenice,5,3,5,platform+track,16,0.500,review,same number as CZPTT
+73632,České Velenice,,2,4,platform+track,79,,stub,board value with no confident CZPTT track
+73632,České Velenice,,3,5,platform+track,57,,stub,board value with no confident CZPTT track
+73632,České Velenice,,1,2,platform+track,6,,stub,board value with no confident CZPTT track
+53066,Český Brod,1,2,1,platform+track,185,0.849,confident,same number as CZPTT
+53066,Český Brod,2,3,2,platform+track,115,0.843,confident,same number as CZPTT
+53066,Český Brod,3,2,3,platform+track,56,0.875,confident,same number as CZPTT
+53066,Český Brod,4,3,4,platform+track,13,1.000,confident,same number as CZPTT
+53066,Český Brod,5,1,5,platform+track,4,1.000,too_few,same number as CZPTT
+53066,Český Brod,,3,,platform+track,577,,stub,board value with no confident CZPTT track
+53066,Český Brod,,2,,platform+track,505,,stub,board value with no confident CZPTT track
+53066,Český Brod,,1,,platform+track,7,,stub,board value with no confident CZPTT track
+53066,Český Brod,,1,5,platform+track,6,,stub,board value with no confident CZPTT track
+76002,Český Krumlov,1,,2,track,51,0.765,confident,
+76002,Český Krumlov,3,,1,track,41,0.780,confident,
+33234,Český Těšín,1,3,1,platform+track,561,0.989,confident,same number as CZPTT
+33234,Český Těšín,2,2,2,platform+track,446,0.930,confident,same number as CZPTT; platform read from the equal track number
+33234,Český Těšín,6,2,6,platform+track,429,0.620,review,same number as CZPTT
+33234,Český Těšín,8,2,6,platform+track,217,0.548,review,
+33234,Český Těšín,5,3,5,platform+track,99,0.606,review,same number as CZPTT
+33234,Český Těšín,7,3,5,platform+track,8,0.500,too_few,
+33234,Český Těšín,,2,6,platform+track,400,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,3,5,platform+track,198,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,1,8,platform+track,125,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,4,7,platform+track,29,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,3,2,platform+track,5,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,1,2,platform+track,3,,stub,board value with no confident CZPTT track
+33234,Český Těšín,,5,8,platform+track,3,,stub,board value with no confident CZPTT track
+73042,Čimelice,1,,2,track,173,0.931,confident,
+73042,Čimelice,2,,1,track,18,0.722,confident,
+55596,Čisovice,1,,2,track,69,0.870,confident,
+55596,Čisovice,2,,2,track,8,0.750,too_few,same number as CZPTT
+55596,Čisovice,,,3,track,11,,stub,board value with no confident CZPTT track
+54044,Čáslav,1,,3,track,159,0.956,confident,
+54044,Čáslav,2,,4,track,145,0.931,confident,
+54044,Čáslav,3,,2,track,19,1.000,confident,
+73352,Číčenice,4,,1,track,214,1.000,confident,
+73352,Číčenice,2,,2,track,117,0.915,confident,same number as CZPTT
+73352,Číčenice,1,,3,track,76,0.934,confident,
+73352,Číčenice,,,4,track,7,,stub,board value with no confident CZPTT track
+55429,Čížkovice,1,,2,track,336,0.976,confident,
+55429,Čížkovice,2,,1,track,124,0.806,confident,
+55429,Čížkovice,,,3,track,26,,stub,board value with no confident CZPTT track
+73082,Čížová,2,,1,track,56,0.750,confident,
+73082,Čížová,1,,2,track,52,0.923,confident,
+53309,Řetenice,2,,3,track,465,0.994,confident,
+53309,Řetenice,1,,2,track,457,0.989,confident,
+53216,Řevnice,1,3,3,platform+track,296,0.889,confident,platform read from the equal track number
+53216,Řevnice,2,2,4,platform+track,296,0.959,confident,
+53216,Řevnice,6,2,5,platform+track,215,0.972,confident,
+53216,Řevnice,3,2,2,platform+track,59,0.644,review,platform read from the equal track number
+53216,Řevnice,,2,2,platform+track,70,,stub,board value with no confident CZPTT track
+53483,Řečany nad Labem,1,2,3,platform+track,53,0.792,confident,
+53483,Řečany nad Labem,3,2,4,platform+track,4,1.000,too_few,
+53483,Řečany nad Labem,,2,,platform+track,73,,stub,board value with no confident CZPTT track
+53483,Řečany nad Labem,,1,,platform+track,72,,stub,board value with no confident CZPTT track
+53483,Řečany nad Labem,,1,2,platform+track,43,,stub,board value with no confident CZPTT track
+53483,Řečany nad Labem,,1,1,platform+track,16,,stub,board value with no confident CZPTT track
+53483,Řečany nad Labem,,2,4,platform+track,15,,stub,board value with no confident CZPTT track
+35945,Řikonín,2,,2,track,101,1.000,confident,same number as CZPTT
+35945,Řikonín,1,,3,track,96,1.000,confident,
+35956,Říkovice,1,,3,track,111,1.000,confident,
+35956,Říkovice,2,,2,track,34,1.000,confident,same number as CZPTT
+54986,Říčany,2,2,3,platform+track,125,0.984,confident,
+54986,Říčany,1,1,2,platform+track,111,0.946,confident,
+54986,Říčany,3,,1,platform+track,18,1.000,confident,board shows no fixed platform for this track
+54986,Říčany,4,1,2,platform+track,6,0.667,too_few,
+54986,Říčany,,1,,platform+track,348,,stub,board value with no confident CZPTT track
+54986,Říčany,,2,,platform+track,336,,stub,board value with no confident CZPTT track
+54986,Říčany,,1,1,platform+track,18,,stub,board value with no confident CZPTT track
+36245,Šakvice,2,,1,track,535,0.679,review,
+36245,Šakvice,1,,3,track,242,0.992,confident,
+36245,Šakvice,4,,4,track,117,0.761,review,same number as CZPTT; another CZPTT track maps to the same board track
+36245,Šakvice,3,,4,track,51,0.882,review,another CZPTT track maps to the same board track
+36245,Šakvice,,,1,track,398,,stub,board value with no confident CZPTT track
+36245,Šakvice,,,2,track,173,,stub,board value with no confident CZPTT track
+36245,Šakvice,,,4,track,134,,stub,board value with no confident CZPTT track
+36275,Šatov,1,,1,track,149,1.000,confident,same number as CZPTT
+73502,Ševětín,1,,2,track,69,0.913,confident,
+73502,Ševětín,2,,3,track,65,0.846,confident,
+73502,Ševětín,3,,3,track,2,1.000,too_few,same number as CZPTT
+73502,Ševětín,,,1,track,8,,stub,board value with no confident CZPTT track
+36345,Šlapanice,4,,1,track,20,1.000,confident,
+36327,Šlapanov,1,,2,track,49,1.000,confident,
+36327,Šlapanov,2,,1,track,20,0.950,confident,
+56619,Šluknov,1,,1,track,1,1.000,too_few,same number as CZPTT
+77005,Špičák,1,2,,platform,55,1.000,confident,
+77005,Špičák,3,1,,platform,24,0.917,confident,
+34942,Šternberk,1,,2,track,664,0.994,confident,
+34942,Šternberk,3,,1,track,279,0.961,confident,
+34854,Štítina,1,,2,track,394,0.982,confident,
+34854,Štítina,2,,1,track,6,0.833,too_few,
+34854,Štítina,,,1,track,13,,stub,board value with no confident CZPTT track
+34932,Štěpánov,2,,3,track,136,0.897,confident,
+34932,Štěpánov,1,,2,track,53,1.000,confident,
+34932,Štěpánov,,,4,track,13,,stub,board value with no confident CZPTT track
+53069,Štětí,1,,4,track,57,1.000,confident,
+53069,Štětí,2,,5,track,50,0.940,confident,
+53069,Štětí,5,,2,track,24,0.875,confident,
+53069,Štětí,,,3,track,3,,stub,board value with no confident CZPTT track
+34972,Šumperk,4,3,5,platform+track,283,0.845,confident,
+34972,Šumperk,1,,3,platform+track,203,0.567,review,board shows no fixed platform for this track
+34972,Šumperk,2b,,4,platform+track,124,0.548,review,board shows no fixed platform for this track
+34972,Šumperk,5b,,3,platform+track,114,0.719,confident,board shows no fixed platform for this track
+34972,Šumperk,1b,,3,platform+track,100,0.590,review,board shows no fixed platform for this track
+34972,Šumperk,7,,1,platform+track,20,0.600,review,board shows no fixed platform for this track
+34972,Šumperk,2,,4,platform+track,6,0.500,too_few,board shows no fixed platform for this track
+34972,Šumperk,5,,2,platform+track,5,1.000,too_few,board shows no fixed platform for this track
+34972,Šumperk,,2B,3,platform+track,213,,stub,board value with no confident CZPTT track
+34972,Šumperk,,2B,2,platform+track,93,,stub,board value with no confident CZPTT track
+34972,Šumperk,,2A,3,platform+track,92,,stub,board value with no confident CZPTT track
+34972,Šumperk,,3A,4,platform+track,72,,stub,board value with no confident CZPTT track
+34972,Šumperk,,2A,2,platform+track,34,,stub,board value with no confident CZPTT track
+34972,Šumperk,,3B,4,platform+track,32,,stub,board value with no confident CZPTT track
+34972,Šumperk,,1,1,platform+track,11,,stub,board value with no confident CZPTT track
+34972,Šumperk,,3A,5,platform+track,5,,stub,board value with no confident CZPTT track
+75395,Švihov u Klatov,1,,2,track,170,0.976,review,another CZPTT track maps to the same board track
+75395,Švihov u Klatov,2,,2,track,28,0.893,review,same number as CZPTT; another CZPTT track maps to the same board track
+75395,Švihov u Klatov,,,2,track,191,,stub,board value with no confident CZPTT track
+75395,Švihov u Klatov,,,3,track,4,,stub,board value with no confident CZPTT track
+75395,Švihov u Klatov,,,1,track,3,,stub,board value with no confident CZPTT track
+57009,Žalhostice,1a,,1,track,290,0.941,confident,
+57009,Žalhostice,1,,1a,track,279,0.975,confident,
+53320,Žamberk,1,,3,track,14,1.000,confident,
+53320,Žamberk,3,,3,track,2,1.000,too_few,same number as CZPTT
+53779,Žatec,4,,4,track,378,0.905,confident,same number as CZPTT
+53779,Žatec,1,,2,track,104,0.837,confident,
+53779,Žatec,2,,3,track,103,0.922,confident,
+53779,Žatec,3,,1,track,88,0.705,confident,
+53789,Žatec západ,203,,2,track,167,0.994,confident,
+53789,Žatec západ,201,,3,track,100,0.950,confident,
+54903,Ždírec nad Doubravou,1,,3,track,12,1.000,confident,
+73945,Ždírec u Plzně,1,,2,track,140,0.936,confident,
+73945,Ždírec u Plzně,3,,1,track,5,1.000,too_few,
+73945,Ždírec u Plzně,,,1,track,14,,stub,board value with no confident CZPTT track
+77025,Železná Ruda-Alžbětín,4,,4,track,37,0.892,review,same number as CZPTT; another CZPTT track maps to the same board track
+77025,Železná Ruda-Alžbětín,7,,4,track,12,0.750,review,another CZPTT track maps to the same board track
+77025,Železná Ruda-Alžbětín,5,,4,track,8,1.000,too_few,another CZPTT track maps to the same board track
+77025,Železná Ruda-Alžbětín,,,4,track,50,,stub,board value with no confident CZPTT track
+77025,Železná Ruda-Alžbětín,,,6,track,6,,stub,board value with no confident CZPTT track
+56582,Železný Brod,1,,2,track,219,0.863,confident,
+56582,Železný Brod,4,,4,track,102,0.716,confident,same number as CZPTT
+56582,Železný Brod,2,,3,track,101,0.743,confident,
+56582,Železný Brod,3,,1,track,47,0.745,confident,
+37075,Židlochovice,3,,1,track,375,1.000,confident,
+37075,Židlochovice,1,,2,track,27,1.000,confident,
+75165,Žihle,1,,2,track,28,0.607,review,
+75165,Žihle,3,,3,track,17,0.765,confident,same number as CZPTT
+75165,Žihle,,,2,track,21,,stub,board value with no confident CZPTT track
+37015,Žďár nad Sázavou,1,,3,track,235,0.962,review,another CZPTT track maps to the same board track
+37015,Žďár nad Sázavou,2,,2,track,232,0.970,review,same number as CZPTT; another CZPTT track maps to the same board track
+37015,Žďár nad Sázavou,10,,1,track,176,0.972,confident,
+37015,Žďár nad Sázavou,5,,3,track,173,0.896,review,another CZPTT track maps to the same board track
+37015,Žďár nad Sázavou,4,,2,track,94,0.936,review,another CZPTT track maps to the same board track
+37015,Žďár nad Sázavou,,,3,track,392,,stub,board value with no confident CZPTT track
+37015,Žďár nad Sázavou,,,2,track,349,,stub,board value with no confident CZPTT track
+54813,Žďárec u Skutče,2,,4,track,74,0.608,review,
+54813,Žďárec u Skutče,1,,4,track,51,0.824,confident,
+54813,Žďárec u Skutče,4,,2,track,21,0.762,confident,
+54813,Žďárec u Skutče,,,3,track,37,,stub,board value with no confident CZPTT track
