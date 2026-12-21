@@ -23,8 +23,6 @@ Anděl,50.0717354,14.4019518,AB,CZ
 "Praha,Anděl",50.0717354,14.4019518,AB,CZ
 Anděl,50.0715,14.4029293,AB,CZ
 "Praha,Anděl",50.0715,14.4029293,AB,CZ
-Anděl,50.0703926,14.4044228,AB,CZ
-"Praha,Anděl",50.0703926,14.4044228,AB,CZ
 Anděl,50.0715179,14.40265,AB,CZ
 "Praha,Anděl",50.0715179,14.40265,AB,CZ
 Anděl,50.0695,14.4034872,AB,CZ
@@ -118,7 +116,6 @@ Bachova,50.0314,14.5086174,AB,CZ
 "Bakov n.Jiz.,Podhradí",50.4694748,14.9196634,MB,CZ
 "Bakov n.Jiz.,Podhradí,žel.st.",50.4728355,14.9249163,MB,CZ
 "Bakov n.Jiz.,Podhradí,žel.st.",50.47297,14.9247036,MB,CZ
-"Bakov n.Jiz.,Podh.,žel.st. (u nádr.)",50.47193,14.9232292,MB,CZ
 "Bakov n.Jiz.,Pražská",50.4728432,14.9440947,MB,CZ
 "Bakov n.Jiz.,Pražská",50.47262,14.9436674,MB,CZ
 "Bakov n.Jiz.,Trenčín",50.4712143,14.9419708,MB,CZ
@@ -221,8 +218,6 @@ Bazovského,50.0669746,14.307148,AB,CZ
 "Praha,Bazovského",50.0669746,14.307148,AB,CZ
 Bdín,50.21687,13.8551722,RA,CZ
 Bdín,50.2169724,13.8548756,RA,CZ
-"Bečov n.Teplou,žel.st.",50.0835075,12.8315468,KV,CZ
-"Bečov nad Teplou,Bečov n.Teplou,žel.st.",50.0835075,12.8315468,KV,CZ
 Bečovská,50.04282,14.5870714,AB,CZ
 "Praha,Bečovská",50.04282,14.5870714,AB,CZ
 Bečovská,50.0434074,14.5867014,AB,CZ
@@ -235,7 +230,7 @@ Bečváry,49.95683,15.0798845,KO,CZ
 "Bečváry,Dolní Jelčany",49.927433,15.0498924,KO,CZ
 "Bečváry,Hatě",49.91861,15.0561571,KO,CZ
 "Bečváry,Hatě",49.9186554,15.0562248,KO,CZ
-"Bečváry,Horní Jelčany",49.9300575,15.0511179,KO,CZ
+"Bečváry,Horní Jelčany",49.9305573,15.0499458,KO,CZ
 "Bečváry,Poďousy",49.9526672,15.10019,KO,CZ
 "Bečváry,Poďousy",49.9527473,15.1001377,KO,CZ
 "Bečváry,Poďousy,rozc.",49.9560432,15.1025448,KO,CZ
@@ -294,8 +289,6 @@ Belárie,50.01361,14.4018812,AB,CZ
 "Praha,Belárie",50.01361,14.4018812,AB,CZ
 Belárie,50.0129623,14.4017963,AB,CZ
 "Praha,Belárie",50.0129623,14.4017963,AB,CZ
-Belárie,50.0131264,14.3975267,AB,CZ
-"Praha,Belárie",50.0131264,14.3975267,AB,CZ
 "Bělčice,Hostišovice",49.4897766,13.9292326,ST,CZ
 "Bělčice,Hostišovice",49.4896126,13.9290266,ST,CZ
 "Bělčice,Hostišovice,u rybníka",49.48699,13.926136,ST,CZ
@@ -349,6 +342,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benátky n.Jiz.,aut.st.",50.2859535,14.8275375,MB,CZ
 "Benátky n.Jiz.,aut.st.",50.28588,14.827836,MB,CZ
 "Benátky n.Jiz.,aut.st.",50.2857056,14.8281746,MB,CZ
+"Benátky n.Jiz.,aut.st.",50.28585,14.82794,MB,CZ
+"Benátky n.Jiz.,aut.st.",50.2858047,14.8280592,MB,CZ
 "Benátky n.Jiz.,Dražice,dvůr",50.3075256,14.8415375,MB,CZ
 "Benátky n.Jiz.,Dražice,dvůr",50.3075142,14.8414145,MB,CZ
 "Benátky n.Jiz.,Dražice,Na Štěpničce",50.30378,14.8406639,MB,CZ
@@ -379,6 +374,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benecko,Dolní Štěpanice,u mostu",50.6312447,15.51884,SM,CZ
 "Benecko,Dolní Štěpanice,u mostu",50.63088,15.5185318,SM,CZ
 "Benešov,Albert",49.7918777,14.6801882,BN,CZ
+"Benešov,Antuškova",49.7868271,14.6888714,BN,CZ
+"Benešov,Antuškova",49.78684,14.6889954,BN,CZ
 "Benešov,Baba",49.7953758,14.71138,BN,CZ
 "Benešov,Baba",49.7953835,14.711235,BN,CZ
 "Benešov,Bedrč",49.8078156,14.717411,BN,CZ
@@ -387,6 +384,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Benea",49.7728157,14.6801891,BN,CZ
 "Benešov,Benica",49.7767067,14.6757154,BN,CZ
 "Benešov,Benica",49.7765732,14.67584,BN,CZ
+"Benešov,Boušice",49.7751274,14.7383165,BN,CZ
+"Benešov,Boušice",49.7751923,14.7382746,BN,CZ
 "Benešov,Buková Lhota",49.8163528,14.6492481,BN,CZ
 "Benešov,Buková Lhota,rozc.",49.8128,14.6441765,BN,CZ
 "Benešov,Buková Lhota,rozc.",49.8127365,14.643858,BN,CZ
@@ -398,8 +397,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Černý les",49.76956,14.7004728,BN,CZ
 "Benešov,Červený Dvůr",49.7851257,14.736043,BN,CZ
 "Benešov,Červený Dvůr",49.7851372,14.7358742,BN,CZ
-"Benešov,Dlouhé Pole",49.7819138,14.7363157,BN,CZ
-"Benešov,Dlouhé Pole",49.78193,14.7360754,BN,CZ
+"Benešov,Dlouhé Pole",49.78215,14.7366257,BN,CZ
+"Benešov,Dlouhé Pole",49.7818756,14.7366095,BN,CZ
 "Benešov,Dukelská",49.78247,14.6836262,BN,CZ
 "Benešov,Dukelská",49.7825966,14.6834917,BN,CZ
 "Benešov,Hráského",49.7795753,14.6943083,BN,CZ
@@ -407,6 +406,7 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Jana Nohy",49.7764854,14.68036,BN,CZ
 "Benešov,Jana Nohy",49.7764778,14.6805534,BN,CZ
 "Benešov,Jiráskova Gymnázium",49.78044,14.6870747,BN,CZ
+"Benešov,Jiráskova Škola",49.7806244,14.6882105,BN,CZ
 "Benešov,K Tužince",49.79295,14.6896687,BN,CZ
 "Benešov,Kaufland",49.7934952,14.6820192,BN,CZ
 "Benešov,Ke Stadionu",49.77859,14.6766939,BN,CZ
@@ -414,7 +414,6 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Konopiště",49.7825165,14.6574373,BN,CZ
 "Benešov,Konopiště",49.7823639,14.6573133,BN,CZ
 "Benešov,Konopiště,informační centrum",49.7798576,14.6549473,BN,CZ
-"Benešov,Konopiště,informační centrum",49.7797241,14.6547432,BN,CZ
 "Benešov,Konopiště,sádky",49.7719231,14.6510706,BN,CZ
 "Benešov,Konopiště,sádky",49.771965,14.6511726,BN,CZ
 "Benešov,Konopiště,sv.Anna",49.77313,14.65716,BN,CZ
@@ -432,6 +431,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Mariánovice,rozc.",49.76529,14.6812115,BN,CZ
 "Benešov,Mariánovice,rozc.",49.7652931,14.681324,BN,CZ
 "Benešov,MŠ Úsměv",49.7899,14.6952257,BN,CZ
+"Benešov,Na Bezděkově",49.78239,14.6914968,BN,CZ
+"Benešov,Na Bezděkově",49.781868,14.6912231,BN,CZ
 "Benešov,Na Chmelnici",49.78101,14.6958866,BN,CZ
 "Benešov,Na Chmelnici",49.78097,14.6959839,BN,CZ
 "Benešov,Nechyba",49.76944,14.7377081,BN,CZ
@@ -461,6 +462,8 @@ Bělušice,50.0688324,15.3214769,KO,CZ
 "Benešov,Pražská",49.7844048,14.686101,BN,CZ
 "Benešov,Purkyňova",49.7845268,14.6792269,BN,CZ
 "Benešov,Purkyňova",49.7843437,14.6790218,BN,CZ
+"Benešov,Technické služby",49.7876968,14.6930962,BN,CZ
+"Benešov,Technické služby",49.7877731,14.69301,BN,CZ
 "Benešov,Terminál",49.7796173,14.6835537,BN,CZ
 "Benešov,Terminál",49.7794266,14.6836376,BN,CZ
 "Benešov,Terminál",49.77927,14.683712,BN,CZ
@@ -510,7 +513,6 @@ Bernartice,49.67639,15.129159,BN,CZ
 "Beroun,autobusové nádraží",49.957737,14.0747967,BE,CZ
 "Beroun,autobusové nádraží",49.9576836,14.0745621,BE,CZ
 "Beroun,autobusové nádraží",49.95763,14.0743484,BE,CZ
-"Beroun,autobusové nádraží",49.95802,14.07546,BE,CZ
 "Beroun,Bezručova",49.9673729,14.0649548,BE,CZ
 "Beroun,Bezručova",49.96738,14.0658054,BE,CZ
 "Beroun,Brdatka",49.9771347,14.0571537,BE,CZ
@@ -523,8 +525,6 @@ Bernartice,49.67639,15.129159,BN,CZ
 "Beroun,Hlinky",49.96555,14.0668221,BE,CZ
 "Beroun,Hostim",49.9603157,14.1289291,BE,CZ
 "Beroun,Hostim",49.9603081,14.1292028,BE,CZ
-"Beroun,Hostim",49.9606819,14.1295834,BE,CZ
-"Beroun,Hostim",49.96077,14.1295567,BE,CZ
 "Beroun,Hostímská",49.9627075,14.085537,BE,CZ
 "Beroun,Hostímská",49.9625854,14.0854454,BE,CZ
 "Beroun,Jarov,náves",49.9468575,14.0640144,BE,CZ
@@ -700,6 +700,17 @@ Bítouchov,50.4753723,14.8881388,MB,CZ
 "Bítouchov,Dolánky,na kopci",50.4863663,14.90875,MB,CZ
 "Bítouchov,u rybníka",50.4783134,14.8911905,MB,CZ
 "Bítouchov,u rybníka",50.4783058,14.8913374,MB,CZ
+Blatce,50.5056229,14.5981741,CL,CZ
+Blatce,50.50582,14.5982428,CL,CZ
+"Blatce,Blatečky",50.49437,14.5914135,CL,CZ
+"Blatce,Blatečky",50.49441,14.5914679,CL,CZ
+"Blatce,Konrádov",50.47793,14.6061144,CL,CZ
+"Blatce,pod Beškovem",50.51099,14.5787516,CL,CZ
+"Blatce,rozc.",50.5024033,14.5792236,CL,CZ
+"Blatce,rozc.",50.5024033,14.579092,CL,CZ
+"Blatce,Tubož",50.4893951,14.5997629,CL,CZ
+"Blatce,Tubož",50.48942,14.5999184,CL,CZ
+"Blatce,Tubož,rybník",50.4903946,14.5994349,CL,CZ
 Blatiny,50.0657043,14.3036213,AB,CZ
 "Praha,Blatiny",50.0657043,14.3036213,AB,CZ
 Blatiny,50.0657959,14.3022461,AB,CZ
@@ -742,9 +753,6 @@ Blatnická,50.0643,14.2705,AB,CZ
 "Praha,Blatnická",50.0643,14.2705,AB,CZ
 Blatnická,50.06395,14.270525,AB,CZ
 "Praha,Blatnická",50.06395,14.270525,AB,CZ
-"Blatno,Malměřice",50.1160431,13.3858061,LN,CZ
-"Blatno,Malměřice",50.1161346,13.3858519,LN,CZ
-"Blatno,žel.st.",50.09982,13.3896427,LN,CZ
 Blatov,50.0785866,14.646183,AB,CZ
 "Praha,Blatov",50.0785866,14.646183,AB,CZ
 Blatov,50.078907,14.6448,AB,CZ
@@ -879,7 +887,11 @@ Borotice,49.73499,14.2786074,PB,CZ
 Borotice,49.73508,14.2785969,PB,CZ
 "Borotice,Čelina",49.7324562,14.3256073,PB,CZ
 "Borotice,Čelina",49.7323036,14.32572,PB,CZ
+"Borotice,Čelina,rozc.",49.7315826,14.3199787,PB,CZ
+"Borotice,Čelina,rozc.",49.7317,14.3199339,PB,CZ
 "Borotice,Dražetice",49.74518,14.29585,PB,CZ
+"Borotice,Dražetice,rozc.",49.736763,14.3037834,PB,CZ
+"Borotice,Dražetice,rozc.",49.73699,14.3041,PB,CZ
 "Borotice,Hubenov",49.7266273,14.2909756,PB,CZ
 "Borotice,Hubenov",49.72672,14.2911377,PB,CZ
 "Borotice,Cholín",49.7186241,14.3297091,PB,CZ
@@ -1368,6 +1380,7 @@ Buštěhrad,50.1527519,14.1876335,KD,CZ
 "Buštěhrad,u 7 komínů",50.15659,14.1716843,KD,CZ
 "Buštěhrad,u 7 komínů",50.156395,14.1712809,KD,CZ
 "Buštěhrad,U Kahance",50.1515045,14.1813087,KD,CZ
+"Buštěhrad,U Kahance",50.15013,14.1832256,KD,CZ
 "Buštěhrad,U Kapličky",50.1527977,14.1951056,KD,CZ
 "Buštěhrad,U Kapličky",50.1530342,14.1951485,KD,CZ
 "Buštěhrad,u školy",50.157505,14.1863575,KD,CZ
@@ -1426,6 +1439,8 @@ Bykoš,49.8829575,14.0637484,BE,CZ
 "Bystřice,Nesvačily,rest.",49.734272,14.6339312,BN,CZ
 "Bystřice,Nesvačily,vodárna",49.72785,14.6406527,BN,CZ
 "Bystřice,Nesvačily,vodárna",49.72788,14.6407251,BN,CZ
+"Bystřice,Opřetice",49.71365,14.6729889,BN,CZ
+"Bystřice,Opřetice",49.71358,14.67288,BN,CZ
 "Bystřice,Ouběnice",49.6937866,14.68653,BN,CZ
 "Bystřice,Ouběnice",49.6937447,14.6867075,BN,CZ
 "Bystřice,Ouběnice,Dubovka",49.6954346,14.6920595,BN,CZ
@@ -1517,7 +1532,6 @@ Ciolkovského,50.08788,14.3066568,AB,CZ
 "Praha,Ciolkovského",50.08788,14.3066568,AB,CZ
 Církvice,49.9431076,15.3337355,KH,CZ
 Církvice,49.9431419,15.3324347,KH,CZ
-Církvice,49.9435921,15.3325615,KH,CZ
 Církvice,49.9097137,15.01608,KO,CZ
 Církvice,49.90977,15.0159683,KO,CZ
 "Církvice,Jakub",49.9535942,15.33838,KH,CZ
@@ -1530,8 +1544,6 @@ Církvice,49.90977,15.0159683,KO,CZ
 "Církvice,u mlýna",49.9155769,15.0137272,KO,CZ
 "Církvice,žel.zast.",49.9436073,15.3285227,KH,CZ
 "Církvice,žel.zast.",49.9454079,15.32775,KH,CZ
-Císařská louka,50.06454,14.413002,AB,CZ
-"Praha,Císařská louka",50.06454,14.413002,AB,CZ
 Cítoliby,50.3342857,13.8114042,LN,CZ
 Cítoliby,50.3339348,13.8113785,LN,CZ
 "Cítoliby,škola",50.33014,13.8123035,LN,CZ
@@ -1570,8 +1582,6 @@ Cukrovar Modřany,49.9986,14.4064217,AB,CZ
 "Praha,Cukrovar Modřany",49.9986,14.4064217,AB,CZ
 Cukrovar Modřany,49.999527,14.4064112,AB,CZ
 "Praha,Cukrovar Modřany",49.999527,14.4064112,AB,CZ
-Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
-"Praha,Cukrovar Modřany",49.9998131,14.4069929,AB,CZ
 "Cvikov,aut.st.",50.77485,14.6341791,CL,CZ
 "Cvikov,aut.st.",50.7749023,14.6344385,CL,CZ
 "Cvikov,rozc.Rousínov",50.7835464,14.6159239,CL,CZ
@@ -1584,8 +1594,8 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Cvrčovice,ObÚ",50.1793327,14.1569214,KD,CZ
 "Cvrčovice,U Taušů",50.18217,14.1551628,KD,CZ
 "Cvrčovice,U Taušů",50.1818924,14.1552525,KD,CZ
-Čachovice,50.2701263,14.9486895,MB,CZ
-Čachovice,50.270153,14.9486475,MB,CZ
+Čachovice,50.2699852,14.9489269,MB,CZ
+Čachovice,50.27016,14.9489784,MB,CZ
 "Čachovice,Struhy",50.287056,14.9343185,MB,CZ
 "Čachovice,Struhy",50.286972,14.9342556,MB,CZ
 "Čachovice,Struhy,Hostinec",50.28419,14.9398232,MB,CZ
@@ -1630,8 +1640,8 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Čáslav,B.Smetany",49.9058151,15.3977194,KH,CZ
 "Čáslav,Balkán",49.9172478,15.388978,KH,CZ
 "Čáslav,Balkán",49.91736,15.3888054,KH,CZ
+"Čáslav,Budín",49.9205971,15.3830748,KH,CZ
 "Čáslav,Budín",49.9208679,15.3832874,KH,CZ
-"Čáslav,Budín",49.9206467,15.383173,KH,CZ
 "Čáslav,Filipov",49.9000053,15.4224987,KH,CZ
 "Čáslav,Filipov",49.9000854,15.4224482,KH,CZ
 "Čáslav,Filipov,VÚ",49.9021835,15.4145708,KH,CZ
@@ -1691,8 +1701,6 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Praha,Čechovo náměstí",50.0678635,14.4582367,AB,CZ
 Čechovo náměstí,50.0681725,14.4590368,AB,CZ
 "Praha,Čechovo náměstí",50.0681725,14.4590368,AB,CZ
-Čechovo náměstí,50.06927,14.4603481,AB,CZ
-"Praha,Čechovo náměstí",50.06927,14.4603481,AB,CZ
 Čechtice,49.62337,15.0487795,BN,CZ
 Čechtice,49.62297,15.0486841,BN,CZ
 "Čechtice,Černičí",49.6198921,15.0751619,BN,CZ
@@ -1731,8 +1739,6 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Čelákovice,nám.",50.16275,14.75043,PH,CZ
 "Čelákovice,rozc.Sedlčánky",50.1625824,14.7866993,PH,CZ
 "Čelákovice,rozc.Sedlčánky",50.1625862,14.7871828,PH,CZ
-"Čelákovice,rozc.Sedlčánky",50.1626854,14.78323,PH,CZ
-"Čelákovice,rozc.Sedlčánky",50.16259,14.7836275,PH,CZ
 "Čelákovice,Rumunská",50.1608353,14.7445059,PH,CZ
 "Čelákovice,Rumunská",50.1604,14.7437582,PH,CZ
 "Čelákovice,Sedlčánky",50.1679649,14.7872181,PH,CZ
@@ -1769,12 +1775,8 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Praha,Černínova",50.088974,14.4622927,AB,CZ
 Černínova,50.0889549,14.4611168,AB,CZ
 "Praha,Černínova",50.0889549,14.4611168,AB,CZ
-Černíny,49.8397255,15.21872,KH,CZ
-Černíny,49.8398247,15.2188826,KH,CZ
 "Černíny,Bahno",49.87085,15.2342653,KH,CZ
 "Černíny,Bahno",49.870945,15.2347908,KH,CZ
-"Černíny,Zavadilka",49.8559952,15.2284689,KH,CZ
-"Černíny,Zavadilka",49.85605,15.2287359,KH,CZ
 "Černíny,Zdeslavice,rozc.",49.8261681,15.23362,KH,CZ
 "Černíny,Zdeslavice,rozc.",49.8262367,15.2335138,KH,CZ
 Černolice,49.90935,14.2989817,PZ,CZ
@@ -1928,6 +1930,10 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Červený Újezd,Horní Borek",49.57394,14.6330557,BN,CZ
 "Červený Újezd,Milhostice",49.5487,14.6115675,BN,CZ
 "Červený Újezd,Milhostice",49.54869,14.6114817,BN,CZ
+"Červený Újezd,Nové Dvory",49.56513,14.604866,BN,CZ
+"Červený Újezd,Nové Dvory",49.5653534,14.6047754,BN,CZ
+"Červený Újezd,rozc.Řikov",49.5726051,14.6047325,BN,CZ
+"Červený Újezd,rozc.Řikov",49.5726433,14.6046228,BN,CZ
 "Červený Újezd,u Náprstků",50.0654945,14.1652231,PZ,CZ
 "Červený Újezd,u Náprstků",50.06582,14.1651516,PZ,CZ
 "Červený Újezd,Zátiší",49.5733566,14.613718,BN,CZ
@@ -2012,11 +2018,19 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Český Brod,žel.st.",50.076004,14.8654165,KO,CZ
 "Český Brod,žel.st.",50.0762367,14.865694,KO,CZ
 "Český Brod,Žítomířská č.p.758 NM",50.0765877,14.8516006,KO,CZ
+"Český Dub,Bohumileč",50.6380272,14.9838457,LI,CZ
+"Český Dub,Bohumileč",50.6380119,14.9837179,LI,CZ
 "Český Dub,host.",50.6581535,14.993597,LI,CZ
 "Český Dub,host.",50.6582,14.9936619,LI,CZ
 "Český Dub,Kněžičky,rozc.0.5",50.6594238,14.9829855,LI,CZ
 "Český Dub,Kněžičky,rozc.0.5",50.6595,14.9831238,LI,CZ
+"Český Dub,Libíč",50.6281471,14.9858294,LI,CZ
+"Český Dub,Libíč",50.62836,14.9857378,LI,CZ
+"Český Dub,Loukovičky",50.6458168,14.9922018,LI,CZ
+"Český Dub,Loukovičky",50.6458244,14.9920883,LI,CZ
 "Český Dub,nám.",50.66023,14.9964228,LI,CZ
+"Český Dub,Severka",50.65603,14.9915142,LI,CZ
+"Český Dub,Severka",50.656086,14.9914427,LI,CZ
 Český Šternberk,49.81053,14.927702,BN,CZ
 Český Šternberk,49.8107,14.92754,BN,CZ
 "Český Šternberk,Čejkovice",49.80338,14.9376745,BN,CZ
@@ -2092,14 +2106,18 @@ Cukrovar Modřany,49.9998131,14.4069929,AB,CZ
 "Praha,Čínská",50.10902,14.3947315,AB,CZ
 Čínská,50.1088371,14.3940916,AB,CZ
 "Praha,Čínská",50.1088371,14.3940916,AB,CZ
-Čisovice,49.86358,14.31521,PZ,CZ
+Čisovice,49.8636436,14.3151579,PZ,CZ
 Čisovice,49.86352,14.3161907,PZ,CZ
-"Čisovice,Bojov",49.8728027,14.3493557,PZ,CZ
-"Čisovice,Bojov",49.8728065,14.3492537,PZ,CZ
+"Čisovice,Bojov",49.87162,14.34838,PZ,CZ
+"Čisovice,Bojov",49.87168,14.3485565,PZ,CZ
+"Čisovice,Bojov,Višňovka",49.86686,14.33926,PZ,CZ
+"Čisovice,Bojov,Višňovka",49.86677,14.33878,PZ,CZ
 "Čisovice,Bojov,žel.st.",49.87978,14.34852,PZ,CZ
 "Čisovice,Bojov,žel.st.",49.88112,14.34774,PZ,CZ
 "Čisovice,pod horou",49.8635,14.3116,PZ,CZ
 "Čisovice,pod horou",49.86346,14.31151,PZ,CZ
+"Čisovice,u školy",49.8643761,14.3210335,PZ,CZ
+"Čisovice,u školy",49.86432,14.3211613,PZ,CZ
 "Čisovice,žel.st.",49.85771,14.3191156,PZ,CZ
 Čistá,50.02798,13.570015,RA,CZ
 "Čistá,Čistecký důl",50.4838753,14.828474,MB,CZ
@@ -2233,8 +2251,6 @@ Dělostřelecká,50.0963,14.3874578,AB,CZ
 "Praha,Dělostřelecká",50.0963,14.3874578,AB,CZ
 Dělostřelecká,50.0967674,14.3882065,AB,CZ
 "Praha,Dělostřelecká",50.0967674,14.3882065,AB,CZ
-Delta,50.0471878,14.4574938,AB,CZ
-"Praha,Delta",50.0471878,14.4574938,AB,CZ
 Depo Hostivař,50.0765,14.5166826,AB,CZ
 "Praha,Depo Hostivař",50.0765,14.5166826,AB,CZ
 Depo Hostivař,50.0764427,14.5169687,AB,CZ
@@ -2265,6 +2281,10 @@ Depo Zličín,50.0533257,14.2775774,AB,CZ
 "Praha,Depo Zličín",50.0533257,14.2775774,AB,CZ
 Depo Zličín,50.05327,14.27792,AB,CZ
 "Praha,Depo Zličín",50.05327,14.27792,AB,CZ
+Dercsenyiho,50.092247,14.5799084,AB,CZ
+"Praha,Dercsenyiho",50.092247,14.5799084,AB,CZ
+Dercsenyiho,50.0921974,14.5799971,AB,CZ
+"Praha,Dercsenyiho",50.0921974,14.5799971,AB,CZ
 "Desná,centrum",50.7563,15.3140354,JN,CZ
 "Desná,centrum",50.75675,15.31384,JN,CZ
 "Desná,odb.",50.7653427,15.3356419,JN,CZ
@@ -2286,7 +2306,6 @@ Deštnice,50.2314835,13.609477,LN,CZ
 "Dětenice,sokolovna",50.36822,15.1704941,JC,CZ
 "Dětenice,sokolovna",50.3684158,15.1708021,JC,CZ
 Dětřichov,50.8928528,15.0367947,LI,CZ
-Dětřichov,50.89269,15.0368872,LI,CZ
 Dětská nemocnice Karlov,50.07078,14.4285545,AB,CZ
 "Praha,Dětská nemocnice Karlov",50.07078,14.4285545,AB,CZ
 Diskařská,50.07909,14.3827591,AB,CZ
@@ -2380,6 +2399,8 @@ Do Čertous,50.12267,14.6098022,AB,CZ
 "Praha,Do Čertous",50.12267,14.6098022,AB,CZ
 Do Chuchle,50.0175858,14.3570614,AB,CZ
 "Praha,Do Chuchle",50.0175858,14.3570614,AB,CZ
+Do Chuchle,50.01775,14.3568048,AB,CZ
+"Praha,Do Chuchle",50.01775,14.3568048,AB,CZ
 Do Koutů,49.99194,14.4165,AB,CZ
 "Praha,Do Koutů",49.99194,14.4165,AB,CZ
 Do Koutů,49.9919777,14.4163523,AB,CZ
@@ -2471,7 +2492,6 @@ Dobřichov,50.07797,15.0318651,KO,CZ
 "Dobřichov,hřbitov (virtuální zastávka NM)",50.0739136,15.0335579,KO,CZ
 "Dobřichovice,nádraží",49.92714,14.28823,PZ,CZ
 "Dobřichovice,nádraží",49.92718,14.28806,PZ,CZ
-"Dobřichovice,nádraží",49.9275627,14.2891712,PZ,CZ
 "Dobřichovice,pod vinicí",49.93115,14.27588,PZ,CZ
 "Dobřichovice,pod vinicí",49.93141,14.27629,PZ,CZ
 "Dobřichovice,pošta",49.92696,14.27465,PZ,CZ
@@ -2541,7 +2561,7 @@ Dobšín,50.4830322,15.1119471,MB,CZ
 "Doksany,zámek",50.4550934,14.1611986,LT,CZ
 Doksy,50.11866,14.0482893,KD,CZ
 Doksy,50.1187134,14.0484209,KD,CZ
-"Doksy,aut.nádr.",50.5635757,14.65366,CL,CZ
+"Doksy,aut.nádr.",50.5636,14.6535807,CL,CZ
 "Doksy,Bílá Labuť",50.5672455,14.6536236,CL,CZ
 "Doksy,Bílá Labuť",50.5672569,14.6535416,CL,CZ
 "Doksy,Břehyně,II",50.5842552,14.6947317,CL,CZ
@@ -2596,7 +2616,7 @@ Dolní Beřkovice,50.39145,14.45196,ME,CZ
 "Dolní Bousov,Bechov",50.44013,15.0843639,MB,CZ
 "Dolní Bousov,Horní Bousov",50.4616432,15.1151123,MB,CZ
 "Dolní Bousov,Horní Bousov",50.4616547,15.1158962,MB,CZ
-"Dolní Bousov,nám.",50.43869,15.1279011,MB,CZ
+"Dolní Bousov,nám.",50.43842,15.1281576,MB,CZ
 "Dolní Bousov,Příhonská",50.43544,15.11801,MB,CZ
 "Dolní Bousov,Příhonská",50.4355469,15.1179991,MB,CZ
 "Dolní Bousov,rozc.Ošťovice",50.4598579,15.1315613,MB,CZ
@@ -2604,6 +2624,7 @@ Dolní Beřkovice,50.39145,14.45196,ME,CZ
 "Dolní Bousov,V Lipkách",50.4451866,15.1269064,MB,CZ
 "Dolní Bousov,V Lipkách",50.4451675,15.1269979,MB,CZ
 "Dolní Bousov,Vlčí Pole",50.4153252,15.1360521,MB,CZ
+"Dolní Bousov,Vlčí Pole",50.41541,15.1361647,MB,CZ
 "Dolní Branná,pošta",50.5921631,15.5934391,TU,CZ
 "Dolní Břežany,Hradišťátko",49.96271,14.4477825,PZ,CZ
 "Dolní Břežany,Hradišťátko",49.96297,14.4482031,PZ,CZ
@@ -2617,8 +2638,8 @@ Dolní Beřkovice,50.39145,14.45196,ME,CZ
 "Dolní Břežany,Na rovném",49.9587021,14.4507208,PZ,CZ
 "Dolní Břežany,Na Spálence",49.9667969,14.4405117,PZ,CZ
 "Dolní Břežany,Na Spálence",49.9666061,14.44116,PZ,CZ
-"Dolní Břežany,Nad Mlýnem",49.9653969,14.4481211,PZ,CZ
-"Dolní Břežany,Nad Mlýnem",49.9655151,14.4482365,PZ,CZ
+"Dolní Břežany,Nad Mlýnem",49.96562,14.4473848,PZ,CZ
+"Dolní Břežany,Nad Mlýnem",49.9656,14.44783,PZ,CZ
 "Dolní Břežany,náměstí",49.96452,14.4592094,PZ,CZ
 "Dolní Břežany,náměstí",49.96373,14.45889,PZ,CZ
 "Dolní Břežany,obecní úřad",49.96329,14.4555807,PZ,CZ
@@ -2687,12 +2708,12 @@ Dolní Měcholupy,50.0565,14.5620842,AB,CZ
 "Praha,Dolní Měcholupy",50.0565,14.5620842,AB,CZ
 Dolní Měcholupy,50.0572357,14.5616837,AB,CZ
 "Praha,Dolní Měcholupy",50.0572357,14.5616837,AB,CZ
-Dolní Počernice,50.0849838,14.5772009,AB,CZ
-"Praha,Dolní Počernice",50.0849838,14.5772009,AB,CZ
-Dolní Počernice,50.085083,14.5774012,AB,CZ
-"Praha,Dolní Počernice",50.085083,14.5774012,AB,CZ
-Dolní Počernice,50.0856476,14.57626,AB,CZ
-"Praha,Dolní Počernice",50.0856476,14.57626,AB,CZ
+Dolní Počernice,50.0850334,14.5772638,AB,CZ
+"Praha,Dolní Počernice",50.0850334,14.5772638,AB,CZ
+Dolní Počernice,50.085186,14.5775833,AB,CZ
+"Praha,Dolní Počernice",50.085186,14.5775833,AB,CZ
+Dolní Počernice,50.08568,14.5761118,AB,CZ
+"Praha,Dolní Počernice",50.08568,14.5761118,AB,CZ
 "Dolní Podluží,křiž.",50.8754,14.5847883,DC,CZ
 "Dolní Podluží,křiž.",50.87528,14.5845909,DC,CZ
 "Dolní Podluží,škola",50.87979,14.5946913,DC,CZ
@@ -2735,6 +2756,8 @@ Dolnoměcholupská,50.0606,14.5567255,AB,CZ
 "Praha,Dolnoměcholupská",50.0606,14.5567255,AB,CZ
 Dolnoměcholupská,50.05952,14.5587673,AB,CZ
 "Praha,Dolnoměcholupská",50.05952,14.5587673,AB,CZ
+Dolnopočernický hřbitov,50.0911636,14.5772362,AB,CZ
+"Praha,Dolnopočernický hřbitov",50.0911636,14.5772362,AB,CZ
 Dománovice,50.1116638,15.3225994,KO,CZ
 Dománovice,50.11174,15.3227282,KO,CZ
 Domousnice,50.3920822,15.1015205,MB,CZ
@@ -2766,8 +2789,6 @@ Dostihová,50.0125275,14.3939095,AB,CZ
 "Praha,Dostihová",50.0125275,14.3939095,AB,CZ
 Dostihová,50.01295,14.3943291,AB,CZ
 "Praha,Dostihová",50.01295,14.3943291,AB,CZ
-Dostihová,50.0123749,14.3966818,AB,CZ
-"Praha,Dostihová",50.0123749,14.3966818,AB,CZ
 Doubek,50.0168381,14.7371731,PH,CZ
 Doubek,50.017025,14.7370691,PH,CZ
 Doubravčice,50.02268,14.791976,KO,CZ
@@ -2801,6 +2822,8 @@ Drahobudice,49.9372978,15.0652208,KO,CZ
 "Drahobudice,Bílkov",49.9381523,15.0866909,KO,CZ
 Drahouš,50.08036,13.4763737,RA,CZ
 Drahouš,50.08036,13.4763012,RA,CZ
+"Drahouš,Tlestky",50.0745,13.4645691,RA,CZ
+"Drahouš,Tlestky",50.0745964,13.4645519,RA,CZ
 Drásov,49.70284,14.1186285,PB,CZ
 Drásov,49.70268,14.1182728,PB,CZ
 "Drásov,Cihelna",49.70442,14.1005249,PB,CZ
@@ -2810,7 +2833,7 @@ Drásov,49.70268,14.1182728,PB,CZ
 "Drásov,Skalka",49.7057381,14.0890579,PB,CZ
 "Drásov,Skalka",49.70586,14.0893469,PB,CZ
 "Drásov,Skalka",49.70512,14.0902758,PB,CZ
-"Drásov,Skalka",49.7046356,14.0907888,PB,CZ
+"Drásov,Skalka",49.704937,14.0905619,PB,CZ
 "Drásov,Skalka,letiště",49.7120819,14.0993719,PB,CZ
 "Drásov,Skalka,letiště",49.71242,14.1005716,PB,CZ
 Drazdecká,49.9959068,14.5185432,AB,CZ
@@ -2832,8 +2855,6 @@ Drhovle,49.3356972,14.0412292,PI,CZ
 Drhovle,49.3358574,14.0417461,PI,CZ
 Drhovy,49.73921,14.2315941,PB,CZ
 Drhovy,49.7391243,14.2317047,PB,CZ
-Drhovy,49.7401047,14.2308493,PB,CZ
-Drhovy,49.7401848,14.2307281,PB,CZ
 "Drhovy,Homole",49.7365723,14.2646618,PB,CZ
 "Drhovy,Nový Dvůr",49.74688,14.223526,PB,CZ
 "Drhovy,Nový Dvůr",49.74696,14.223567,PB,CZ
@@ -2889,7 +2910,6 @@ Dřevčice,50.16668,14.6281672,PH,CZ
 "Dřevčice,cihelna",50.1716042,14.6385927,PH,CZ
 "Dřevčice,rozc.Jenštejn",50.1599541,14.6122723,PH,CZ
 "Dřevčice,rozc.Jenštejn",50.16025,14.6127052,PH,CZ
-Dřínov,50.2748756,14.0742922,KD,CZ
 Dřínov,50.274765,14.0742807,KD,CZ
 "Dřínov,Drchkov",50.2655258,14.0754137,KD,CZ
 "Dřínov,Drchkov",50.2655334,14.0755816,KD,CZ
@@ -2905,18 +2925,27 @@ Dřísy,50.2565041,14.644865,PH,CZ
 "Dřísy,u vily",50.25156,14.6446095,PH,CZ
 "Dřísy,žel.st.",50.2438,14.6360855,PH,CZ
 "Dřísy,žel.st.",50.2429771,14.6350241,PH,CZ
-"Dubá,aut.nádr.",50.5405846,14.5418482,CL,CZ
-"Dubá,aut.nádr.",50.5407181,14.5409546,CL,CZ
+"Dubá,aut.nádr.",50.541275,14.540802,CL,CZ
+"Dubá,aut.nádr.",50.54139,14.5404854,CL,CZ
 "Dubá,Bukovec",50.5073471,14.4883709,CL,CZ
 "Dubá,Bukovec",50.5072479,14.4881773,CL,CZ
 "Dubá,Deštná",50.52299,14.5173178,CL,CZ
 "Dubá,Deštná",50.52288,14.5170565,CL,CZ
 "Dubá,Horky,odb.",50.55484,14.588542,CL,CZ
 "Dubá,Horky,odb.",50.55498,14.5883675,CL,CZ
+"Dubá,Křenov",50.5220261,14.5622654,CL,CZ
+"Dubá,Nedamov",50.53093,14.5706615,CL,CZ
+"Dubá,Nedamov,koupaliště",50.53651,14.5557833,CL,CZ
+"Dubá,Nedamov,koupaliště",50.53644,14.5557842,CL,CZ
+"Dubá,Nedamov,vodárna",50.5307159,14.5631857,CL,CZ
 "Dubá,Nový Berštejn",50.5505066,14.5436687,CL,CZ
 "Dubá,Nový Berštejn",50.5504761,14.5435095,CL,CZ
 "Dubá,Nový Berštejn,střelnice",50.549263,14.55108,CL,CZ
 "Dubá,Nový Berštejn,střelnice",50.5493,14.5506563,CL,CZ
+"Dubá,Rozprechtice háj.",50.5299644,14.5455017,CL,CZ
+"Dubá,Rozprechtice křiž.",50.5259171,14.5480871,CL,CZ
+"Dubá,školka",50.5382729,14.543788,CL,CZ
+"Dubá,školka",50.5382233,14.543973,CL,CZ
 "Dubá,Zakšín",50.5195045,14.4982042,CL,CZ
 "Dubá,Zakšín",50.519455,14.497983,CL,CZ
 Dubeč,50.06176,14.5961342,AB,CZ
@@ -2925,8 +2954,8 @@ Dubeč,50.0617828,14.5968122,AB,CZ
 "Praha,Dubeč",50.0617828,14.5968122,AB,CZ
 Dubeč,50.061924,14.5966511,AB,CZ
 "Praha,Dubeč",50.061924,14.5966511,AB,CZ
-Dubeček,50.0562744,14.5805874,AB,CZ
-"Praha,Dubeček",50.0562744,14.5805874,AB,CZ
+Dubeček,50.05602,14.5800676,AB,CZ
+"Praha,Dubeček",50.05602,14.5800676,AB,CZ
 Dubeček,50.05597,14.5798178,AB,CZ
 "Praha,Dubeček",50.05597,14.5798178,AB,CZ
 Dubečská,50.0654945,14.5018749,AB,CZ
@@ -2935,6 +2964,7 @@ Dubečská,50.06522,14.5028276,AB,CZ
 "Praha,Dubečská",50.06522,14.5028276,AB,CZ
 Dubečský hřbitov,50.0531235,14.5801487,AB,CZ
 "Praha,Dubečský hřbitov",50.0531235,14.5801487,AB,CZ
+Dubenec,49.6951981,14.0793085,PB,CZ
 Dubenec,49.6962967,14.0807018,PB,CZ
 Dublovice,49.6698151,14.3593292,PB,CZ
 Dublovice,49.66963,14.3595552,PB,CZ
@@ -3014,7 +3044,6 @@ Dymokury,50.2475624,15.2039137,NB,CZ
 "Dymokury,Na Drážce",50.2478867,15.1943684,NB,CZ
 "Dymokury,Svídnice",50.2643433,15.1814489,NB,CZ
 "Dymokury,Svídnice,u trati",50.2681961,15.1921654,NB,CZ
-"Dymokury,Svídnice,u trati",50.2681122,15.1921215,NB,CZ
 "Dymokury,žel.zast.",50.2545433,15.2162657,NB,CZ
 "Dymokury,žel.zast.",50.25459,15.21614,NB,CZ
 Dyrinka,50.10765,14.3744669,AB,CZ
@@ -3039,8 +3068,6 @@ Ferrariho,50.0413132,14.30453,AB,CZ
 "Praha,Ferrariho",50.0413132,14.30453,AB,CZ
 Ferrariho,50.0420761,14.3049431,AB,CZ
 "Praha,Ferrariho",50.0420761,14.3049431,AB,CZ
-Filadelfie,50.04862,14.4531975,AB,CZ
-"Praha,Filadelfie",50.04862,14.4531975,AB,CZ
 Filmové ateliéry Barrandov,50.0312424,14.3923912,AB,CZ
 "Praha,Filmové ateliéry Barrandov",50.0312424,14.3923912,AB,CZ
 Filmové ateliéry Barrandov,50.03085,14.3922844,AB,CZ
@@ -3103,13 +3130,10 @@ Fryčovická,50.1394157,14.5051384,AB,CZ
 "Praha,Fryčovická",50.1394157,14.5051384,AB,CZ
 Fryčovická,50.13914,14.504693,AB,CZ
 "Praha,Fryčovická",50.13914,14.504693,AB,CZ
-"Frýdlant,Albrechtice,odb.",50.8655128,15.0365438,LI,CZ
 "Frýdlant,Albrechtice,odb.",50.8645973,15.0359735,LI,CZ
-"Frýdlant,aut.nádr.",50.92022,15.0813341,LI,CZ
 "Frýdlant,aut.nádr.",50.92003,15.081049,LI,CZ
 "Frýdlant,aut.nádr.",50.9202766,15.0808487,LI,CZ
 "Frýdlant,nem.",50.9244537,15.0875063,LI,CZ
-"Frýdlant,nem.",50.92406,15.0873079,LI,CZ
 Generála Janouška,50.1024857,14.5639505,AB,CZ
 "Praha,Generála Janouška",50.1024857,14.5639505,AB,CZ
 Generála Janouška,50.1027832,14.5639009,AB,CZ
@@ -3183,6 +3207,8 @@ Hájek,50.050518,14.6280842,AB,CZ
 "Praha,Hájek",50.050518,14.6280842,AB,CZ
 Hájek,50.0496864,14.6281309,AB,CZ
 "Praha,Hájek",50.0496864,14.6281309,AB,CZ
+"Hájek,rozc.0.5",49.1112938,14.0663748,ST,CZ
+"Hájek,rozc.0.5",49.1113129,14.0666456,ST,CZ
 Hájová,50.01735,14.6525841,AB,CZ
 "Praha,Hájová",50.01735,14.6525841,AB,CZ
 Hájová,50.0175171,14.6528339,AB,CZ
@@ -3212,6 +3238,8 @@ Hanspaulka,50.1051674,14.3730669,AB,CZ
 "Harrachov,Nový Svět,u Motejlků",50.7794075,15.412179,JN,CZ
 "Harrachov,sklárna",50.7806854,15.419734,JN,CZ
 "Harrachov,sklárna",50.7815742,15.4189587,JN,CZ
+Hasičská,50.07828,14.6036787,AB,CZ
+"Praha,Hasičská",50.07828,14.6036787,AB,CZ
 Hasičská stanice Modřany,50.0059433,14.4396925,AB,CZ
 "Praha,Hasičská stanice Modřany",50.0059433,14.4396925,AB,CZ
 Hasičská stanice Modřany,50.00598,14.4401712,AB,CZ
@@ -3222,16 +3250,14 @@ Hasova,50.01534,14.42717,AB,CZ
 "Praha,Hasova",50.01534,14.42717,AB,CZ
 Haštalské náměstí,50.091,14.42404,AB,CZ
 "Praha,Haštalské náměstí",50.091,14.42404,AB,CZ
-"Hejnice,aut.st.",50.8801079,15.1825666,LI,CZ
-"Hejnice,aut.st.",50.88014,15.1823978,LI,CZ
 Hejtmanská,50.1053925,14.5570335,AB,CZ
 "Praha,Hejtmanská",50.1053925,14.5570335,AB,CZ
 Hejtmanská,50.1052933,14.5572062,AB,CZ
 "Praha,Hejtmanská",50.1052933,14.5572062,AB,CZ
 Hercovka,50.1220741,14.4512243,AB,CZ
 "Praha,Hercovka",50.1220741,14.4512243,AB,CZ
-Hercovka,50.1218529,14.4533024,AB,CZ
-"Praha,Hercovka",50.1218529,14.4533024,AB,CZ
+Hercovka,50.1220131,14.4518661,AB,CZ
+"Praha,Hercovka",50.1220131,14.4518661,AB,CZ
 Herink,49.967556,14.5751686,PH,CZ
 Herink,49.9678535,14.5752354,PH,CZ
 "Heřmaničky,Arnoštovice",49.61419,14.6034756,BN,CZ
@@ -3256,9 +3282,8 @@ Herink,49.9678535,14.5752354,PH,CZ
 "Heřmaničky,Velké Heřmanice",49.61302,14.5667763,BN,CZ
 "Heřmaničky,žel.st.",49.60471,14.5828075,BN,CZ
 "Heřmaničky,žel.st.",49.6044846,14.582653,BN,CZ
-"Heřmanův Městec,nádraží",49.9501038,15.6588354,CR,CZ
-"Heřmanův Městec,nám.",49.9467468,15.6668739,CR,CZ
-"Heřmanův Městec,nám.",49.9465,15.6672764,CR,CZ
+"Heřmanův Městec,nádraží",49.9501076,15.6588507,CR,CZ
+"Heřmanův Městec,nádraží",49.95032,15.6588879,CR,CZ
 Hládkov,50.0887,14.3875685,AB,CZ
 "Praha,Hládkov",50.0887,14.3875685,AB,CZ
 Hlasivo,49.495697,14.7546539,TA,CZ
@@ -3306,8 +3331,6 @@ Hlavní nádraží,50.0838966,14.4344921,AB,CZ
 "Praha,Hlavní nádraží",50.0838966,14.4344921,AB,CZ
 Hlavní nádraží,50.0831146,14.4337864,AB,CZ
 "Praha,Hlavní nádraží",50.0831146,14.4337864,AB,CZ
-Hlavní nádraží (v ul.Opletalova),50.08486,14.433754,AB,CZ
-"Praha,Hlavní nádraží (v ul.Opletalova)",50.08486,14.433754,AB,CZ
 "Hlízov,u pomníku",49.98357,15.2940083,KH,CZ
 "Hlízov,u pomníku",49.98356,15.2942991,KH,CZ
 "Hlízov,u váhy",49.9877777,15.2967453,KH,CZ
@@ -3388,12 +3411,16 @@ Hněvkovského,50.0324059,14.5179968,AB,CZ
 "Hobšovice,Křovice I",50.28626,14.1514378,KD,CZ
 "Hobšovice,Skůry",50.2819061,14.1647215,KD,CZ
 "Hobšovice,Skůry",50.28196,14.1645937,KD,CZ
-Hodkov zast.,49.7773056,15.1505537,KH,CZ
-"Zbraslavice,Hodkov zast.",49.7773056,15.1505537,KH,CZ
 "Hodkovice n.Mohelkou,aut.nádr.",50.6675949,15.0956049,LI,CZ
 "Hodkovice nad Mohelkou,Hodkovice n.Mohelkou,aut.nádr.",50.6675949,15.0956049,LI,CZ
-"Hodkovice n.Mohelkou,žel.st.",50.6673431,15.0998993,LI,CZ
-"Hodkovice nad Mohelkou,Hodkovice n.Mohelkou,žel.st.",50.6673431,15.0998993,LI,CZ
+Hodkovičky,50.01845,14.4025507,AB,CZ
+"Praha,Hodkovičky",50.01845,14.4025507,AB,CZ
+Hodkovičky,50.01856,14.402462,AB,CZ
+"Praha,Hodkovičky",50.01856,14.402462,AB,CZ
+Hodkovičky,50.0182457,14.4025984,AB,CZ
+"Praha,Hodkovičky",50.0182457,14.4025984,AB,CZ
+Hodkovičky,50.018692,14.4029617,AB,CZ
+"Praha,Hodkovičky",50.018692,14.4029617,AB,CZ
 Högerova,50.03455,14.3806,AB,CZ
 "Praha,Högerova",50.03455,14.3806,AB,CZ
 Högerova,50.0342,14.3813171,AB,CZ
@@ -3470,6 +3497,8 @@ Horky,50.0616722,14.4458971,AB,CZ
 Horky,49.8689728,15.4372873,KH,CZ
 Horky n.Jiz.,50.32655,14.8559952,MB,CZ
 Horky n.Jiz.,50.3265038,14.8561745,MB,CZ
+"Horky n.Jiz.,u hřbitova",50.3314972,14.8550339,MB,CZ
+"Horky n.Jiz.,u hřbitova",50.33169,14.8550262,MB,CZ
 "Horky,křiž.",49.8704453,15.4352474,KH,CZ
 "Horky,křiž.",49.87039,15.4354362,KH,CZ
 "Horky,Skalka",49.8718262,15.4348612,KH,CZ
@@ -3497,17 +3526,14 @@ Horní Bukovina,50.5430069,14.9253426,MB,CZ
 Horní cesta,50.033268,14.39645,AB,CZ
 "Praha,Horní cesta",50.033268,14.39645,AB,CZ
 Horní Kruty,49.9195862,14.959631,KO,CZ
-Horní Kruty (rozcestí),49.9232674,14.9600515,KO,CZ
-Horní Kruty (rozcestí),49.9234,14.9597492,KO,CZ
+Horní Kruty,49.91961,14.9597569,KO,CZ
 "Horní Kruty,Bohouňovice II",49.91449,14.9722319,KO,CZ
-"Horní Kruty,Bohouňovice II",49.9145279,14.9724541,KO,CZ
-"Horní Kruty,Bohouňovice II",49.91464,14.97255,KO,CZ
 "Horní Kruty,Dolní Kruty",49.91481,14.9583216,KO,CZ
 "Horní Kruty,Dolní Kruty",49.9148521,14.9584112,KO,CZ
 "Horní Kruty,Přestavlky",49.91129,14.9569416,KO,CZ
 "Horní Kruty,Přestavlky",49.91122,14.9569712,KO,CZ
-"Horní Kruty,Přestavlky",49.90871,14.9583368,KO,CZ
-"Horní Kruty,Přestavlky",49.9086761,14.9583559,KO,CZ
+"Horní Kruty,Újezdec",49.8997574,14.947238,KO,CZ
+"Horní Kruty,Újezdec",49.89965,14.9473162,KO,CZ
 "Horní Kruty,Újezdec,rozc.",49.8923721,14.9448872,KO,CZ
 "Horní Kruty,Újezdec,rozc.",49.89249,14.9447527,KO,CZ
 Horní Lysolaje,50.1296043,14.3655291,AB,CZ
@@ -3516,6 +3542,8 @@ Horní Lysolaje,50.1296043,14.3655291,AB,CZ
 "Horní Maršov,most",50.6601677,15.8188381,TU,CZ
 Horní Počaply,50.4246864,14.3894377,ME,CZ
 Horní Počaply,50.4247131,14.3886909,ME,CZ
+"Horní Počaply,elektrárna I",50.4181137,14.4086027,ME,CZ
+"Horní Počaply,elektrárna I",50.41805,14.4087076,ME,CZ
 "Horní Počaply,elektrárna II",50.4149628,14.4212751,ME,CZ
 "Horní Počaply,elektrárna II",50.41487,14.4210644,ME,CZ
 "Horní Počaply,Křivenice",50.40934,14.429924,ME,CZ
@@ -3557,7 +3585,8 @@ Horušice,49.99535,15.4282293,KH,CZ
 Hořany,50.0976257,14.9456406,NB,CZ
 "Hořátev,prodejna",50.14995,15.04127,NB,CZ
 "Hořátev,prodejna",50.150032,15.041255,NB,CZ
-"Hořátev,Technologický park",50.1525459,15.0289345,NB,CZ
+"Hořátev,Technologický park",50.15173,15.0250769,NB,CZ
+"Hořátev,Technologický park",50.15178,15.0251169,NB,CZ
 "Hořátev,ZD",50.1497879,15.0427227,NB,CZ
 "Hořátev,ZD",50.14974,15.0424843,NB,CZ
 Hořesedly,50.16225,13.6039248,RA,CZ
@@ -3567,6 +3596,7 @@ Hořešovice,50.2705574,13.9653721,KD,CZ
 Hořešovice,50.2704277,13.9649668,KD,CZ
 Hořešovičky,50.2745934,13.9561386,KD,CZ
 Hořešovičky,50.2745857,13.9563074,KD,CZ
+"Hořešovičky,rozc.",50.2814751,13.9557924,KD,CZ
 "Hořice,aut.st.",50.3666573,15.62951,JC,CZ
 "Hořice,aut.st.",50.36651,15.629406,JC,CZ
 "Hořice,Hroznětice",49.58653,15.2067661,PE,CZ
@@ -3595,7 +3625,6 @@ Hořín,50.3447151,14.4626493,ME,CZ
 "Hořovice,Letná",49.84389,13.904211,BE,CZ
 "Hořovice,Letná",49.8432236,13.9044237,BE,CZ
 "Hořovice,Letná",49.8434258,13.9046974,BE,CZ
-"Hořovice,Letná",49.84229,13.9032488,BE,CZ
 "Hořovice,nám.B.Němcové",49.83365,13.90236,BE,CZ
 "Hořovice,nám.B.Němcové",49.8335,13.9020443,BE,CZ
 "Hořovice,nám.B.Němcové",49.8334656,13.9021282,BE,CZ
@@ -3638,6 +3667,8 @@ Hořovičky,50.15555,13.5304222,RA,CZ
 Hořovičky,50.1557159,13.5305233,RA,CZ
 "Hořovičky,Bukov",50.14336,13.5033131,RA,CZ
 "Hořovičky,Bukov",50.14366,13.5033951,RA,CZ
+"Hořovičky,Hokov",50.1565132,13.5620213,RA,CZ
+"Hořovičky,Hokov",50.1565971,13.5619135,RA,CZ
 "Hořovičky,Hokov,rozc.",50.15948,13.5566807,RA,CZ
 "Hořovičky,Hokov,rozc.",50.1595764,13.5565281,RA,CZ
 "Hořovičky,Vrbice",50.1689262,13.5258,RA,CZ
@@ -3703,7 +3734,6 @@ Hostivařský pivovar,50.0469246,14.5515022,AB,CZ
 "Hostivice,Na Pískách",50.07574,14.257205,PZ,CZ
 "Hostivice,nádraží",50.0836258,14.2589779,PZ,CZ
 "Hostivice,nádraží",50.08363,14.2590609,PZ,CZ
-"Hostivice,nádraží",50.08399,14.2578821,PZ,CZ
 "Hostivice,Nouzov",50.0803528,14.2628021,PZ,CZ
 "Hostivice,Nouzov",50.0804253,14.2623606,PZ,CZ
 "Hostivice,Palouky",50.07901,14.2802248,PZ,CZ
@@ -3739,6 +3769,7 @@ Hostivařský pivovar,50.0469246,14.5515022,AB,CZ
 "Hostouň,Posvícenská náves",50.1165771,14.2015743,KD,CZ
 "Hostouň,Posvícenská náves",50.11662,14.2014513,KD,CZ
 "Hostouň,u hřiště",50.1106148,14.2038355,KD,CZ
+"Hostouň,u hřiště",50.1112633,14.2033644,KD,CZ
 "Hostovlice,ObÚ",49.8604965,15.4652109,KH,CZ
 "Hostovlice,ObÚ",49.8604355,15.4651079,KH,CZ
 "Hostovlice,u hřiště",49.8612175,15.4638376,KH,CZ
@@ -3751,10 +3782,6 @@ Hotel Golf,50.06803,14.3466673,AB,CZ
 "Praha,Hotel Golf",50.06803,14.3466673,AB,CZ
 Hotel Golf,50.0681,14.3467817,AB,CZ
 "Praha,Hotel Golf",50.0681,14.3467817,AB,CZ
-Hotel Golf,50.0679665,14.3472567,AB,CZ
-"Praha,Hotel Golf",50.0679665,14.3472567,AB,CZ
-Hotel Golf,50.0681648,14.3458986,AB,CZ
-"Praha,Hotel Golf",50.0681648,14.3458986,AB,CZ
 Hovorčovice,50.1818352,14.51675,PH,CZ
 Hovorčovice,50.1815033,14.5167933,PH,CZ
 "Hovorčovice,U Kostela",50.1797447,14.517621,PH,CZ
@@ -3778,8 +3805,6 @@ Hradčanská,50.0972137,14.4037857,AB,CZ
 "Praha,Hradčanská",50.0972137,14.4037857,AB,CZ
 Hradčanská,50.09767,14.4025364,AB,CZ
 "Praha,Hradčanská",50.09767,14.4025364,AB,CZ
-Hradčanská,50.09734,14.4060888,AB,CZ
-"Praha,Hradčanská",50.09734,14.4060888,AB,CZ
 Hradčany,50.1588364,15.2658091,NB,CZ
 Hradčany,50.15876,15.2657108,NB,CZ
 "Hradčany,ObÚ",50.1565132,15.2719107,NB,CZ
@@ -3888,9 +3913,16 @@ Hrusice,49.90959,14.7385607,PH,CZ
 "Hrusice,na Šmejkalce",49.90301,14.744441,PH,CZ
 "Hrusice,Vlčí halíř",49.92094,14.7387209,PH,CZ
 "Hrusice,Vlčí halíř",49.9211,14.7384615,PH,CZ
-Hrušov,50.3458862,14.8422346,MB,CZ
+Hrušov,50.345314,14.8456,MB,CZ
+Hrušov,50.3453636,14.8456211,MB,CZ
+"Hrušov,u křížku",50.3421,14.8510284,MB,CZ
+"Hrušov,u křížku",50.34212,14.8511276,MB,CZ
 Hřebeč,50.1377678,14.1600437,KD,CZ
 Hřebeč,50.1377449,14.1603384,KD,CZ
+Hřebeč,50.13674,14.158761,KD,CZ
+Hřebeč,50.13655,14.1583166,KD,CZ
+"Hřebeč,Netřeby",50.1317024,14.1530313,KD,CZ
+"Hřebeč,Netřeby",50.1314468,14.1526022,KD,CZ
 "Hřebeč,základní škola",50.1359,14.1644335,KD,CZ
 Hřebečníky,49.98542,13.7529564,RA,CZ
 Hřebečníky,49.9854469,13.7531967,RA,CZ
@@ -4125,8 +4157,6 @@ Chlístovice,49.8864975,15.2043161,KH,CZ
 "Chlístovice,Žandov",49.85894,15.128293,KH,CZ
 Chlum,49.6927834,14.9961462,BN,CZ
 Chlum,49.6928062,14.9960136,BN,CZ
-Chlum u Rakovníka,50.0752449,13.7779722,RA,CZ
-"Pavlíkov,Chlum u Rakovníka",50.0752449,13.7779722,RA,CZ
 "Chlum,hl.sil.",50.5761757,14.545351,CL,CZ
 "Chlum,hl.sil.",50.57594,14.545105,CL,CZ
 "Chlumčany,motorest",50.3319321,13.8405819,LN,CZ
@@ -4273,6 +4303,8 @@ Chotěšice,50.2789574,15.2745409,NB,CZ
 "Chotěšice,Břístev",50.2880173,15.2302275,NB,CZ
 "Chotěšice,Břístev",50.2881165,15.230216,NB,CZ
 "Chotěšice,Břístev,hl.sil.",50.2812767,15.2530794,NB,CZ
+"Chotěšice,Malá Strana",50.26651,15.281641,NB,CZ
+"Chotěšice,Malá Strana",50.26657,15.2817392,NB,CZ
 "Chotěšice,Nouzov",50.2739449,15.247159,NB,CZ
 "Chotěšice,Nouzov",50.2730751,15.2459793,NB,CZ
 "Chotěšice,Nová Ves",50.2735062,15.2993307,NB,CZ
@@ -4283,8 +4315,6 @@ Chotěšice,50.2789574,15.2745409,NB,CZ
 "Chotěšice,škola",50.27805,15.2684145,NB,CZ
 Chotětov,50.33737,14.8011723,MB,CZ
 Chotětov,50.33752,14.8013716,MB,CZ
-Chotětov (ul. Nádražní),50.33779,14.80166,MB,CZ
-Chotětov (ul. Nádražní),50.3376846,14.8020077,MB,CZ
 "Chotětov,Hřivno",50.3236122,14.7680044,MB,CZ
 "Chotětov,Hřivno",50.3235321,14.7679186,MB,CZ
 Chotilsko,49.769413,14.3527479,PB,CZ
@@ -4343,7 +4373,6 @@ Chotusice,49.9528275,15.3941412,KH,CZ
 "Chotusice,Druhanice",49.9466133,15.4110947,KH,CZ
 "Chotusice,k letišti",49.9472122,15.3944569,KH,CZ
 "Chotusice,k letišti",49.94705,15.3943071,KH,CZ
-Chotutice,50.07129,14.990427,KO,CZ
 "Chotutice,kaple (virtuální zastávka NM)",50.0712624,14.9904642,KO,CZ
 "Chotutice,obecní úřad (virtuální zastávka NM)",50.0725,14.9932079,KO,CZ
 "Chotutice,Průběžná",50.07303,14.9981766,KO,CZ
@@ -4429,8 +4458,6 @@ Chržín,50.29512,14.2700405,KD,CZ
 "Chržín,u mostu",50.2965546,14.2663412,KD,CZ
 "Chržín,u mostu",50.2966156,14.26641,KD,CZ
 Chřenovice,49.7164879,15.2163076,HB,CZ
-"Chřibská,nám.",50.8629379,14.4825821,DC,CZ
-"Chřibská,nám.",50.8633232,14.4827757,DC,CZ
 Chříč,49.9719429,13.6459389,PS,CZ
 Chudíř,50.3086243,15.0151033,MB,CZ
 Chudíř,50.3086281,15.0152645,MB,CZ
@@ -4496,7 +4523,6 @@ Chýstovice,49.58546,15.0775928,PE,CZ
 "Chýstovice,rozc.0.5",49.5880852,15.0787868,PE,CZ
 "Chýstovice,rozc.Chyšná",49.5778465,15.0920982,PE,CZ
 "Chýstovice,rozc.Chyšná",49.5779076,15.092267,PE,CZ
-"Chyše,nám.",50.10474,13.2490406,KV,CZ
 Chyšky,49.52331,14.4273453,PI,CZ
 "Chyšky,Hněvanice,rozc.Hrazánky 1.4",49.5131,14.35917,PI,CZ
 "Chyšky,Hněvanice,rozc.Hrazánky 1.4",49.5132256,14.35933,PI,CZ
@@ -4531,6 +4557,8 @@ IKEM,50.0207024,14.4633169,AB,CZ
 "Praha,IKEM",50.0207024,14.4633169,AB,CZ
 IKEM,50.0227,14.4613838,AB,CZ
 "Praha,IKEM",50.0227,14.4613838,AB,CZ
+IKEM,50.0205536,14.4622364,AB,CZ
+"Praha,IKEM",50.0205536,14.4622364,AB,CZ
 Invalidovna,50.0976067,14.4643259,AB,CZ
 "Praha,Invalidovna",50.0976067,14.4643259,AB,CZ
 Invalidovna,50.09783,14.46519,AB,CZ
@@ -4612,6 +4640,8 @@ Jankov,49.6532364,14.73104,BN,CZ
 "Jankov,pivovar",49.6517372,14.7247181,BN,CZ
 "Jankov,pivovar",49.6523933,14.725894,BN,CZ
 "Jankov,pivovar",49.6523781,14.7259779,BN,CZ
+"Jankov,Podolí",49.61911,14.75039,BN,CZ
+"Jankov,Podolí",49.619,14.750226,BN,CZ
 Jankovcova,50.1101723,14.4448776,AB,CZ
 "Praha,Jankovcova",50.1101723,14.4448776,AB,CZ
 Jankovcova,50.10889,14.4438524,AB,CZ
@@ -4639,14 +4669,14 @@ Jedlany,49.4934578,14.716341,TA,CZ
 Jedlany,49.4934845,14.7165012,TA,CZ
 "Jedlany,Kahanov",49.4895554,14.7128973,TA,CZ
 "Jedlany,Kahanov",49.4895134,14.7130194,TA,CZ
+Jedomělice,50.2331352,13.9739332,KD,CZ
 Jedomělice,50.2333069,13.97393,KD,CZ
-Jedomělice,50.2326164,13.9720621,KD,CZ
 "Jedomělice,u hřiště",50.2307625,13.9700184,KD,CZ
 "Jedomělice,u hřiště",50.2307434,13.9698505,KD,CZ
 Jemnická,50.0494728,14.4589262,AB,CZ
 "Praha,Jemnická",50.0494728,14.4589262,AB,CZ
-Jemnická,50.0497437,14.458993,AB,CZ
-"Praha,Jemnická",50.0497437,14.458993,AB,CZ
+Jemnická,50.04935,14.4592342,AB,CZ
+"Praha,Jemnická",50.04935,14.4592342,AB,CZ
 Jemníky,50.2086754,14.12097,KD,CZ
 Jemníky,50.20877,14.1209393,KD,CZ
 "Jemníky,křiž.Knovíz",50.2153778,14.1238394,KD,CZ
@@ -4707,8 +4737,6 @@ Jesenice,49.96757,14.5167007,PZ,CZ
 "Jesenice,Osnice,hřbitov",49.9735832,14.5492964,PZ,CZ
 "Jesenice,Osnice,hřbitov",49.9739532,14.5496655,PZ,CZ
 "Jesenice,Podbořánky",50.05234,13.4509354,RA,CZ
-"Jesenice,Tlestky",50.0745,13.4645691,RA,CZ
-"Jesenice,Tlestky",50.0745964,13.4645519,RA,CZ
 "Jesenice,u hřbitova",50.10782,13.4826679,RA,CZ
 "Jesenice,u hřbitova",50.10774,13.4824152,RA,CZ
 "Jesenice,Zdiměřice,bytovky",49.98328,14.5253677,PZ,CZ
@@ -4727,8 +4755,8 @@ Jesenická,50.05715,14.4938173,AB,CZ
 "Praha,Jesenická",50.05715,14.4938173,AB,CZ
 Jesenická,50.0563354,14.4937677,AB,CZ
 "Praha,Jesenická",50.0563354,14.4937677,AB,CZ
-Jestřabí Lhota,50.0898361,15.2605095,KO,CZ
-Jestřabí Lhota,50.0899162,15.2605991,KO,CZ
+Jestřabí Lhota,50.0898132,15.2605247,KO,CZ
+Jestřabí Lhota,50.08991,15.26085,KO,CZ
 "Jestřabí v Krk.,Křížlice,host.",50.6628647,15.5261,SM,CZ
 "Jestřabí v Krkonoších,Jestřabí v Krk.,Křížlice,host.",50.6628647,15.5261,SM,CZ
 "Jestřabí v Krk.,Křížlice,host.",50.6623344,15.5272322,SM,CZ
@@ -4782,20 +4810,14 @@ Ježovická,50.0696449,14.6500063,AB,CZ
 "Jičín,žel.st.",50.4304771,15.36073,JC,CZ
 "Jičíněves,Bartoušov,zelenina",50.35659,15.3109264,JC,CZ
 "Jičíněves,Bartoušov,zelenina",50.3565025,15.30997,JC,CZ
-"Jičíněves,Dolany",50.3770561,15.3162613,JC,CZ
 "Jičíněves,hostinec",50.37291,15.33731,JC,CZ
 "Jičíněves,hostinec",50.372757,15.337141,JC,CZ
-"Jičíněves,hostinec",50.3729057,15.3372345,JC,CZ
-"Jičíněves,hostinec",50.3728447,15.3371782,JC,CZ
 "Jičíněves,Keteň",50.36677,15.2999544,JC,CZ
 "Jičíněves,Keteň",50.3669243,15.299612,JC,CZ
 "Jičíněves,Labouň",50.34572,15.32979,JC,CZ
 "Jičíněves,Labouň",50.3455048,15.3293,JC,CZ
-"Jičíněves,škola",50.37502,15.3363075,JC,CZ
-"Jičíněves,škola",50.3750572,15.33635,JC,CZ
 "Jičíněves,Žitětín",50.35512,15.3315725,JC,CZ
 "Jičíněves,Žitětín",50.3551331,15.3314457,JC,CZ
-"Jičíněves,Žitětín,odb.žel.zast.",50.3619843,15.323947,JC,CZ
 Jíkev,50.2626,15.0567694,NB,CZ
 Jíkev,50.262455,15.0570068,NB,CZ
 "Jíkev,u Křivánků",50.2578621,15.0547581,NB,CZ
@@ -4810,8 +4832,6 @@ Jíkev,50.262455,15.0570068,NB,CZ
 "Jilemnice,Hrabačov,křiž.",50.6210938,15.50779,SM,CZ
 "Jilemnice,pod žel.st.",50.60511,15.5122137,SM,CZ
 "Jilemnice,pod žel.st.",50.6039047,15.5133047,SM,CZ
-"Jilemnice,Vejrychovsko",50.60101,15.5177708,SM,CZ
-"Jilemnice,Vejrychovsko",50.60083,15.5177774,SM,CZ
 Jilemnická,50.13743,14.5503092,AB,CZ
 "Praha,Jilemnická",50.13743,14.5503092,AB,CZ
 Jilemnická,50.1363449,14.5500679,AB,CZ
@@ -4822,8 +4842,6 @@ Jilemnická,50.1363449,14.5500679,AB,CZ
 "Jílové u Prahy,Čs.armády",49.8952,14.4989128,PZ,CZ
 "Jílové u Prahy,hřbitov",49.89571,14.4783392,PZ,CZ
 "Jílové u Prahy,hřbitov",49.8955765,14.4782715,PZ,CZ
-"Jílové u Prahy,Kamenná Vrata",49.89857,14.4687672,PZ,CZ
-"Jílové u Prahy,Kamenná Vrata",49.8993721,14.4685678,PZ,CZ
 "Jílové u Prahy,Kovo",49.89894,14.4776268,PZ,CZ
 "Jílové u Prahy,Kovo",49.899292,14.4784126,PZ,CZ
 "Jílové u Prahy,Luka p.Medníkem",49.87263,14.4670477,PZ,CZ
@@ -4941,10 +4959,10 @@ Jirny,50.115696,14.698801,PH,CZ
 "Jirny,rozc.",50.12621,14.6973581,PH,CZ
 "Jirny,zámek",50.11402,14.68938,PH,CZ
 "Jirny,zámek",50.1145973,14.6905785,PH,CZ
-"Jiřetín p.Jedlovou,nám.",50.87508,14.5744162,DC,CZ
-"Jiřetín pod Jedlovou,Jiřetín p.Jedlovou,nám.",50.87508,14.5744162,DC,CZ
-"Jiřetín p.Jedlovou,nám.",50.8752,14.5735865,DC,CZ
-"Jiřetín pod Jedlovou,Jiřetín p.Jedlovou,nám.",50.8752,14.5735865,DC,CZ
+"Jiřetín p.Jedlovou,Lesné",50.86382,14.5875454,DC,CZ
+"Jiřetín pod Jedlovou,Jiřetín p.Jedlovou,Lesné",50.86382,14.5875454,DC,CZ
+"Jiřetín p.Jedlovou,Lesné",50.8638268,14.5877094,DC,CZ
+"Jiřetín pod Jedlovou,Jiřetín p.Jedlovou,Lesné",50.8638268,14.5877094,DC,CZ
 Jiřice,50.252182,14.8334131,NB,CZ
 Jiřice,50.252182,14.8331041,NB,CZ
 Jiřího z Poděbrad,50.0772552,14.4504709,AB,CZ
@@ -5231,8 +5249,6 @@ Kamenická,50.09957,14.4288549,AB,CZ
 "Praha,Kamenická",50.09957,14.4288549,AB,CZ
 Kamenická,50.0997047,14.4284172,AB,CZ
 "Praha,Kamenická",50.0997047,14.4284172,AB,CZ
-"Kamenický Šenov,Lidická",50.7754822,14.4671192,CL,CZ
-"Kamenický Šenov,Lidická",50.77566,14.467329,CL,CZ
 Kamenné Zboží,50.1934433,15.0003176,NB,CZ
 Kamenné Žehrovice,50.12781,14.0161428,KD,CZ
 Kamenné Žehrovice,50.12798,14.01564,KD,CZ
@@ -5343,8 +5359,6 @@ Karlovy lázně,50.0847626,14.4137468,AB,CZ
 "Karlovy Vary,terminál",50.2301445,12.8645506,KV,CZ
 "Karlovy Vary,terminál",50.2300034,12.8642435,KV,CZ
 "Karlovy Vary,tržnice",50.230957,12.8702087,KV,CZ
-"Karlštejn,žel.st.",49.93234,14.1758213,BE,CZ
-"Karlštejn,žel.st.",49.93227,14.1746807,BE,CZ
 Karlštejnská,50.05264,14.3595819,AB,CZ
 "Praha,Karlštejnská",50.05264,14.3595819,AB,CZ
 Karlštejnská,50.0526466,14.3585167,AB,CZ
@@ -5400,6 +5414,8 @@ Kavčí hory,50.04999,14.4285536,AB,CZ
 "Praha,Kavčí hory",50.04999,14.4285536,AB,CZ
 Kavkazská,50.06955,14.4660168,AB,CZ
 "Praha,Kavkazská",50.06955,14.4660168,AB,CZ
+Kavkazská,50.0695839,14.465251,AB,CZ
+"Praha,Kavkazská",50.0695839,14.465251,AB,CZ
 Kazanka,50.11738,14.4275017,AB,CZ
 "Praha,Kazanka",50.11738,14.4275017,AB,CZ
 Kazanka,50.1172066,14.4285784,AB,CZ
@@ -5408,6 +5424,7 @@ Kazín,49.9510422,14.340826,AB,CZ
 "Praha,Kazín",49.9510422,14.340826,AB,CZ
 Kazínská,50.0116653,14.3863525,AB,CZ
 "Praha,Kazínská",50.0116653,14.3863525,AB,CZ
+Kbel,49.98826,15.1445189,KO,CZ
 "Kbel,Kbílek",49.9849167,15.1512,KO,CZ
 "Kbel,Kbílek",49.98523,15.1510458,KO,CZ
 Kbelská,50.1050453,14.5324688,AB,CZ
@@ -5508,8 +5525,6 @@ Kladenská,50.09644,14.3598957,AB,CZ
 "Praha,Kladenská",50.09644,14.3598957,AB,CZ
 Kladenská,50.0962334,14.359766,AB,CZ
 "Praha,Kladenská",50.0962334,14.359766,AB,CZ
-"Kladno,A.Škváry",50.1490135,14.0851431,KD,CZ
-"Kladno,A.Škváry",50.14936,14.0855,KD,CZ
 "Kladno,Americká",50.1272469,14.12335,KD,CZ
 "Kladno,Americká",50.12721,14.1238546,KD,CZ
 "Kladno,autobusové nádraží",50.1460838,14.1058159,KD,CZ
@@ -5522,13 +5537,13 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,autobusové nádraží",50.14628,14.1054716,KD,CZ
 "Kladno,Billundská",50.118763,14.1254492,KD,CZ
 "Kladno,Billundská",50.1183662,14.1257229,KD,CZ
-"Kladno,Bresson",50.146,14.0786657,KD,CZ
-"Kladno,Bresson",50.1449852,14.0771618,KD,CZ
 "Kladno,celnice",50.12223,14.1238518,KD,CZ
 "Kladno,celnice",50.1225433,14.1251364,KD,CZ
 "Kladno,celnice",50.1218872,14.1245394,KD,CZ
 "Kladno,ČSAD",50.1302948,14.104455,KD,CZ
 "Kladno,ČSAD",50.13021,14.1042471,KD,CZ
+"Kladno,Divadlo",50.14495,14.1060638,KD,CZ
+"Kladno,Divadlo",50.1449356,14.1065979,KD,CZ
 "Kladno,Dubská",50.1570625,14.1300831,KD,CZ
 "Kladno,Dubská",50.1563148,14.1279516,KD,CZ
 "Kladno,Dvorská",50.1654167,14.1707478,KD,CZ
@@ -5557,7 +5572,6 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,Na Kopci",50.1622162,14.11346,KD,CZ
 "Kladno,Na Slovance",50.1401367,14.1209059,KD,CZ
 "Kladno,Na Slovance",50.14056,14.1203508,KD,CZ
-"Kladno,nádraží (sever)",50.1290627,14.1121941,KD,CZ
 "Kladno,nám.Svobody",50.14528,14.0941505,KD,CZ
 "Kladno,nám.Svobody",50.1447449,14.0935974,KD,CZ
 "Kladno,nám.Svobody",50.14439,14.0927258,KD,CZ
@@ -5567,8 +5581,6 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,OAZA",50.1322327,14.1395578,KD,CZ
 "Kladno,Okrsek 4",50.13059,14.136919,KD,CZ
 "Kladno,Okrsek 4",50.1305275,14.1376534,KD,CZ
-"Kladno,Ostrovec",50.15048,14.0892334,KD,CZ
-"Kladno,Ostrovec",50.1507721,14.08929,KD,CZ
 "Kladno,pekárna",50.1176338,14.1149521,KD,CZ
 "Kladno,pekárna",50.1176071,14.1147041,KD,CZ
 "Kladno,Pod Zámkem",50.1500931,14.1053514,KD,CZ
@@ -5590,8 +5602,8 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,Seifertova",50.1636124,14.0969057,KD,CZ
 "Kladno,Seifertova",50.16339,14.0956821,KD,CZ
 "Kladno,Showa",50.11906,14.1291342,KD,CZ
-"Kladno,Sítná",50.1363335,14.1040764,KD,CZ
-"Kladno,Sítná",50.13628,14.1037664,KD,CZ
+"Kladno,Sítná",50.1346664,14.1065311,KD,CZ
+"Kladno,Sítná",50.1349831,14.1034279,KD,CZ
 "Kladno,Smečenská",50.14232,14.0592,KD,CZ
 "Kladno,Smečenská",50.14292,14.0580177,KD,CZ
 "Kladno,sokolovna",50.16014,14.1392221,KD,CZ
@@ -5620,6 +5632,8 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,Újezd",50.15236,14.1227179,KD,CZ
 "Kladno,úřadovna",50.1589241,14.135066,KD,CZ
 "Kladno,úřadovna",50.15847,14.1333437,KD,CZ
+"Kladno,Vaníčkova",50.13343,14.1018505,KD,CZ
+"Kladno,Vaníčkova",50.1328735,14.1018057,KD,CZ
 "Kladno,Vašíčkova",50.1447372,14.0696583,KD,CZ
 "Kladno,Vašíčkova",50.144783,14.0693769,KD,CZ
 "Kladno,Velvarská",50.1726379,14.1219873,KD,CZ
@@ -5632,7 +5646,6 @@ Kladenská,50.0962334,14.359766,AB,CZ
 "Kladno,zimní stadion",50.1367149,14.0964336,KD,CZ
 "Kladno,žel.zast.město",50.14126,14.0835781,KD,CZ
 "Kladno,žel.zast.město",50.14061,14.0809727,KD,CZ
-"Kladno,žel.zast.město",50.1414642,14.0843811,KD,CZ
 Kladruby,49.72181,14.94912,BN,CZ
 Kladruby,49.7218132,14.94902,BN,CZ
 "Kladruby,rehab.ústav",49.72012,14.9610529,BN,CZ
@@ -5692,6 +5705,54 @@ Klášterecká,50.1460648,14.4559011,AB,CZ
 "Praha,Klášterecká",50.1460648,14.4559011,AB,CZ
 Klášterní Skalice,50.0229568,14.9814358,KO,CZ
 Klášterní Skalice,50.02291,14.9813347,KO,CZ
+"Klatovy,Hlávkova",49.401207,13.279336,KT,CZ
+"Klatovy,Hlávkova",49.4012146,13.2791,KT,CZ
+"Klatovy,Kozak",49.40402,13.2775164,KT,CZ
+"Klatovy,Kozak",49.40412,13.2777443,KT,CZ
+"Klatovy,Luby,u drůb.záv.",49.3831329,13.2972708,KT,CZ
+"Klatovy,Luby,u drůb.záv.",49.3829575,13.2971325,KT,CZ
+"Klatovy,Luby,u drůbežárny",49.3668823,13.3014269,KT,CZ
+"Klatovy,Luby,u drůbežárny",49.3665123,13.3009834,KT,CZ
+"Klatovy,Luby,u pily",49.3730621,13.3004837,KT,CZ
+"Klatovy,Luby,u pily",49.3731651,13.3003473,KT,CZ
+"Klatovy,Luby,u pošty",49.37537,13.3003054,KT,CZ
+"Klatovy,Luby,u pošty",49.3752,13.300149,KT,CZ
+"Klatovy,Luby,záv.Silnice",49.3784447,13.2996407,KT,CZ
+"Klatovy,Luby,záv.Silnice",49.3788376,13.2993717,KT,CZ
+"Klatovy,městské lázně",49.40296,13.2660065,KT,CZ
+"Klatovy,Nádražní u soudu",49.40059,13.2856636,KT,CZ
+"Klatovy,Nádražní u soudu",49.4003448,13.2860289,KT,CZ
+"Klatovy,nám.Míru",49.39519,13.294095,KT,CZ
+"Klatovy,nám.Míru",49.3949356,13.2938166,KT,CZ
+"Klatovy,Plánická sídl.",49.3952179,13.3051682,KT,CZ
+"Klatovy,Plánická sídl.",49.3948631,13.3051291,KT,CZ
+"Klatovy,Plánická u kruh.objezdu",49.3959274,13.3102026,KT,CZ
+"Klatovy,Plánická u Netrvalů",49.394722,13.2976418,KT,CZ
+"Klatovy,Plzeňská u nemocnice",49.4039459,13.293972,KT,CZ
+"Klatovy,Plzeňská u podchodu",49.3972969,13.291523,KT,CZ
+"Klatovy,pod nem.",49.4016342,13.2907581,KT,CZ
+"Klatovy,pod nem.",49.4015121,13.2912092,KT,CZ
+"Klatovy,Podhůrecká pod stadionem",49.39437,13.28051,KT,CZ
+"Klatovy,Podhůrecká pod stadionem",49.3943138,13.280385,KT,CZ
+"Klatovy,Podhůrecká u prodejny",49.39885,13.27831,KT,CZ
+"Klatovy,Podhůrecká u prodejny",49.39954,13.27812,KT,CZ
+"Klatovy,Rybníčky",49.39854,13.29338,KT,CZ
+"Klatovy,Rybníčky",49.3977966,13.2935934,KT,CZ
+"Klatovy,Studentská ul.",49.3939056,13.3000145,KT,CZ
+"Klatovy,Studentská ul.",49.3938637,13.3002625,KT,CZ
+"Klatovy,Terminál-nádraží",49.4013863,13.2753067,KT,CZ
+"Klatovy,Terminál-nádraží",49.40146,13.2756386,KT,CZ
+"Klatovy,u Gymnázia",49.3916969,13.2994051,KT,CZ
+"Klatovy,u Gymnázia",49.391346,13.2994394,KT,CZ
+"Klatovy,u parku",49.389698,13.2972946,KT,CZ
+"Klatovy,u parku",49.389225,13.29861,KT,CZ
+"Klatovy,u Škodovky",49.39547,13.2869415,KT,CZ
+"Klatovy,u Škodovky",49.3952942,13.2859774,KT,CZ
+"Klatovy,ul.5.května u zast.ČD",49.3870049,13.2965136,KT,CZ
+"Klatovy,ul.5.května u zast.ČD",49.3871155,13.2966251,KT,CZ
+"Klatovy,Vídeňská",49.3915176,13.2957335,KT,CZ
+"Klatovy,Vídeňská",49.3925171,13.2949438,KT,CZ
+"Klatovy,Zahradní",49.3918076,13.2828331,KT,CZ
 Klecany,50.1754837,14.4121761,PH,CZ
 Klecany,50.175354,14.4125195,PH,CZ
 "Klecany,Ahold",50.1837273,14.4115067,PH,CZ
@@ -5946,10 +6007,10 @@ Koh-i-noor,50.06758,14.4614086,AB,CZ
 "Praha,Koh-i-noor",50.06758,14.4614086,AB,CZ
 Koh-i-noor,50.06769,14.4622545,AB,CZ
 "Praha,Koh-i-noor",50.06769,14.4622545,AB,CZ
+Koh-i-noor,50.06674,14.4604778,AB,CZ
+"Praha,Koh-i-noor",50.06674,14.4604778,AB,CZ
 Koh-i-noor,50.06747,14.4617405,AB,CZ
 "Praha,Koh-i-noor",50.06747,14.4617405,AB,CZ
-Koh-i-noor,50.0677223,14.4628124,AB,CZ
-"Praha,Koh-i-noor",50.0677223,14.4628124,AB,CZ
 Kochánky,50.276722,14.7799921,MB,CZ
 Kochánky,50.2766838,14.7797947,MB,CZ
 "Kochánky,Okrouhlík",50.2666855,14.8034506,MB,CZ
@@ -6015,41 +6076,46 @@ Kolešov,50.1562576,13.510788,RA,CZ
 Kolešov,50.15572,13.5110378,RA,CZ
 Kolešovice,50.1402855,13.609849,RA,CZ
 Kolešovice,50.14009,13.6101465,RA,CZ
+"Kolešovice,Heřmanov",50.1489029,13.575573,RA,CZ
+"Kolešovice,Heřmanov",50.1490173,13.5756016,RA,CZ
 "Kolešovice,Zderaz",50.1374626,13.5767927,RA,CZ
-"Kolín,15 kop",50.01373,15.2040691,KO,CZ
-"Kolín,15 kop",50.0134735,15.20351,KO,CZ
+"Kolín,Atletický stadion",50.0357246,15.1915646,KO,CZ
 "Kolín,Benešova",50.0232277,15.1851482,KO,CZ
 "Kolín,Benešova",50.0241776,15.1863241,KO,CZ
+"Kolín,Benešova",50.02335,15.186142,KO,CZ
 "Kolín,Bezovka",50.0226669,15.1993818,KO,CZ
 "Kolín,Bezovka",50.02264,15.1990957,KO,CZ
+"Kolín,Centrální hřbitov",50.035675,15.20722,KO,CZ
+"Kolín,Centrální hřbitov",50.0358,15.2069416,KO,CZ
+"Kolín,divadlo",50.02672,15.2050924,KO,CZ
+"Kolín,divadlo",50.02666,15.2048531,KO,CZ
 "Kolín,Draslovka",50.0165062,15.2190285,KO,CZ
 "Kolín,Draslovka",50.0177956,15.2176666,KO,CZ
-"Kolín,Družstevní dům",50.0253563,15.2003021,KO,CZ
-"Kolín,Družstevní dům",50.0253029,15.2000465,KO,CZ
 "Kolín,Dymokurská",50.03477,15.1999769,KO,CZ
 "Kolín,gymnázium",50.021,15.1977634,KO,CZ
 "Kolín,gymnázium",50.0209923,15.197257,KO,CZ
 "Kolín,gymnázium",50.0221,15.1980782,KO,CZ
 "Kolín,gymnázium",50.0224,15.19759,KO,CZ
 "Kolín,Hřbitovní",50.0348663,15.20666,KO,CZ
-"Kolín,Jaselská",50.0254326,15.1963186,KO,CZ
-"Kolín,Jaselská",50.0262451,15.19509,KO,CZ
 "Kolín,Jateční",50.0193634,15.1992474,KO,CZ
 "Kolín,Jateční",50.0189362,15.2000971,KO,CZ
 "Kolín,Karlovo náměstí",50.02779,15.2011213,KO,CZ
 "Kolín,Kopos",50.011,15.2262869,KO,CZ
 "Kolín,Kopos",50.01144,15.226038,KO,CZ
+"Kolín,Legerova",50.0253563,15.2003021,KO,CZ
+"Kolín,Legerova",50.0253029,15.2000465,KO,CZ
 "Kolín,Lučební",50.03142,15.1849432,KO,CZ
 "Kolín,Lučební",50.03155,15.1852274,KO,CZ
 "Kolín,Masarykova",50.0226974,15.1891785,KO,CZ
-"Kolín,Masarykova I",50.02335,15.186142,KO,CZ
-"Kolín,Masarykova II",50.02238,15.1913671,KO,CZ
-"Kolín,místní dráha",50.0141869,15.2221146,KO,CZ
-"Kolín,místní dráha",50.0147552,15.2216845,KO,CZ
+"Kolín,Masarykova",50.02238,15.1913671,KO,CZ
+"Kolín,místní nádraží",50.0141869,15.2221146,KO,CZ
+"Kolín,místní nádraží",50.0147552,15.2216845,KO,CZ
 "Kolín,Modrý bod",50.0281525,15.1909475,KO,CZ
 "Kolín,Modrý bod",50.0284081,15.191617,KO,CZ
 "Kolín,Na Louži",50.0329132,15.2069454,KO,CZ
 "Kolín,Na Louži",50.0331268,15.2066927,KO,CZ
+"Kolín,Na Patnácti kopách",50.01373,15.2040691,KO,CZ
+"Kolín,Na Patnácti kopách",50.0134735,15.20351,KO,CZ
 "Kolín,nádraží",50.0248337,15.2133818,KO,CZ
 "Kolín,nádraží",50.0247841,15.2135057,KO,CZ
 "Kolín,nádraží",50.02479,15.2135963,KO,CZ
@@ -6062,15 +6128,16 @@ Kolešovice,50.14009,13.6101465,RA,CZ
 "Kolín,nádraží",50.02519,15.2125092,KO,CZ
 "Kolín,nádraží",50.0248642,15.2137938,KO,CZ
 "Kolín,nádraží",50.0252724,15.21233,KO,CZ
+"Kolín,nádraží Zálabí",50.03821,15.21089,KO,CZ
+"Kolín,nádraží Zálabí",50.03827,15.2110424,KO,CZ
 "Kolín,nám.Republiky",50.02844,15.1975451,KO,CZ
-"Kolín,nám.Republiky",50.02856,15.1975813,KO,CZ
 "Kolín,nám.Republiky",50.02845,15.19731,KO,CZ
 "Kolín,nemocnice",50.0191727,15.196928,KO,CZ
 "Kolín,nemocnice",50.01919,15.1967449,KO,CZ
+"Kolín,Nemocnice-Plicní",50.0199776,15.1911249,KO,CZ
 "Kolín,OC Stará plynárna",50.020977,15.2103329,KO,CZ
 "Kolín,OC Stará plynárna",50.0211029,15.2102165,KO,CZ
 "Kolín,Okresní soud",50.0263977,15.1998615,KO,CZ
-"Kolín,plicní",50.0199776,15.1911249,KO,CZ
 "Kolín,Polepská",50.0187836,15.2082348,KO,CZ
 "Kolín,Polepská",50.01867,15.2078733,KO,CZ
 "Kolín,poliklinika",50.0247574,15.2084961,KO,CZ
@@ -6079,28 +6146,23 @@ Kolešovice,50.14009,13.6101465,RA,CZ
 "Kolín,Pražská",50.030468,15.1895428,KO,CZ
 "Kolín,PZKO - Thermo King",50.0726547,15.2442656,KO,CZ
 "Kolín,PZKO - Thermo King",50.0725975,15.2435026,KO,CZ
-"Kolín,PZKO CEVA",50.0633736,15.2250843,KO,CZ
-"Kolín,PZKO NIPPON",50.0754623,15.2272835,KO,CZ
-"Kolín,PZKO TOYOTA TSUSHO",50.07353,15.2177753,KO,CZ
 "Kolín,PZKO-TOYOTA",50.0697823,15.233654,KO,CZ
 "Kolín,PZKO-TOYOTA",50.0690346,15.233304,KO,CZ
 "Kolín,Retailpark Ovčáry",50.0621262,15.229022,KO,CZ
 "Kolín,Retailpark Ovčáry",50.06223,15.2291908,KO,CZ
 "Kolín,Říční",50.03454,15.2177439,KO,CZ
+"Kolín,Říční",50.0352058,15.2186356,KO,CZ
 "Kolín,Sadová",50.03621,15.2028208,KO,CZ
 "Kolín,Sadová",50.0363426,15.2039938,KO,CZ
-"Kolín,samoobsluha",50.02561,15.187623,KO,CZ
-"Kolín,samoobsluha",50.026,15.1881828,KO,CZ
-"Kolín,Sendražice,II",50.0577965,15.2163305,KO,CZ
+"Kolín,Samoobsluha",50.02561,15.187623,KO,CZ
+"Kolín,Samoobsluha",50.026,15.1881828,KO,CZ
 "Kolín,Sendražice,Jednota",50.05068,15.2166014,KO,CZ
 "Kolín,Sendražice,Jednota",50.0513649,15.2149649,KO,CZ
+"Kolín,Sendražice,Na Kopečku",50.0577965,15.2163305,KO,CZ
 "Kolín,Sendražice,obec",50.0540047,15.2135534,KO,CZ
 "Kolín,Sendražice,Ovčárecká",50.04942,15.2206221,KO,CZ
 "Kolín,Sendražice,Ovčárecká",50.04785,15.2190685,KO,CZ
-"Kolín,Sendražice,u vrby",50.0571823,15.2131824,KO,CZ
-"Kolín,Silo",50.0352058,15.2186356,KO,CZ
-"Kolín,Soja",50.03821,15.21089,KO,CZ
-"Kolín,Soja",50.03827,15.2110424,KO,CZ
+"Kolín,Sendražice,U Vrby",50.0571823,15.2131824,KO,CZ
 "Kolín,Spálenka",50.04507,15.1907492,KO,CZ
 "Kolín,Spel",50.0330048,15.2249937,KO,CZ
 "Kolín,Strojírny",50.0411148,15.2135792,KO,CZ
@@ -6114,24 +6176,24 @@ Kolešovice,50.14009,13.6101465,RA,CZ
 "Kolín,Táboritská",50.0199928,15.2031031,KO,CZ
 "Kolín,Tatradomy",50.0348358,15.2082987,KO,CZ
 "Kolín,Tatradomy",50.0350571,15.2082,KO,CZ
-"Kolín,Tesco",50.03281,15.1889515,KO,CZ
-"Kolín,Tesco",50.0328751,15.1893425,KO,CZ
 "Kolín,tiskárny",50.0174065,15.2142115,KO,CZ
 "Kolín,Tovární",50.0320854,15.2106972,KO,CZ
 "Kolín,Třídvorská",50.0329971,15.2154951,KO,CZ
 "Kolín,Třídvorská",50.033123,15.2151346,KO,CZ
 "Kolín,Tylova",50.019577,15.2149839,KO,CZ
 "Kolín,Tylova",50.02088,15.2136011,KO,CZ
+"Kolín,U Borků",50.0357056,15.1994858,KO,CZ
+"Kolín,U Borků",50.0357933,15.1993694,KO,CZ
 "Kolín,u Červených",50.0225868,15.2050991,KO,CZ
 "Kolín,u Červených",50.0223541,15.2056789,KO,CZ
-"Kolín,u hřbitova",50.035675,15.20722,KO,CZ
-"Kolín,u hřbitova",50.0358,15.2069416,KO,CZ
 "Kolín,U Jána",50.01763,15.2037525,KO,CZ
 "Kolín,U Jána",50.0175056,15.2038021,KO,CZ
-"Kolín,u Kauflandu",50.0218468,15.1841583,KO,CZ
-"Kolín,u nemocnice",50.02129,15.1989222,KO,CZ
+"Kolín,U Kauflandu",50.0218468,15.1841583,KO,CZ
+"Kolín,U Nemocnice",50.02129,15.1989222,KO,CZ
 "Kolín,U Vodárny",50.02686,15.1828785,KO,CZ
-"Kolín,ul.Míru",50.0274162,15.1860628,KO,CZ
+"Kolín,Ulice Míru",50.0274162,15.1860628,KO,CZ
+"Kolín,V Kasárnách",50.03281,15.1889515,KO,CZ
+"Kolín,V Kasárnách",50.0328751,15.1893425,KO,CZ
 "Kolín,Veltrubská",50.0351067,15.2029781,KO,CZ
 "Kolín,Vinice",50.03699,15.2215633,KO,CZ
 "Kolín,Vinice",50.03651,15.2209082,KO,CZ
@@ -6140,15 +6202,14 @@ Kolešovice,50.14009,13.6101465,RA,CZ
 "Kolín,Výfuk",50.01941,15.1815195,KO,CZ
 "Kolín,Za Jízdárnou",50.0151863,15.1922007,KO,CZ
 "Kolín,Za Jízdárnou",50.01573,15.1929817,KO,CZ
-"Kolín,zálabská lékárna",50.03177,15.2041664,KO,CZ
-"Kolín,zálabská lékárna",50.0308075,15.2043524,KO,CZ
-"Kolín,zálabská lékárna",50.03063,15.2061443,KO,CZ
+"Kolín,Zálabská lékárna",50.03078,15.2044964,KO,CZ
+"Kolín,Zálabská lékárna",50.0308075,15.2043524,KO,CZ
 "Kolín,Zborovská",50.02932,15.1882343,KO,CZ
 "Kolín,Zibohlavy",50.00103,15.1580992,KO,CZ
 "Kolín,Zibohlavy",50.0009537,15.1577454,KO,CZ
-"Kolín,zimní stadion",50.0329056,15.2011347,KO,CZ
-"Kolín,zimní stadion",50.0327377,15.2012053,KO,CZ
-"Kolín,zimní stadion",50.0325851,15.20121,KO,CZ
+"Kolín,Zimní stadion",50.0329056,15.2011347,KO,CZ
+"Kolín,Zimní stadion",50.0327377,15.2012053,KO,CZ
+"Kolín,Zimní stadion",50.0325851,15.20121,KO,CZ
 Koloděje,50.0601,14.6405172,AB,CZ
 "Praha,Koloděje",50.0601,14.6405172,AB,CZ
 Koloděje,50.0601845,14.6408844,AB,CZ
@@ -6191,14 +6252,16 @@ Komořany,49.9903,14.4108248,AB,CZ
 "Praha,Komořany",49.9903,14.4108248,AB,CZ
 Komořany,49.9916,14.4108171,AB,CZ
 "Praha,Komořany",49.9916,14.4108171,AB,CZ
-Konárovice,50.0377541,15.2814217,KO,CZ
-Konárovice,50.03762,15.2813168,KO,CZ
+Konárovice,50.0375443,15.28139,KO,CZ
+Konárovice,50.0380745,15.281374,KO,CZ
 "Konárovice,Jelen",50.0537338,15.2918558,KO,CZ
 "Konárovice,Jelen",50.0537071,15.2916832,KO,CZ
+"Konárovice,Jelen",50.05379,15.2915487,KO,CZ
+"Konárovice,Jelen",50.0536575,15.2913885,KO,CZ
 "Konárovice,Labuť",50.03146,15.2804832,KO,CZ
 "Konárovice,Labuť",50.0315628,15.2803526,KO,CZ
-"Konárovice,ObÚ",50.0413666,15.2864056,KO,CZ
-"Konárovice,ObÚ",50.04138,15.2862749,KO,CZ
+"Konárovice,ObÚ",50.04116,15.286026,KO,CZ
+"Konárovice,ObÚ",50.0413322,15.2862225,KO,CZ
 Kondrac,49.6671028,14.8836966,BN,CZ
 Kondrac,49.6668472,14.8837156,BN,CZ
 "Kondrac,Dub",49.67784,14.8694649,BN,CZ
@@ -6217,7 +6280,6 @@ Koněprusy,49.9211426,14.0661278,BE,CZ
 Koněprusy,49.9210968,14.0659485,BE,CZ
 "Koněprusy,jeskyně",49.9139671,14.0755367,BE,CZ
 "Koněprusy,jeskyně",49.91396,14.0753994,BE,CZ
-"Koněprusy,jeskyně",49.91614,14.0721483,BE,CZ
 "Koněprusy,rozc.1.5",49.928318,14.081811,BE,CZ
 "Koněprusy,rozc.1.5",49.92826,14.0816307,BE,CZ
 "Koněprusy,u hřbitova I",49.9251633,14.0708694,BE,CZ
@@ -6338,6 +6400,8 @@ Kosova Hora,49.6540947,14.4715958,PB,CZ
 "Kostelec n.Č.l.,K Trativodům,dětské hřiště (vz NM)",49.98971,14.847476,PH,CZ
 "Kostelec n.Č.l.,Komenského",49.98602,14.8591537,PH,CZ
 "Kostelec n.Č.l.,Komenského",49.9868469,14.8590422,PH,CZ
+"Kostelec n.Č.l.,na Skalce",49.9929543,14.8402567,PH,CZ
+"Kostelec n.Č.l.,na Skalce",49.99302,14.8391066,PH,CZ
 "Kostelec n.Č.l.,nám.",49.9939728,14.860076,PH,CZ
 "Kostelec n.Č.l.,nám.",49.994133,14.8601828,PH,CZ
 "Kostelec n.Č.l.,pivovar NM",49.9978523,14.8648214,PH,CZ
@@ -6357,13 +6421,13 @@ Kosova Hora,49.6540947,14.4715958,PB,CZ
 "Kostelec n.Č.l.,u křížku",49.99202,14.852561,PH,CZ
 "Kostelec n.L.,Jiřice",50.23337,14.5569906,ME,CZ
 "Kostelec n.L.,Jiřice",50.23351,14.5569935,ME,CZ
-"Kostelec n.L.,Martinská",50.22744,14.5866938,ME,CZ
 "Kostelec n.L.,Na Cihelně",50.2198219,14.5978165,ME,CZ
 "Kostelec n.L.,Na Cihelně",50.219,14.5997429,ME,CZ
 "Kostelec n.L.,Na Růžku",50.2246,14.5844173,ME,CZ
 "Kostelec n.L.,Na Růžku",50.2241173,14.5838757,ME,CZ
 "Kostelec n.L.,Na Růžku",50.2246628,14.5853519,ME,CZ
-"Kostelec n.L.,nám.",50.233963,14.59085,ME,CZ
+"Kostelec n.L.,Na Růžku",50.224575,14.5858831,ME,CZ
+"Kostelec n.L.,nám.",50.2306976,14.58824,ME,CZ
 "Kostelec n.L.,U Starého Labe",50.24381,14.5939236,ME,CZ
 "Kostelec n.L.,U Starého Labe",50.2438278,14.5940084,ME,CZ
 "Kostelec n.L.,u váhy",50.22678,14.5841875,ME,CZ
@@ -6448,8 +6512,6 @@ Košín,49.4572678,14.6585321,TA,CZ
 "Košťálov,nám.",50.57227,15.4037294,SM,CZ
 Kotenčice,49.7359467,14.093708,PB,CZ
 Kotenčice,49.73614,14.0938435,PB,CZ
-Kotevní,50.0656433,14.4125414,AB,CZ
-"Praha,Kotevní",50.0656433,14.4125414,AB,CZ
 Kotlářka,50.0695648,14.3629227,AB,CZ
 "Praha,Kotlářka",50.0695648,14.3629227,AB,CZ
 Kotlářka,50.069603,14.3620148,AB,CZ
@@ -6458,16 +6520,10 @@ Kotlářka,50.06995,14.3620462,AB,CZ
 "Praha,Kotlářka",50.06995,14.3620462,AB,CZ
 Kotlářka,50.0698547,14.3635931,AB,CZ
 "Praha,Kotlářka",50.0698547,14.3635931,AB,CZ
-Kotlářka,50.0699959,14.3620462,AB,CZ
-"Praha,Kotlářka",50.0699959,14.3620462,AB,CZ
 Kotlářka,50.0707169,14.36125,AB,CZ
 "Praha,Kotlářka",50.0707169,14.36125,AB,CZ
 Kotlářka,50.0701027,14.3612242,AB,CZ
 "Praha,Kotlářka",50.0701027,14.3612242,AB,CZ
-Kotlářka,50.06946,14.3628521,AB,CZ
-"Praha,Kotlářka",50.06946,14.3628521,AB,CZ
-Kotlářka,50.0697441,14.36331,AB,CZ
-"Praha,Kotlářka",50.0697441,14.36331,AB,CZ
 Kotopeky,49.8583946,13.9230366,BE,CZ
 Kotopeky,49.8584023,13.92273,BE,CZ
 "Kotopeky,Tihava",49.8508072,13.92479,BE,CZ
@@ -6582,7 +6638,8 @@ Kozlov,49.7346573,15.29278,HB,CZ
 "Kozlov,Vrbka",49.74974,15.2788849,HB,CZ
 "Kozlov,Vrbka,rozc.0.3",49.7448921,15.2779465,HB,CZ
 "Kozlov,Vrbka,rozc.0.3",49.7448158,15.2779255,HB,CZ
-Kozmice,49.8235359,14.7981243,BN,CZ
+Kozmice,49.8253479,14.7959671,BN,CZ
+Kozmice,49.82526,14.7959185,BN,CZ
 "Kozmice,Kácova Lhota",49.81086,14.78788,BN,CZ
 Kozojedy,49.9963379,14.8138924,PH,CZ
 Kozojedy,49.9964447,14.8140984,PH,CZ
@@ -6590,6 +6647,8 @@ Kozojedy,50.25529,13.8157549,RA,CZ
 Kozojedy,50.2553253,13.8159161,RA,CZ
 "Kozojedy,rozc.",49.99179,14.8141518,PH,CZ
 "Kozojedy,rozc.",49.99176,14.8117113,PH,CZ
+Kozomín,50.2372932,14.3722906,ME,CZ
+Kozomín,50.2373734,14.3724546,ME,CZ
 "Kozomín,rozc.",50.24056,14.372653,ME,CZ
 "Kozomín,rozc.",50.2403831,14.3729305,ME,CZ
 "Kožlany,u školy",49.994976,13.5467548,PS,CZ
@@ -6628,7 +6687,7 @@ Krakovany,50.0685425,15.3679905,KO,CZ
 "Krakovany,Božec",50.07439,15.3649,KO,CZ
 "Krakovany,Božec",50.074295,15.3648129,KO,CZ
 "Krakovany,křiž.",50.0663147,15.3728495,KO,CZ
-"Krakovany,křiž.",50.0662422,15.3727179,KO,CZ
+"Krakovany,křiž.",50.0662,15.3725233,KO,CZ
 Krakovec,50.020195,13.6374836,RA,CZ
 "Krakovec,u lipky",50.0308876,13.6400337,RA,CZ
 "Krakovec,u lipky",50.0308876,13.6401129,RA,CZ
@@ -6674,7 +6733,9 @@ Královský letohrádek,50.094265,14.4045286,AB,CZ
 "Kralupy n.Vlt.,Kovošrot",50.2400475,14.33391,ME,CZ
 "Kralupy n.Vlt.,Kovošrot",50.2399178,14.33399,ME,CZ
 "Kralupy n.Vlt.,kulturní dům",50.24711,14.31612,ME,CZ
-"Kralupy n.Vlt.,kulturní dům",50.24844,14.3178606,ME,CZ
+"Kralupy n.Vlt.,kulturní dům",50.24719,14.31651,ME,CZ
+"Kralupy n.Vlt.,Lidové nám.",50.23684,14.29083,ME,CZ
+"Kralupy n.Vlt.,Lidové nám.",50.2367973,14.2905,ME,CZ
 "Kralupy n.Vlt.,Lobeč",50.24556,14.30153,ME,CZ
 "Kralupy n.Vlt.,Lobeč",50.24575,14.30138,ME,CZ
 "Kralupy n.Vlt.,Masarykova",50.2501,14.31316,ME,CZ
@@ -6686,6 +6747,8 @@ Královský letohrádek,50.094265,14.4045286,AB,CZ
 "Kralupy n.Vlt.,Minice",50.22335,14.29996,ME,CZ
 "Kralupy n.Vlt.,Modrá hvězda",50.22781,14.2968,ME,CZ
 "Kralupy n.Vlt.,Modrá hvězda",50.2276878,14.29674,ME,CZ
+"Kralupy n.Vlt.,Na Hrázi",50.23291,14.2807,ME,CZ
+"Kralupy n.Vlt.,Na Hrázi",50.23294,14.28028,ME,CZ
 "Kralupy n.Vlt.,Na Krétě",50.2328,14.2915,ME,CZ
 "Kralupy n.Vlt.,Na Krétě",50.2332954,14.2915287,ME,CZ
 "Kralupy n.Vlt.,obchodní centrum",50.25242,14.31888,ME,CZ
@@ -6695,6 +6758,8 @@ Královský letohrádek,50.094265,14.4045286,AB,CZ
 "Kralupy n.Vlt.,poliklinika",50.2391357,14.3064442,ME,CZ
 "Kralupy n.Vlt.,Revoluční",50.25169,14.31122,ME,CZ
 "Kralupy n.Vlt.,Revoluční",50.25119,14.31102,ME,CZ
+"Kralupy n.Vlt.,Růžové údolí",50.2343025,14.2859058,ME,CZ
+"Kralupy n.Vlt.,Růžové údolí",50.2342758,14.285532,ME,CZ
 "Kralupy n.Vlt.,Synthos",50.2553673,14.3205395,ME,CZ
 "Kralupy n.Vlt.,Synthos",50.25568,14.32063,ME,CZ
 "Kralupy n.Vlt.,tř.Legií",50.2467079,14.31491,ME,CZ
@@ -6733,10 +6798,12 @@ Královský letohrádek,50.094265,14.4045286,AB,CZ
 "Králův Dvůr,Karlova Huť",49.937603,14.0320711,BE,CZ
 "Králův Dvůr,Křižatky",49.9257164,14.0371561,BE,CZ
 "Králův Dvůr,Křižatky",49.9257965,14.0370426,BE,CZ
-"Králův Dvůr,Levín",49.93236,14.0073271,BE,CZ
+"Králův Dvůr,Levín",49.9270439,14.0015736,BE,CZ
+"Králův Dvůr,Levín",49.92721,14.0015984,BE,CZ
 "Králův Dvůr,Levín,farma",49.93393,13.9953585,BE,CZ
+"Králův Dvůr,Levín,farma",49.93401,13.9953289,BE,CZ
 "Králův Dvůr,Levín,Levínský vršek",49.9343452,14.0106611,BE,CZ
-"Králův Dvůr,Levín,Levínský vršek",49.9345169,14.011508,BE,CZ
+"Králův Dvůr,Levín,Levínský vršek",49.934,14.0098,BE,CZ
 "Králův Dvůr,Na knížecí",49.9462051,14.0350494,BE,CZ
 "Králův Dvůr,Na knížecí",49.94601,14.0341148,BE,CZ
 "Králův Dvůr,nádraží",49.94399,14.039506,BE,CZ
@@ -6940,11 +7007,9 @@ Křečhoř,50.0253677,15.127264,KO,CZ
 "Křečhoř,Kamhajek",50.0373955,15.1295042,KO,CZ
 "Křečhoř,Kutlíře",50.0288734,15.1418037,KO,CZ
 "Křečhoř,Kutlíře",50.0287933,15.1415806,KO,CZ
-Křečkov,50.1805458,15.1148472,NB,CZ
+Křečkov,50.1783943,15.1141577,NB,CZ
 Křečovice,49.72151,14.4764891,BN,CZ
 Křečovice,49.721386,14.47667,BN,CZ
-Křečovice,49.7213554,14.475728,BN,CZ
-Křečovice,49.72172,14.4757442,BN,CZ
 "Křečovice,Dráha",49.7237778,14.484869,BN,CZ
 "Křečovice,Dráha",49.7236252,14.4849539,BN,CZ
 "Křečovice,Hodětice",49.69968,14.5244074,BN,CZ
@@ -7009,6 +7074,8 @@ Křesetice,49.9084625,15.2654314,KH,CZ
 "Křesetice,Chrást,rozc.",49.8975334,15.2656946,KH,CZ
 "Křesetice,Krupá",49.8990669,15.2542276,KH,CZ
 "Křesetice,Krupá",49.89903,15.254261,KH,CZ
+"Křesetice,rozc.Úmonín",49.90774,15.2647238,KH,CZ
+"Křesetice,rozc.Úmonín",49.9076042,15.2646246,KH,CZ
 "Křesetice,u rybníku",49.9077225,15.259902,KH,CZ
 "Křesetice,u rybníku",49.9078674,15.2595749,KH,CZ
 Křeslice,50.0233841,14.5652018,AB,CZ
@@ -7034,6 +7101,8 @@ Křešín,49.5813065,15.0452461,PE,CZ
 "Křinec,Sovenice",50.2833061,15.10113,NB,CZ
 "Křinec,škola",50.26622,15.1336317,NB,CZ
 "Křinec,škola",50.26602,15.1336174,NB,CZ
+"Křinec,žel.st.",50.2661171,15.1431494,NB,CZ
+"Křinec,žel.st.",50.26641,15.14312,NB,CZ
 "Křivoklát,Amalín",50.0366821,13.8828249,RA,CZ
 "Křivoklát,Písky",50.0581436,13.8962412,RA,CZ
 "Křivoklát,Písky",50.0580864,13.8961306,RA,CZ
@@ -7043,8 +7112,8 @@ Křešín,49.5813065,15.0452461,PE,CZ
 "Křivoklát,žel.zast.",50.0368576,13.8705025,RA,CZ
 Křivsoudov,49.6309471,15.0874348,BN,CZ
 Křivsoudov,49.6312141,15.0874071,BN,CZ
-"Křivsoudov,rozc.Lhota Bubeneč",49.63755,15.0957193,BN,CZ
-"Křivsoudov,rozc.Lhota Bubeneč",49.63758,15.0949812,BN,CZ
+"Křivsoudov,rozc.Lhota Bubeneč",49.6213226,15.1140518,BN,CZ
+"Křivsoudov,rozc.Lhota Bubeneč",49.62145,15.1141729,BN,CZ
 "Křivsoudov,u kostela",49.63494,15.0865688,BN,CZ
 "Křivsoudov,u kostela",49.6349678,15.0864029,BN,CZ
 Křižíkova,50.0941963,14.4517746,AB,CZ
@@ -7057,7 +7126,6 @@ Křižíkova,50.09263,14.4520445,AB,CZ
 "Praha,Křižíkova",50.09263,14.4520445,AB,CZ
 Křížkový Újezdec,49.93103,14.585041,PH,CZ
 Křížkový Újezdec,49.93112,14.5843811,PH,CZ
-Křížkový Újezdec,49.93089,14.5855246,PH,CZ
 "Křížkový Újezdec,Čenětice",49.94329,14.5791712,PH,CZ
 "Křížkový Újezdec,Čenětice",49.9436646,14.57881,PH,CZ
 Křížová,50.06328,14.4047031,AB,CZ
@@ -7166,12 +7234,16 @@ Kusá,50.0870247,14.3609915,AB,CZ
 "Kutná Hora,Kaňk,Na Pašince",49.97104,15.2734938,KH,CZ
 "Kutná Hora,Kaňk,u kostela",49.9770851,15.272686,KH,CZ
 "Kutná Hora,Kaňk,u kostela",49.97637,15.2726154,KH,CZ
-"Kutná Hora,Karlov,celní úřad",49.92767,15.2725935,KH,CZ
+"Kutná Hora,Karlov,celní úřad",49.928833,15.2728481,KH,CZ
+"Kutná Hora,Karlov,celní úřad",49.9276924,15.2721,KH,CZ
 "Kutná Hora,Karlov,Čáslavská",49.94868,15.28124,KH,CZ
 "Kutná Hora,Karlov,Čáslavská",49.94819,15.2827549,KH,CZ
 "Kutná Hora,Karlov,Hrnčířská",49.95017,15.2881756,KH,CZ
 "Kutná Hora,Karlov,Hrnčířská",49.94906,15.2864227,KH,CZ
-"Kutná Hora,Karlov,Na Rovinách",49.9399567,15.2795143,KH,CZ
+"Kutná Hora,Karlov,Klimeška",49.9470329,15.2787647,KH,CZ
+"Kutná Hora,Karlov,Na Rovinách",49.93939,15.2794285,KH,CZ
+"Kutná Hora,Karlov,prům.zóna",49.9343643,15.27614,KH,CZ
+"Kutná Hora,Karlov,prům.zóna",49.9341621,15.2758055,KH,CZ
 "Kutná Hora,Malín,Mincovní",49.96677,15.3042078,KH,CZ
 "Kutná Hora,Malín,Novodvorská",49.9666367,15.3053722,KH,CZ
 "Kutná Hora,Malín,Novodvorská",49.9669075,15.305829,KH,CZ
@@ -7304,8 +7376,6 @@ Lahovičky,50.0000648,14.3956795,AB,CZ
 "Praha,Lahovičky",50.0000648,14.3956795,AB,CZ
 Lahovičky,50.0002823,14.3959236,AB,CZ
 "Praha,Lahovičky",50.0002823,14.3959236,AB,CZ
-Lahovičky,50.0022469,14.4013834,AB,CZ
-"Praha,Lahovičky",50.0022469,14.4013834,AB,CZ
 Lahovská,49.9982758,14.36703,AB,CZ
 "Praha,Lahovská",49.9982758,14.36703,AB,CZ
 Lánská,50.0985565,14.540205,AB,CZ
@@ -7337,7 +7407,7 @@ Laurová,50.06144,14.3995848,AB,CZ
 "Láz,Horní",49.65004,13.9066448,PB,CZ
 "Láz,Jamky",49.64649,13.9154367,PB,CZ
 "Láz,Jamky",49.64663,13.9157438,PB,CZ
-"Láz,prodejna",49.6522675,13.91272,PB,CZ
+"Láz,prodejna",49.6522446,13.912447,PB,CZ
 "Láz,prodejna",49.65222,13.9128323,PB,CZ
 Lazarská,50.07924,14.4199219,AB,CZ
 "Praha,Lazarská",50.07924,14.4199219,AB,CZ
@@ -7351,12 +7421,6 @@ Lázeňka,50.0592155,14.5860176,AB,CZ
 "Praha,Lázeňka",50.0592155,14.5860176,AB,CZ
 Lázeňka,50.0575523,14.5834675,AB,CZ
 "Praha,Lázeňka",50.0575523,14.5834675,AB,CZ
-"Lázně Libverda,centrum",50.8905,15.1909781,LI,CZ
-"Lázně Libverda,centrum",50.89048,15.1911983,LI,CZ
-"Lázně Libverda,obratiště",50.8908768,15.1991358,LI,CZ
-"Lázně Libverda,obratiště",50.89092,15.1989689,LI,CZ
-"Lázně Libverda,Obří Sud",50.8945427,15.1941357,LI,CZ
-"Lázně Libverda,Obří Sud",50.8945351,15.194,LI,CZ
 Lázně Toušeň,50.16926,14.71679,PH,CZ
 Lázně Toušeň,50.1694527,14.7160664,PH,CZ
 "Lázně Toušeň,zast.",50.1700172,14.707448,PH,CZ
@@ -7407,8 +7471,6 @@ Ledčice,50.3409729,14.2938786,ME,CZ
 "Ledeč n.Sáz.,sušárna",49.705265,15.2800636,HB,CZ
 "Ledeč n.Sáz.,sušárna",49.70516,15.2800121,HB,CZ
 Ledečko,49.85,14.94893,KH,CZ
-Ledečko (obec),49.85,14.94893,KH,CZ
-Ledečko (u nádraží),49.8470955,14.9324961,KH,CZ
 Lehárova,50.0087357,14.4062891,AB,CZ
 "Praha,Lehárova",50.0087357,14.4062891,AB,CZ
 Lehárova,50.00903,14.4052086,AB,CZ
@@ -7478,6 +7540,8 @@ Letňany,50.12585,14.5152826,AB,CZ
 "Praha,Letňany",50.12585,14.5152826,AB,CZ
 Letňany,50.12565,14.5167665,AB,CZ
 "Praha,Letňany",50.12565,14.5167665,AB,CZ
+Letňany,50.1260338,14.5152159,AB,CZ
+"Praha,Letňany",50.1260338,14.5152159,AB,CZ
 Letňany,50.12573,14.5156679,AB,CZ
 "Praha,Letňany",50.12573,14.5156679,AB,CZ
 Letňany,50.1266975,14.5165176,AB,CZ
@@ -7535,7 +7599,6 @@ Lhotky,50.3959579,15.0558081,MB,CZ
 "Lhotky,Řehnice",50.3795,15.0565166,MB,CZ
 "Lhotky,Řehnice",50.3795128,15.0566874,MB,CZ
 "Libáň,aut.st.",50.3742561,15.2161331,JC,CZ
-"Libáň,aut.st.",50.37492,15.2158661,JC,CZ
 "Libáň,Kozodírky",50.36625,15.1914539,JC,CZ
 "Libáň,Kozodírky",50.3663521,15.1914244,JC,CZ
 "Libáň,Křešice",50.33884,15.2005348,JC,CZ
@@ -7575,8 +7638,8 @@ Libenice,49.9853058,15.2583208,KO,CZ
 Libenice,49.985363,15.2584648,KO,CZ
 Libeňská,50.1366,14.43015,AB,CZ
 "Praha,Libeňská",50.1366,14.43015,AB,CZ
-Libeňská,50.13772,14.4299335,AB,CZ
-"Praha,Libeňská",50.13772,14.4299335,AB,CZ
+Libeňská,50.1373749,14.4299059,AB,CZ
+"Praha,Libeňská",50.1373749,14.4299059,AB,CZ
 Libeňský most,50.10358,14.46466,AB,CZ
 "Praha,Libeňský most",50.10358,14.46466,AB,CZ
 Libeňský most,50.1032333,14.4648046,AB,CZ
@@ -7697,6 +7760,10 @@ Libošovická,50.1109,14.5999012,AB,CZ
 "Praha,Libošovická",50.1109,14.5999012,AB,CZ
 Libošovická,50.1114845,14.5990849,AB,CZ
 "Praha,Libošovická",50.1114845,14.5990849,AB,CZ
+Libovice,50.234848,14.0173063,KD,CZ
+Libovice,50.2349739,14.0172892,KD,CZ
+"Libovice,Kejkol",50.2343178,14.0013943,KD,CZ
+"Libovice,Kejkol",50.2344437,14.0012932,KD,CZ
 "Libovice,rozc.",50.23559,14.0220423,KD,CZ
 "Libovice,rozc.",50.2358055,14.0219116,KD,CZ
 Libuš,50.0092125,14.4554539,AB,CZ
@@ -7709,8 +7776,8 @@ Libuš,50.0089722,14.4557467,AB,CZ
 "Praha,Libuš",50.0089722,14.4557467,AB,CZ
 "Libušín,Černá zem",50.173172,14.05613,KD,CZ
 "Libušín,Černá zem",50.1733742,14.0560255,KD,CZ
-"Libušín,Důl Kladno",50.1620522,14.0274019,KD,CZ
-"Libušín,Důl Kladno",50.16222,14.0269327,KD,CZ
+"Libušín,Důl Kladno",50.16295,14.0258474,KD,CZ
+"Libušín,Důl Kladno",50.16256,14.0264225,KD,CZ
 "Libušín,Důl Max",50.15954,14.0549612,KD,CZ
 "Libušín,náměstí",50.1688766,14.0570335,KD,CZ
 "Libušín,náměstí",50.16902,14.05691,KD,CZ
@@ -7730,7 +7797,6 @@ Lidečská,50.0608139,14.3030806,AB,CZ
 "Lidice,ObÚ",50.1438,14.19017,KD,CZ
 "Lidice,Památník",50.1468124,14.1993532,KD,CZ
 "Lidice,Památník",50.1463623,14.1993742,KD,CZ
-"Lidice,Památník",50.1458435,14.2013912,KD,CZ
 "Lidice,Památník",50.1459274,14.1993361,KD,CZ
 Lihovar,50.05143,14.4092245,AB,CZ
 "Praha,Lihovar",50.05143,14.4092245,AB,CZ
@@ -7883,6 +7949,8 @@ Lochkov,50.0031853,14.3525667,AB,CZ
 "Praha,Lochkov",50.0031853,14.3525667,AB,CZ
 Lochkov,50.0027847,14.3529005,AB,CZ
 "Praha,Lochkov",50.0027847,14.3529005,AB,CZ
+"Lochovice,lázně",49.852787,13.9686327,BE,CZ
+"Lochovice,lázně",49.8527,13.9688568,BE,CZ
 "Lochovice,Na Drahách",49.8503838,13.984786,BE,CZ
 "Lochovice,Na Drahách",49.8501778,13.9847345,BE,CZ
 "Lochovice,nám.",49.85218,13.9794779,BE,CZ
@@ -7899,8 +7967,6 @@ Lochkov,50.0027847,14.3529005,AB,CZ
 "Lochovice,traktorka",49.85641,13.9860916,BE,CZ
 "Lochovice,u závor",49.84881,13.9753084,BE,CZ
 "Lochovice,u závor",49.84873,13.975338,BE,CZ
-"Lochovice,ústav",49.852787,13.9686327,BE,CZ
-"Lochovice,ústav",49.8527,13.9688568,BE,CZ
 "Lochovice,žel.st.",49.84652,13.9754953,BE,CZ
 "Lochovice,žel.st.",49.84647,13.9753714,BE,CZ
 Loket,49.6547661,15.1135168,BN,CZ
@@ -7988,6 +8054,7 @@ Loukovec,50.5620575,15.0156088,MB,CZ
 Louňovice,49.9825745,14.7610874,PH,CZ
 Louňovice p.Blaníkem,49.63763,14.8476315,BN,CZ
 Louňovice p.Blaníkem,49.6374474,14.8477564,BN,CZ
+"Louňovice p.Blaníkem,Býkovice",49.62104,14.8663673,BN,CZ
 "Louňovice p.Blaníkem,Olešná",49.6583252,14.8689356,BN,CZ
 "Louňovice p.Blaníkem,Olešná",49.6584167,14.8688622,BN,CZ
 "Louňovice p.Blaníkem,rozc.Světlá",49.6480522,14.8573713,BN,CZ
@@ -7998,10 +8065,12 @@ Louňovice p.Blaníkem,49.6374474,14.8477564,BN,CZ
 "Louňovice p.Blaníkem,u mostu",49.6425323,14.8428822,BN,CZ
 "Louňovice,I.hráz",49.98905,14.7560816,PH,CZ
 "Louňovice,I.hráz",49.98904,14.7568808,PH,CZ
-"Louňovice,I.hráz",49.98937,14.7562809,PH,CZ
+"Louňovice,I.hráz",49.98996,14.7561941,PH,CZ
 "Louňovice,II.hráz",49.98837,14.7669716,PH,CZ
 "Louňovice,II.hráz",49.98835,14.7680016,PH,CZ
 "Louňovice,II.hráz",49.9879532,14.76745,PH,CZ
+"Louny,5.května",50.3522148,13.81322,LN,CZ
+"Louny,5.května",50.3520164,13.8134623,LN,CZ
 "Louny,aut.nádr.",50.354847,13.8048191,LN,CZ
 "Louny,aut.nádr.",50.35461,13.8047647,LN,CZ
 "Louny,aut.nádr.",50.3545723,13.804389,LN,CZ
@@ -8027,8 +8096,6 @@ Louňovice p.Blaníkem,49.6374474,14.8477564,BN,CZ
 "Loužnice,pošta",50.6809464,15.2680864,JN,CZ
 "Loužnice,pošta",50.6802025,15.267643,JN,CZ
 "Lubenec,Jelení",50.1264,13.3328943,LN,CZ
-"Lubenec,Karlovarská",50.1320457,13.3123493,LN,CZ
-"Lubenec,Karlovarská",50.1319466,13.3126888,LN,CZ
 "Lubenec,Ležky,rozc.0.3",50.1217842,13.3567095,LN,CZ
 "Lubenec,Ležky,rozc.0.3",50.12166,13.3570528,LN,CZ
 "Lubenec,Libkovice,rozc.",50.1354523,13.2681646,LN,CZ
@@ -8036,7 +8103,6 @@ Louňovice p.Blaníkem,49.6374474,14.8477564,BN,CZ
 "Lubenec,Pražská",50.13203,13.316124,LN,CZ
 "Lubenec,závod",50.13042,13.3238525,LN,CZ
 "Lubenec,závod",50.1301079,13.3242683,LN,CZ
-"Lubenec,závod",50.1301231,13.3242369,LN,CZ
 Lubná,50.07556,13.6997709,RA,CZ
 Lubná,50.07547,13.6996326,RA,CZ
 "Lubná,Filipka",50.07192,13.70411,RA,CZ
@@ -8229,7 +8295,6 @@ Malešov,49.9108276,15.2257643,KH,CZ
 "Malešov,Týniště",49.89008,15.2329712,KH,CZ
 "Malešov,žel.st.",49.9074249,15.2313414,KH,CZ
 "Malešov,žel.st.",49.90731,15.2313747,KH,CZ
-"Malešov,žel.st.",49.90725,15.2311287,KH,CZ
 Malíkovice,50.211113,13.9834986,KD,CZ
 Malíkovice,50.21107,13.9831343,KD,CZ
 "Malíkovice,Hlína",50.2193832,13.95923,KD,CZ
@@ -8543,14 +8608,19 @@ Mezilesí,49.5411453,14.9491024,PE,CZ
 "Mezilesí,Karbanův mlýn",49.5367737,14.9595633,PE,CZ
 "Mezilesí,Zelená Ves",49.54517,14.9583845,PE,CZ
 "Mezilesí,Zelená Ves",49.5452957,14.9583359,PE,CZ
+Mezno,49.5347328,14.64427,BN,CZ
+Mezno,49.53462,14.6442156,BN,CZ
 "Mezno,hl.silnice",49.53574,14.6589737,BN,CZ
 "Mezno,hl.silnice",49.5376625,14.6603022,BN,CZ
 "Mezno,hl.silnice",49.53669,14.6603918,BN,CZ
+"Mezno,hl.silnice",49.5366936,14.65874,BN,CZ
 "Mezno,Lažany",49.5448,14.6633272,BN,CZ
 "Mezno,Lažany",49.5448227,14.6636066,BN,CZ
 "Mezno,Mitrovice",49.53703,14.6708851,BN,CZ
 "Mezno,Mitrovice",49.5369835,14.6710615,BN,CZ
-"Mezno,žel.st.",49.5341721,14.6614256,BN,CZ
+"Mezno,Stupčice",49.5354156,14.6277294,BN,CZ
+"Mezno,Stupčice",49.5353737,14.62778,BN,CZ
+"Mezno,žel.st.",49.53673,14.6548929,BN,CZ
 Mezouň,50.0045853,14.2140779,BE,CZ
 Mezouň,50.0041962,14.2144451,BE,CZ
 "Mezouň,Letník",50.0054359,14.2189817,BE,CZ
@@ -8641,6 +8711,8 @@ Milín,49.63226,14.0463333,PB,CZ
 "Milín,Konětopy",49.650074,14.0337391,PB,CZ
 "Milín,Nádražní",49.6336136,14.0312233,PB,CZ
 "Milín,Nádražní",49.63381,14.0323124,PB,CZ
+"Milín,pivovar",49.6335068,14.0465422,PB,CZ
+"Milín,pivovar",49.63358,14.0467854,PB,CZ
 "Milín,sídliště",49.63415,14.0396938,PB,CZ
 "Milín,sídliště",49.6342278,14.0395679,PB,CZ
 "Milín,Slivice",49.6437645,14.0338287,PB,CZ
@@ -8649,8 +8721,6 @@ Milín,49.63226,14.0463333,PB,CZ
 "Milín,Stěžov",49.64686,14.0969486,PB,CZ
 "Milín,škola",49.63241,14.0414944,PB,CZ
 "Milín,škola",49.632412,14.0413084,PB,CZ
-"Milín,ZOD",49.6335068,14.0465422,PB,CZ
-"Milín,ZOD",49.63358,14.0467854,PB,CZ
 Milostín,50.1940155,13.6678581,RA,CZ
 Milostín,50.19409,13.6678953,RA,CZ
 "Milostín,Povlčín",50.1972542,13.6553059,RA,CZ
@@ -8661,8 +8731,6 @@ Mílová,50.0100746,14.466855,AB,CZ
 "Praha,Mílová",50.0100746,14.466855,AB,CZ
 Mílová,50.009964,14.4666929,AB,CZ
 "Praha,Mílová",50.009964,14.4666929,AB,CZ
-"Milovice,5.května",50.22565,14.8913507,NB,CZ
-"Milovice,5.května",50.2247238,14.8912773,NB,CZ
 "Milovice,Armádní",50.229248,14.86868,NB,CZ
 "Milovice,Armádní",50.2291527,14.86746,NB,CZ
 "Milovice,Balonka",50.229805,14.8921423,NB,CZ
@@ -8685,8 +8753,6 @@ Mílová,50.009964,14.4666929,AB,CZ
 "Milovice,Sluneční vrch",50.229454,14.8574085,NB,CZ
 "Milovice,Sluneční vrch",50.22935,14.8568668,NB,CZ
 "Milovice,Sportovní",50.2305222,14.8651619,NB,CZ
-"Milovice,škola",50.2286263,14.8861322,NB,CZ
-"Milovice,škola",50.22851,14.8859787,NB,CZ
 "Milovice,Třešňová",50.2242126,14.8960924,NB,CZ
 "Milovice,Třešňová",50.2244377,14.8960638,NB,CZ
 "Milovice,Tyršova",50.2296829,14.8640146,NB,CZ
@@ -8826,8 +8892,8 @@ Míšov,49.6227074,13.7249479,PJ,CZ
 "Mladá Boleslav,Nový hřbitov",50.4253845,14.9183912,MB,CZ
 "Mladá Boleslav,Pírkovo sanatorium",50.4068146,14.923605,MB,CZ
 "Mladá Boleslav,Pírkovo sanatorium",50.4069061,14.9235945,MB,CZ
-"Mladá Boleslav,Pod Skalou",50.421627,14.9005356,MB,CZ
 "Mladá Boleslav,Pod Skalou",50.422657,14.9001045,MB,CZ
+"Mladá Boleslav,Pod Skalou",50.421627,14.9005356,MB,CZ
 "Mladá Boleslav,Podolec",50.40851,14.9033632,MB,CZ
 "Mladá Boleslav,Podolec",50.4086876,14.9032755,MB,CZ
 "Mladá Boleslav,rozc.Podlázky 0.5",50.43112,14.8973513,MB,CZ
@@ -8893,8 +8959,6 @@ Mladotice,49.9853821,13.3643188,PS,CZ
 "Mladotice,žel.st.",49.9865837,13.3650532,PS,CZ
 "Mladý Smolivec,Starý Smolivec,I",49.52766,13.751276,PJ,CZ
 "Mladý Smolivec,Starý Smolivec,II",49.5288544,13.75189,PJ,CZ
-Mlýnec,50.3148727,15.22827,JC,CZ
-"Kopidlno,Mlýnec",50.3148727,15.22827,JC,CZ
 Mnetěš,50.3660278,14.2828894,LT,CZ
 Mnetěš,50.36617,14.2828484,LT,CZ
 "Mnetěš,rozc.",50.3534622,14.2682295,LT,CZ
@@ -8986,7 +9050,6 @@ Mnichovice,49.66876,15.04002,BN,CZ
 "Mníšek p.Brdy,Pražská",49.86814,14.2669535,PZ,CZ
 "Mníšek p.Brdy,rozcestí Kytín",49.83964,14.2444239,PZ,CZ
 "Mníšek p.Brdy,rozcestí Kytín",49.83987,14.2444935,PZ,CZ
-"Mníšek p.Brdy,rozcestí Kytín",49.839138,14.2417545,PZ,CZ
 "Mníšek p.Brdy,sídliště",49.87069,14.25946,PZ,CZ
 "Mníšek p.Brdy,sídliště",49.87067,14.25973,PZ,CZ
 "Mníšek p.Brdy,Stříbrná Lhota",49.864048,14.23734,PZ,CZ
@@ -9062,12 +9125,12 @@ Mohelnice n.Jiz.,50.5595551,14.9778337,MB,CZ
 Mochov,50.1420631,14.7946949,PH,CZ
 Mochov,50.1421471,14.7946072,PH,CZ
 Mochov,50.14176,14.7944956,PH,CZ
-Mokrá,50.0335464,14.5042439,AB,CZ
-"Praha,Mokrá",50.0335464,14.5042439,AB,CZ
-Mokrá,50.034,14.5073023,AB,CZ
-"Praha,Mokrá",50.034,14.5073023,AB,CZ
-Mokrá,50.0339355,14.5067892,AB,CZ
-"Praha,Mokrá",50.0339355,14.5067892,AB,CZ
+Mokrá,50.03355,14.5041742,AB,CZ
+"Praha,Mokrá",50.03355,14.5041742,AB,CZ
+Mokrá,50.0335846,14.5048351,AB,CZ
+"Praha,Mokrá",50.0335846,14.5048351,AB,CZ
+Mokrá,50.0336456,14.5045872,AB,CZ
+"Praha,Mokrá",50.0336456,14.5045872,AB,CZ
 Mokrovraty,49.7960968,14.2480879,PB,CZ
 Mokrovraty,49.79592,14.2482224,PB,CZ
 "Mokrovraty,Pouště",49.7874374,14.2392874,PB,CZ
@@ -9075,8 +9138,8 @@ Mokrovraty,49.79592,14.2482224,PB,CZ
 "Mokrovraty,Pouště,rozc.",49.7872925,14.2239037,PB,CZ
 "Mokrovraty,u statku",49.79348,14.2585392,PB,CZ
 "Mokrovraty,u statku",49.79329,14.2585144,PB,CZ
-"Mokrovraty,vilová čtvrť",49.79487,14.2356663,PB,CZ
-"Mokrovraty,vilová čtvrť",49.7940636,14.2341385,PB,CZ
+"Mokrovraty,vilová čtvrť",49.7944145,14.2347775,PB,CZ
+"Mokrovraty,vilová čtvrť",49.7943344,14.2349014,PB,CZ
 Mokřanská,50.06309,14.5268488,AB,CZ
 "Praha,Mokřanská",50.06309,14.5268488,AB,CZ
 Mokřanská,50.0637932,14.5266018,AB,CZ
@@ -9087,6 +9150,10 @@ Moravanská,50.1483078,14.5784283,AB,CZ
 "Praha,Moravanská",50.1483078,14.5784283,AB,CZ
 Moravanská,50.1477432,14.578454,AB,CZ
 "Praha,Moravanská",50.1477432,14.578454,AB,CZ
+Morseova,50.03515,14.558836,AB,CZ
+"Praha,Morseova",50.03515,14.558836,AB,CZ
+Morseova,50.03507,14.5589676,AB,CZ
+"Praha,Morseova",50.03507,14.5589676,AB,CZ
 Mořina,49.95469,14.2045822,BE,CZ
 Mořina,49.9546661,14.2044115,BE,CZ
 "Mořina,obecní úřad",49.95291,14.2116842,BE,CZ
@@ -9116,10 +9183,6 @@ Motol,50.0687,14.3354168,AB,CZ
 "Praha,Motol",50.0687,14.3354168,AB,CZ
 Motol,50.0687,14.3337879,AB,CZ
 "Praha,Motol",50.0687,14.3337879,AB,CZ
-Motol,50.067543,14.3364792,AB,CZ
-"Praha,Motol",50.067543,14.3364792,AB,CZ
-Motol,50.06787,14.336978,AB,CZ
-"Praha,Motol",50.06787,14.336978,AB,CZ
 Mototechna,50.0540924,14.3154383,AB,CZ
 "Praha,Mototechna",50.0540924,14.3154383,AB,CZ
 Mototechna,50.0541649,14.3171787,AB,CZ
@@ -9172,6 +9235,8 @@ Mšeno,50.43836,14.632555,ME,CZ
 "Mšeno,Hradsko",50.4310646,14.5879955,ME,CZ
 "Mšeno,Mělnická",50.4351349,14.6282167,ME,CZ
 "Mšeno,Mělnická",50.4351425,14.6279211,ME,CZ
+"Mšeno,Olešno",50.46954,14.612668,ME,CZ
+"Mšeno,Olešno",50.4696045,14.61279,ME,CZ
 "Mšeno,Podolec",50.441246,14.6351309,ME,CZ
 "Mšeno,Podolec",50.4410667,14.635088,ME,CZ
 "Mšeno,Ráj",50.4638939,14.61471,ME,CZ
@@ -9229,6 +9294,7 @@ Mutějovice,50.19481,13.7082586,RA,CZ
 "Mutějovice,Perun",50.2102,13.7145853,RA,CZ
 "Mutějovice,Perun",50.2102127,13.7146759,RA,CZ
 "Mutějovice,škola",50.19376,13.70595,RA,CZ
+"Mutějovice,škola",50.1932144,13.7058926,RA,CZ
 Muzeum,50.07884,14.432457,AB,CZ
 "Praha,Muzeum",50.07884,14.432457,AB,CZ
 Muzeum,50.0800323,14.4308834,AB,CZ
@@ -9259,8 +9325,8 @@ Myštice,49.45221,13.9690533,ST,CZ
 "Myštice,Nevželice",49.46323,13.9645767,ST,CZ
 "Myštice,Vahlovice",49.4466743,13.9428949,ST,CZ
 "Myštice,Vahlovice",49.4464645,13.9437017,ST,CZ
-Na Beránku,49.99759,14.4286757,AB,CZ
-"Praha,Na Beránku",49.99759,14.4286757,AB,CZ
+Na Beránku,49.99769,14.4290371,AB,CZ
+"Praha,Na Beránku",49.99769,14.4290371,AB,CZ
 Na Beránku,49.9978333,14.42951,AB,CZ
 "Praha,Na Beránku",49.9978333,14.42951,AB,CZ
 Na Blanici,50.03701,14.5832272,AB,CZ
@@ -9293,8 +9359,12 @@ Na Groši,50.0530472,14.5241919,AB,CZ
 "Praha,Na Groši",50.0530472,14.5241919,AB,CZ
 Na Havránce,50.0065346,14.4101839,AB,CZ
 "Praha,Na Havránce",50.0065346,14.4101839,AB,CZ
+Na Havránce,50.00645,14.4099169,AB,CZ
+"Praha,Na Havránce",50.00645,14.4099169,AB,CZ
 Na Havránce,50.0060463,14.4097786,AB,CZ
 "Praha,Na Havránce",50.0060463,14.4097786,AB,CZ
+Na Havránce,50.006012,14.4094267,AB,CZ
+"Praha,Na Havránce",50.006012,14.4094267,AB,CZ
 Na Homoli,50.0763245,14.5303459,AB,CZ
 "Praha,Na Homoli",50.0763245,14.5303459,AB,CZ
 Na Homoli,50.0761375,14.5306692,AB,CZ
@@ -9327,10 +9397,6 @@ Na Knížecí,50.06852,14.4064989,AB,CZ
 "Praha,Na Knížecí",50.06852,14.4064989,AB,CZ
 Na Knížecí,50.0674667,14.4069614,AB,CZ
 "Praha,Na Knížecí",50.0674667,14.4069614,AB,CZ
-Na Knížecí,50.0684166,14.4046612,AB,CZ
-"Praha,Na Knížecí",50.0684166,14.4046612,AB,CZ
-Na Knížecí,50.0684738,14.4050789,AB,CZ
-"Praha,Na Knížecí",50.0684738,14.4050789,AB,CZ
 Na Knížecí,50.0692,14.4052629,AB,CZ
 "Praha,Na Knížecí",50.0692,14.4052629,AB,CZ
 Na Knížecí,50.0688667,14.4044075,AB,CZ
@@ -9339,8 +9405,6 @@ Na Knížecí,50.068737,14.4041519,AB,CZ
 "Praha,Na Knížecí",50.068737,14.4041519,AB,CZ
 Na Knížecí,50.06861,14.404253,AB,CZ
 "Praha,Na Knížecí",50.06861,14.404253,AB,CZ
-Na Knížecí,50.06913,14.4049139,AB,CZ
-"Praha,Na Knížecí",50.06913,14.4049139,AB,CZ
 Na Košíku,50.04713,14.51497,AB,CZ
 "Praha,Na Košíku",50.04713,14.51497,AB,CZ
 Na Košíku,50.0470848,14.5155573,AB,CZ
@@ -9415,8 +9479,6 @@ Na Pískách,50.09869,14.3694534,AB,CZ
 "Praha,Na Pískách",50.09869,14.3694534,AB,CZ
 Na Pískách,50.09824,14.3680162,AB,CZ
 "Praha,Na Pískách",50.09824,14.3680162,AB,CZ
-Na Pískách,50.0985336,14.3689175,AB,CZ
-"Praha,Na Pískách",50.0985336,14.3689175,AB,CZ
 Na Plácku,49.9659,14.394352,AB,CZ
 "Praha,Na Plácku",49.9659,14.394352,AB,CZ
 Na Plácku,49.9662323,14.3945293,AB,CZ
@@ -9439,8 +9501,6 @@ Na Santince,50.10702,14.3885841,AB,CZ
 "Praha,Na Santince",50.10702,14.3885841,AB,CZ
 Na Santince,50.10687,14.38875,AB,CZ
 "Praha,Na Santince",50.10687,14.38875,AB,CZ
-Na Schůdkách,50.0019569,14.4059849,AB,CZ
-"Praha,Na Schůdkách",50.0019569,14.4059849,AB,CZ
 Na Sklonku,50.06687,14.36382,AB,CZ
 "Praha,Na Sklonku",50.06687,14.36382,AB,CZ
 Na Sklonku,50.0668678,14.3646336,AB,CZ
@@ -9469,6 +9529,10 @@ Na Strži,50.0431976,14.4396677,AB,CZ
 "Praha,Na Strži",50.0431976,14.4396677,AB,CZ
 Na Strži,50.0440025,14.4392109,AB,CZ
 "Praha,Na Strži",50.0440025,14.4392109,AB,CZ
+Na Svěcence,50.10063,14.6118374,AB,CZ
+"Praha,Na Svěcence",50.10063,14.6118374,AB,CZ
+Na Svěcence,50.1013145,14.6117325,AB,CZ
+"Praha,Na Svěcence",50.1013145,14.6117325,AB,CZ
 Na Šabatce,49.98876,14.4086332,AB,CZ
 "Praha,Na Šabatce",49.98876,14.4086332,AB,CZ
 Na Šabatce,49.9896126,14.409358,AB,CZ
@@ -9533,12 +9597,10 @@ Načeradec,49.6098976,14.9056892,BN,CZ
 "Načeradec,Dolní Lhota",49.580616,14.9625912,BN,CZ
 "Načeradec,Horní Lhota",49.59533,14.9516239,BN,CZ
 "Načeradec,Horní Lhota",49.5950127,14.950386,BN,CZ
-"Načeradec,Horní Lhota",49.59476,14.9522743,BN,CZ
-"Načeradec,Horní Lhota,u váhy",49.5946159,14.9564428,BN,CZ
+"Načeradec,Horní Lhota",49.5947456,14.9504881,BN,CZ
 "Načeradec,Horní Lhota,u váhy",49.5947647,14.956665,BN,CZ
 "Načeradec,Jizbice",49.586174,14.92217,BN,CZ
 "Načeradec,Jizbice",49.58619,14.9222918,BN,CZ
-"Načeradec,Novotinky",49.58383,14.9694519,BN,CZ
 "Načeradec,Novotinky",49.5838051,14.9695559,BN,CZ
 "Načeradec,Olešná",49.6056061,14.9079151,BN,CZ
 "Načeradec,Olešná",49.6057,14.9080162,BN,CZ
@@ -9693,8 +9755,10 @@ Nádraží Holešovice,50.10808,14.4408741,AB,CZ
 "Praha,Nádraží Holešovice",50.10808,14.4408741,AB,CZ
 Nádraží Holešovice,50.1088142,14.4398546,AB,CZ
 "Praha,Nádraží Holešovice",50.1088142,14.4398546,AB,CZ
-Nádraží Holešovice,50.10844,14.4409113,AB,CZ
-"Praha,Nádraží Holešovice",50.10844,14.4409113,AB,CZ
+Nádraží Holešovice,50.10866,14.4408712,AB,CZ
+"Praha,Nádraží Holešovice",50.10866,14.4408712,AB,CZ
+Nádraží Holešovice,50.10844,14.4409189,AB,CZ
+"Praha,Nádraží Holešovice",50.10844,14.4409189,AB,CZ
 Nádraží Holešovice,50.1100044,14.4377356,AB,CZ
 "Praha,Nádraží Holešovice",50.1100044,14.4377356,AB,CZ
 Nádraží Holešovice,50.1098366,14.4372349,AB,CZ
@@ -9743,10 +9807,6 @@ Nádraží Klánovice-sever,50.0877571,14.6654758,AB,CZ
 "Praha,Nádraží Klánovice-sever",50.0877571,14.6654758,AB,CZ
 Nádraží Klánovice-sever,50.0879173,14.6655455,AB,CZ
 "Praha,Nádraží Klánovice-sever",50.0879173,14.6655455,AB,CZ
-Nádraží Krč,50.0359077,14.4438257,AB,CZ
-"Praha,Nádraží Krč",50.0359077,14.4438257,AB,CZ
-Nádraží Krč,50.0346947,14.4438944,AB,CZ
-"Praha,Nádraží Krč",50.0346947,14.4438944,AB,CZ
 Nádraží Kyje,50.0973625,14.5429411,AB,CZ
 "Praha,Nádraží Kyje",50.0973625,14.5429411,AB,CZ
 Nádraží Kyje,50.0974846,14.5425339,AB,CZ
@@ -9763,12 +9823,10 @@ Nádraží Modřany,50.00458,14.403307,AB,CZ
 "Praha,Nádraží Modřany",50.00458,14.403307,AB,CZ
 Nádraží Modřany,50.00394,14.4033718,AB,CZ
 "Praha,Nádraží Modřany",50.00394,14.4033718,AB,CZ
-Nádraží Modřany,50.0040245,14.4036551,AB,CZ
-"Praha,Nádraží Modřany",50.0040245,14.4036551,AB,CZ
-Nádraží Modřany,50.004158,14.4037457,AB,CZ
-"Praha,Nádraží Modřany",50.004158,14.4037457,AB,CZ
-Nádraží Modřany,50.0023346,14.4027967,AB,CZ
-"Praha,Nádraží Modřany",50.0023346,14.4027967,AB,CZ
+Nádraží Modřany,50.00384,14.4036255,AB,CZ
+"Praha,Nádraží Modřany",50.00384,14.4036255,AB,CZ
+Nádraží Modřany,50.003933,14.4039593,AB,CZ
+"Praha,Nádraží Modřany",50.003933,14.4039593,AB,CZ
 Nádraží Podbaba,50.1127129,14.3940735,AB,CZ
 "Praha,Nádraží Podbaba",50.1127129,14.3940735,AB,CZ
 Nádraží Podbaba,50.11116,14.3940353,AB,CZ
@@ -9831,8 +9889,6 @@ Nádraží Veleslavín,50.0961571,14.3488684,AB,CZ
 "Praha,Nádraží Veleslavín",50.0961571,14.3488684,AB,CZ
 Nádraží Veleslavín,50.0955658,14.3477917,AB,CZ
 "Praha,Nádraží Veleslavín",50.0955658,14.3477917,AB,CZ
-Nádraží Veleslavín,50.0955772,14.3450384,AB,CZ
-"Praha,Nádraží Veleslavín",50.0955772,14.3450384,AB,CZ
 Nádraží Velká Chuchle,50.01145,14.3891,AB,CZ
 "Praha,Nádraží Velká Chuchle",50.01145,14.3891,AB,CZ
 Nádraží Velká Chuchle,50.0114,14.389184,AB,CZ
@@ -9861,6 +9917,10 @@ Nákladové nádraží Žižkov,50.0849724,14.4704285,AB,CZ
 "Praha,Nákladové nádraží Žižkov",50.0849724,14.4704285,AB,CZ
 Nákladové nádraží Žižkov,50.08563,14.470274,AB,CZ
 "Praha,Nákladové nádraží Žižkov",50.08563,14.470274,AB,CZ
+Nákladové nádraží Žižkov,50.0841331,14.4687729,AB,CZ
+"Praha,Nákladové nádraží Žižkov",50.0841331,14.4687729,AB,CZ
+Nákladové nádraží Žižkov,50.0841866,14.4698277,AB,CZ
+"Praha,Nákladové nádraží Žižkov",50.0841866,14.4698277,AB,CZ
 Nalžovice,49.6999435,14.3719807,PB,CZ
 Nalžovice,49.70009,14.3720074,PB,CZ
 "Nalžovice,Chlum",49.697525,14.3784714,PB,CZ
@@ -10056,6 +10116,8 @@ Nechvalice,49.57535,14.3973494,PB,CZ
 "Nechvalice,Bratříkovice",49.5600281,14.3930807,PB,CZ
 "Nechvalice,Bratříkovice,rozc.",49.57221,14.39191,PB,CZ
 "Nechvalice,Huštilář",49.5709457,14.4452553,PB,CZ
+"Nechvalice,Křemenice,rozc.",49.5822639,14.4038172,PB,CZ
+"Nechvalice,Křemenice,rozc.",49.5822372,14.4039259,PB,CZ
 "Nechvalice,Libčice",49.57333,14.4019327,PB,CZ
 "Nechvalice,Libčice",49.5731354,14.4020176,PB,CZ
 "Nechvalice,Mokřany",49.5689621,14.4079809,PB,CZ
@@ -10066,7 +10128,8 @@ Nechvalice,49.57535,14.3973494,PB,CZ
 "Nelahozeves,Lešany,dolní resort",50.2574463,14.2915049,ME,CZ
 "Nelahozeves,Lešany,rozc.",50.25682,14.29698,ME,CZ
 "Nelahozeves,Lešany,rozc.",50.25686,14.29657,ME,CZ
-"Nelahozeves,u kaštanu",50.27901,14.3119059,ME,CZ
+"Nelahozeves,u kaštanu",50.2809,14.31477,ME,CZ
+"Nelahozeves,u kaštanu",50.28119,14.3148794,ME,CZ
 "Nelahozeves,u nadjezdu",50.267128,14.30282,ME,CZ
 "Nelahozeves,u nadjezdu",50.26674,14.3029881,ME,CZ
 "Nelahozeves,u starého mostu",50.27591,14.30949,ME,CZ
@@ -10096,6 +10159,8 @@ Nemocnice Bubeneč,50.10777,14.4016333,AB,CZ
 "Praha,Nemocnice Bubeneč",50.10777,14.4016333,AB,CZ
 Nemocnice Bubeneč,50.1077347,14.4021168,AB,CZ
 "Praha,Nemocnice Bubeneč",50.1077347,14.4021168,AB,CZ
+Nemocnice Bulovka,50.11568,14.463954,AB,CZ
+"Praha,Nemocnice Bulovka",50.11568,14.463954,AB,CZ
 Nemocnice Bulovka - gynekologie,50.1161,14.4601192,AB,CZ
 "Praha,Nemocnice Bulovka - gynekologie",50.1161,14.4601192,AB,CZ
 Nemocnice Bulovka - onkologie,50.1169167,14.4627695,AB,CZ
@@ -10138,8 +10203,6 @@ Nemocnice Vinohrady,50.07662,14.4754963,AB,CZ
 "Praha,Nemocnice Vinohrady",50.07662,14.4754963,AB,CZ
 Nemocnice Vinohrady,50.07679,14.4755363,AB,CZ
 "Praha,Nemocnice Vinohrady",50.07679,14.4755363,AB,CZ
-Nemyčeves,50.3862457,15.3677425,JC,CZ
-Nemyčeves,50.3862534,15.3676863,JC,CZ
 Nemyslovice,50.3581963,14.7632256,MB,CZ
 Nemyslovice,50.3582649,14.76329,MB,CZ
 Nemyšl,49.5141525,14.6928053,TA,CZ
@@ -10192,7 +10255,6 @@ Nepřevázka,50.377903,14.9158545,MB,CZ
 "Neratovice,Horňátky",50.24718,14.4744034,ME,CZ
 "Neratovice,III.ZŠ",50.2547722,14.5121088,ME,CZ
 "Neratovice,III.ZŠ",50.2546425,14.51189,ME,CZ
-"Neratovice,III.ZŠ",50.2528343,14.5123692,ME,CZ
 "Neratovice,Kojetická",50.25322,14.519906,ME,CZ
 "Neratovice,Kojetická",50.2525558,14.5193615,ME,CZ
 "Neratovice,Kojetická",50.2528343,14.5194836,ME,CZ
@@ -10206,6 +10268,7 @@ Nepřevázka,50.377903,14.9158545,MB,CZ
 "Neratovice,Lobkovice,V Lukách",50.2489929,14.5361948,ME,CZ
 "Neratovice,nám.Republiky",50.2598,14.5169621,ME,CZ
 "Neratovice,nám.Republiky",50.25883,14.5176811,ME,CZ
+"Neratovice,sídliště",50.25672,14.5077858,ME,CZ
 "Neratovice,sídliště",50.2563934,14.5076141,ME,CZ
 "Neratovice,Školní",50.25485,14.51814,ME,CZ
 "Neratovice,Školní",50.2545242,14.5173292,ME,CZ
@@ -10269,16 +10332,20 @@ Neustupov,49.61509,14.6982,BN,CZ
 "Neustupov,Bořetice",49.61202,14.7099657,BN,CZ
 "Neustupov,Broumovice",49.63439,14.7074633,BN,CZ
 "Neustupov,Broumovice",49.63445,14.7074833,BN,CZ
+"Neustupov,Dolní Borek",49.58373,14.7029848,BN,CZ
 "Neustupov,Chlístov",49.5848427,14.70603,BN,CZ
 "Neustupov,Jiřetice",49.599514,14.7264509,BN,CZ
 "Neustupov,Jiřetice",49.5995827,14.7265272,BN,CZ
 "Neustupov,Jiřetice",49.5992851,14.726594,BN,CZ
 "Neustupov,Jiřetice",49.5993347,14.726716,BN,CZ
+"Neustupov,Královna",49.6252022,14.7290373,BN,CZ
+"Neustupov,Královna",49.62516,14.72893,BN,CZ
 "Neustupov,rozc.Záhoříčko",49.6028328,14.718091,BN,CZ
 "Neustupov,rozc.Záhoříčko",49.6028976,14.7181263,BN,CZ
 "Neustupov,Sedlečko",49.60568,14.7142973,BN,CZ
 "Neustupov,Sedlečko",49.60571,14.7144184,BN,CZ
 "Neustupov,Vlčkovice",49.6308975,14.7146244,BN,CZ
+"Neustupov,Vlčkovice",49.6311,14.7143555,BN,CZ
 Nevanova,50.0660553,14.3115215,AB,CZ
 "Praha,Nevanova",50.0660553,14.3115215,AB,CZ
 Nevanova,50.0663147,14.3111677,AB,CZ
@@ -10329,25 +10396,31 @@ Neveklov,49.7529,14.533823,BN,CZ
 "Neveklov,rozc.Nouze",49.76135,14.488204,BN,CZ
 "Neveklov,rozc.Prchovka",49.78142,14.5237188,BN,CZ
 "Neveklov,rozc.Prchovka",49.7814827,14.5232325,BN,CZ
+"Neveklov,Spolí",49.74584,14.5175467,BN,CZ
+"Neveklov,Spolí",49.7457771,14.5177965,BN,CZ
 "Neveklov,Tloskov",49.76004,14.5278149,BN,CZ
 "Neveklov,Tloskov",49.76004,14.5275507,BN,CZ
 "Neveklov,Tloskov,SÚS",49.76569,14.5260448,BN,CZ
 "Neveklov,Tloskov,SÚS",49.764637,14.5257015,BN,CZ
 "Neveklov,Zádolí",49.7334976,14.5094566,BN,CZ
 "Neveklov,Zádolí",49.7334175,14.5097208,BN,CZ
+"Neveklov,Zádolí,rozc.",49.7369423,14.5077848,BN,CZ
+"Neveklov,Zádolí,rozc.",49.736805,14.5079117,BN,CZ
 "Neveklov,Zavadilka",49.73992,14.5353346,BN,CZ
 "Neveklov,Zavadilka",49.7399139,14.5355988,BN,CZ
 Neveklovice,50.5715637,14.9486208,MB,CZ
 Neveklovice,50.57153,14.9485,MB,CZ
-Newtonova,50.0319862,14.5476942,AB,CZ
-"Praha,Newtonova",50.0319862,14.5476942,AB,CZ
-Newtonova,50.0317,14.5480595,AB,CZ
-"Praha,Newtonova",50.0317,14.5480595,AB,CZ
+Newtonova,50.0350838,14.5518675,AB,CZ
+"Praha,Newtonova",50.0350838,14.5518675,AB,CZ
+Newtonova,50.03505,14.5519838,AB,CZ
+"Praha,Newtonova",50.03505,14.5519838,AB,CZ
 Nezabudice,50.0125237,13.8200769,RA,CZ
 Nezabudice,50.012413,13.8201027,RA,CZ
 "Nezabudice,přívoz",50.0134773,13.8292332,RA,CZ
 "Nezabudice,přívoz",50.0133324,13.8295164,RA,CZ
 "Nezabudice,U Rozvědčíka",50.0048981,13.8212242,RA,CZ
+"Nezabylice,Na seníku",50.42232,13.4729042,CV,CZ
+"Nezabylice,Na seníku",50.42238,13.4730844,CV,CZ
 Nezvěstice,49.63991,13.5212908,PM,CZ
 Nezvěstice,49.63979,13.5212955,PM,CZ
 "Nezvěstice,garáž ČSAD",49.64341,13.5117874,PM,CZ
@@ -10426,7 +10499,6 @@ Nová Ves u Chotěboře,49.75509,15.6479931,HB,CZ
 "Nová Ves,Miřejovice,most",50.28135,14.3159,ME,CZ
 "Nová Ves,Miřejovice,most",50.2809372,14.3159,ME,CZ
 "Nová Ves,Mlýnice",50.84646,15.0319033,LI,CZ
-"Nová Ves,Mlýnice",50.8469429,15.0318995,LI,CZ
 "Nová Ves,Nové Ouholice",50.3028145,14.31685,ME,CZ
 "Nová Ves,Nové Ouholice",50.3027,14.3165331,ME,CZ
 "Nová Ves,Nové Ouholice,u Havlínů",50.3034172,14.3176832,ME,CZ
@@ -10478,30 +10550,10 @@ Nové Letňany,50.14093,14.5209522,AB,CZ
 "Praha,Nové Letňany",50.14093,14.5209522,AB,CZ
 "Nové Město p.Smrkem,Hajniště,pož.zbroj.",50.9311829,15.1989126,LI,CZ
 "Nové Město pod Smrkem,Nové Město p.Smrkem,Hajniště,pož.zbroj.",50.9311829,15.1989126,LI,CZ
-"Nové Město p.Smrkem,Hajniště,pož.zbroj.",50.9311333,15.1989393,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Hajniště,pož.zbroj.",50.9311333,15.1989393,LI,CZ
-"Nové Město p.Smrkem,Ludvíkov,Jednota",50.9115753,15.2087059,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkov,Jednota",50.9115753,15.2087059,LI,CZ
-"Nové Město p.Smrkem,Ludvíkov,Jednota",50.9116058,15.20864,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkov,Jednota",50.9116058,15.20864,LI,CZ
-"Nové Město p.Smrkem,Ludvíkov,křiž.",50.91638,15.2079821,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkov,křiž.",50.91638,15.2079821,LI,CZ
-"Nové Město p.Smrkem,Ludvíkov,křiž.",50.91643,15.2077723,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkov,křiž.",50.91643,15.2077723,LI,CZ
-"Nové Město p.Smrkem,Ludvíkovská",50.9219627,15.22338,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkovská",50.9219627,15.22338,LI,CZ
-"Nové Město p.Smrkem,Ludvíkovská",50.9218674,15.2233829,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Ludvíkovská",50.9218674,15.2233829,LI,CZ
 "Nové Město p.Smrkem,Na Výsluní",50.9317,15.2228966,LI,CZ
 "Nové Město pod Smrkem,Nové Město p.Smrkem,Na Výsluní",50.9317,15.2228966,LI,CZ
 "Nové Město p.Smrkem,nám.",50.9254837,15.2292566,LI,CZ
 "Nové Město pod Smrkem,Nové Město p.Smrkem,nám.",50.9254837,15.2292566,LI,CZ
-"Nové Město p.Smrkem,nám.",50.9250641,15.2293386,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,nám.",50.9250641,15.2293386,LI,CZ
-"Nové Město p.Smrkem,Přebytek",50.89916,15.2003355,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Přebytek",50.89916,15.2003355,LI,CZ
-"Nové Město p.Smrkem,Přebytek",50.8992538,15.2007675,LI,CZ
-"Nové Město pod Smrkem,Nové Město p.Smrkem,Přebytek",50.8992538,15.2007675,LI,CZ
 Nové náměstí,50.0311,14.5993509,AB,CZ
 "Praha,Nové náměstí",50.0311,14.5993509,AB,CZ
 Nové náměstí,50.0321426,14.5981321,AB,CZ
@@ -10634,11 +10686,11 @@ Nový Knín,49.78825,14.293128,PB,CZ
 "Nový Knín,Kozí Hory,Besídka",49.767498,14.26428,PB,CZ
 "Nový Knín,Libčice",49.7548676,14.3086233,PB,CZ
 "Nový Knín,mlýn",49.78231,14.2766476,PB,CZ
-"Nový Knín,Pod Sady",49.7874641,14.2874012,PB,CZ
 "Nový Knín,sokolovna",49.7924347,14.2907734,PB,CZ
 "Nový Knín,sokolovna",49.79261,14.2904234,PB,CZ
 "Nový Knín,Starý Knín",49.7878456,14.2819138,PB,CZ
 "Nový Knín,Starý Knín",49.78786,14.2816639,PB,CZ
+"Nový Knín,Starý Knín Na Vyšehradě",49.78494,14.2859144,PB,CZ
 "Nový Knín,Sudovice",49.78676,14.3075447,PB,CZ
 "Nový Knín,Sudovice",49.7866936,14.30779,PB,CZ
 Nový Prosek,50.1209526,14.5039673,AB,CZ
@@ -10825,10 +10877,10 @@ Obchodní centrum Zličín,50.0495529,14.29667,AB,CZ
 "Praha,Obchodní centrum Zličín",50.0495529,14.29667,AB,CZ
 Obchodní centrum Zličín,50.0504227,14.29783,AB,CZ
 "Praha,Obchodní centrum Zličín",50.0504227,14.29783,AB,CZ
-Obchodní náměstí,50.0046043,14.4045143,AB,CZ
-"Praha,Obchodní náměstí",50.0046043,14.4045143,AB,CZ
-Obchodní náměstí,50.0048561,14.4047327,AB,CZ
-"Praha,Obchodní náměstí",50.0048561,14.4047327,AB,CZ
+Obchodní náměstí,50.00467,14.4043274,AB,CZ
+"Praha,Obchodní náměstí",50.00467,14.4043274,AB,CZ
+Obchodní náměstí,50.00499,14.404644,AB,CZ
+"Praha,Obchodní náměstí",50.00499,14.404644,AB,CZ
 Obora Hvězda,50.07827,14.3415661,AB,CZ
 "Praha,Obora Hvězda",50.07827,14.3415661,AB,CZ
 Obora Hvězda,50.0781059,14.340642,AB,CZ
@@ -10897,10 +10949,9 @@ Odlehlá,50.0982,14.481534,AB,CZ
 "Praha,Odlehlá",50.0982,14.481534,AB,CZ
 Odlehlá,50.0986328,14.4821339,AB,CZ
 "Praha,Odlehlá",50.0986328,14.4821339,AB,CZ
-"Odolena Voda,Dolínek",50.2260056,14.4200964,PH,CZ
-"Odolena Voda,Dolínek",50.2262726,14.4202223,PH,CZ
+"Odolena Voda,Dolínek",50.2256775,14.4215689,PH,CZ
+"Odolena Voda,Dolínek",50.22562,14.42174,PH,CZ
 "Odolena Voda,Dolínek,Vodolská",50.22782,14.4211378,PH,CZ
-"Odolena Voda,Dolínek,Vodolská",50.227787,14.4209652,PH,CZ
 "Odolena Voda,Dolní náměstí",50.23331,14.41124,PH,CZ
 "Odolena Voda,Dolní náměstí",50.23307,14.411253,PH,CZ
 "Odolena Voda,Ke Stadionu",50.2261925,14.41037,PH,CZ
@@ -11019,8 +11070,8 @@ Oleška,49.97291,14.9139519,PH,CZ
 "Oleška,rozc.Krymlov",49.9698944,14.9326925,PH,CZ
 "Oleška,rozc.Krymlov",49.97019,14.9311934,PH,CZ
 "Oleška,rozc.Krymlov",49.969326,14.9319658,PH,CZ
-Olešná,49.7807541,13.8095951,BE,CZ
-Olešná,49.7809067,13.8095217,BE,CZ
+Olešná,49.78082,13.809268,BE,CZ
+Olešná,49.78106,13.8092356,BE,CZ
 Olešná,50.12853,13.6967916,RA,CZ
 Olešná,50.12865,13.6970186,RA,CZ
 "Olešná,Kokrdy",50.1200943,13.71364,RA,CZ
@@ -11039,6 +11090,10 @@ Olgy Havlové,50.0875244,14.4776545,AB,CZ
 "Praha,Olgy Havlové",50.0875244,14.4776545,AB,CZ
 Olovnice,50.23492,14.2418194,ME,CZ
 Olovnice,50.2350922,14.241663,ME,CZ
+Olšanská,50.0834236,14.46454,AB,CZ
+"Praha,Olšanská",50.0834236,14.46454,AB,CZ
+Olšanská,50.083477,14.4653978,AB,CZ
+"Praha,Olšanská",50.083477,14.4653978,AB,CZ
 Olšanské hřbitovy,50.07814,14.4664564,AB,CZ
 "Praha,Olšanské hřbitovy",50.07814,14.4664564,AB,CZ
 Olšanské hřbitovy,50.0781136,14.4673481,AB,CZ
@@ -11236,10 +11291,10 @@ Ostředek,49.83449,14.8302307,BN,CZ
 Ostředek,49.83478,14.8310642,BN,CZ
 "Ostředek,Mžižovice",49.8343544,14.8217716,BN,CZ
 "Ostředek,Mžižovice",49.834446,14.821702,BN,CZ
-"Ostředek,Mžižovice",49.83429,14.8245821,BN,CZ
-"Ostředek,Mžižovice",49.8343544,14.8243151,BN,CZ
 "Ostředek,Třemošnice",49.8176651,14.8668461,BN,CZ
 "Ostředek,Třemošnice",49.8178024,14.8669167,BN,CZ
+Otakara Vrby,50.0766029,14.6033554,AB,CZ
+"Praha,Otakara Vrby",50.0766029,14.6033554,AB,CZ
 Otakarova,50.06549,14.4401016,AB,CZ
 "Praha,Otakarova",50.06549,14.4401016,AB,CZ
 Otakarova,50.0656662,14.4408512,AB,CZ
@@ -11250,11 +11305,6 @@ Otínská,49.98234,14.3557835,AB,CZ
 "Praha,Otínská",49.98234,14.3557835,AB,CZ
 Otmíče,49.8676872,13.9477425,BE,CZ
 Otmíče,49.86779,13.9476013,BE,CZ
-Otročín,50.03203,12.891777,KV,CZ
-Otročín,50.0321922,12.8919268,KV,CZ
-"Otročín,Brť",50.0444336,12.8914337,KV,CZ
-"Otročín,žel.st.",50.0384445,12.888257,KV,CZ
-"Otročín,žel.st.",50.0384445,12.8883715,KV,CZ
 "Otročiněves,I",49.97571,13.9749155,BE,CZ
 "Otročiněves,I",49.975872,13.9747725,BE,CZ
 "Otročiněves,Krušná Hora",49.9828033,13.9576988,BE,CZ
@@ -11303,8 +11353,8 @@ Pacoldova vápenka,50.014183,14.3729267,AB,CZ
 "Praha,Pacoldova vápenka",50.014183,14.3729267,AB,CZ
 Pacoldova vápenka,50.01423,14.3732376,AB,CZ
 "Praha,Pacoldova vápenka",50.01423,14.3732376,AB,CZ
-"Pacov,aut.nádr.",49.4700966,15.0035591,PE,CZ
-"Pacov,aut.nádr.",49.4700851,15.0036955,PE,CZ
+"Pacov,aut.nádr.",49.46938,15.0033331,PE,CZ
+"Pacov,aut.nádr.",49.4698753,15.0036411,PE,CZ
 "Pacov,Hrádek SOMPO",49.4942474,15.0323448,PE,CZ
 "Pacov,Hrádek statek",49.49187,15.0255213,PE,CZ
 "Pacov,Hrádek statek",49.4918556,15.0256491,PE,CZ
@@ -11339,10 +11389,6 @@ Palmovka,50.1045036,14.47317,AB,CZ
 "Praha,Palmovka",50.1045036,14.47317,AB,CZ
 Palmovka,50.104248,14.4756622,AB,CZ
 "Praha,Palmovka",50.104248,14.4756622,AB,CZ
-Palmovka,50.102005,14.4749975,AB,CZ
-"Praha,Palmovka",50.102005,14.4749975,AB,CZ
-Palmovka,50.1021957,14.4753265,AB,CZ
-"Praha,Palmovka",50.1021957,14.4753265,AB,CZ
 Palmovka,50.1045837,14.4753036,AB,CZ
 "Praha,Palmovka",50.1045837,14.4753036,AB,CZ
 Palmovka,50.10488,14.47615,AB,CZ
@@ -11355,8 +11401,8 @@ Palouček,50.06186,14.4376,AB,CZ
 "Praha,Palouček",50.06186,14.4376,AB,CZ
 Palouček,50.0611267,14.4368191,AB,CZ
 "Praha,Palouček",50.0611267,14.4368191,AB,CZ
-Panenské Břežany,50.2143326,14.4416876,PH,CZ
-Panenské Břežany,50.2138176,14.4407921,PH,CZ
+Panenské Břežany,50.214653,14.4403048,PH,CZ
+Panenské Břežany,50.214325,14.4407368,PH,CZ
 "Panenské Břežany,zámek",50.2116852,14.4367075,PH,CZ
 "Panenské Břežany,zámek",50.2114258,14.4364481,PH,CZ
 Panenský Týnec,50.29489,13.9166842,LN,CZ
@@ -11375,10 +11421,6 @@ Pankrác,50.0514336,14.4396391,AB,CZ
 "Praha,Pankrác",50.0514336,14.4396391,AB,CZ
 Pankrác,50.0524979,14.439106,AB,CZ
 "Praha,Pankrác",50.0524979,14.439106,AB,CZ
-Pankrác,50.04897,14.4403076,AB,CZ
-"Praha,Pankrác",50.04897,14.4403076,AB,CZ
-Pankrác,50.04914,14.4400558,AB,CZ
-"Praha,Pankrác",50.04914,14.4400558,AB,CZ
 Pankrác,50.0509949,14.4402924,AB,CZ
 "Praha,Pankrác",50.0509949,14.4402924,AB,CZ
 Pankrác,50.0506973,14.4404306,AB,CZ
@@ -11419,6 +11461,7 @@ Pašinka,49.99639,15.18621,KO,CZ
 "Pátek,u hřiště",50.1608772,15.1567335,NB,CZ
 "Pátek,u hřiště",50.1608543,15.1565323,NB,CZ
 "Pátek,u váhy",50.1687126,15.1557217,NB,CZ
+"Pátek,u váhy",50.167923,15.1565247,NB,CZ
 Pavelkova,50.0,14.4279337,AB,CZ
 "Praha,Pavelkova",50.0,14.4279337,AB,CZ
 Pavelkova,50.0,14.4267673,AB,CZ
@@ -11636,7 +11679,6 @@ Petržílova,49.9989662,14.4227,AB,CZ
 "Praha,Petržílova",49.9989662,14.4227,AB,CZ
 Petříkov,49.92684,14.6154213,PH,CZ
 Petříkov,49.92674,14.6156206,PH,CZ
-Petříkov,49.924202,14.6168222,PH,CZ
 "Petříkov,Radimovice",49.93633,14.6170511,PH,CZ
 "Petříkov,rozc.",49.92081,14.62176,PH,CZ
 "Petříkov,rozc.",49.92086,14.6219006,PH,CZ
@@ -11701,6 +11743,8 @@ Písková,50.0032349,14.417634,AB,CZ
 "Praha,Písková",50.0032349,14.417634,AB,CZ
 Písková Lhota,50.36731,14.878417,MB,CZ
 Písková Lhota,50.367485,14.8788242,MB,CZ
+Písková Lhota,50.1310158,15.0693245,NB,CZ
+Písková Lhota,50.1310844,15.0704365,NB,CZ
 "Písková Lhota,hl.sil.",50.37557,14.8865576,MB,CZ
 "Písková Lhota,hl.sil.",50.37538,14.8866062,MB,CZ
 "Písková Lhota,rozc.Hořátev",50.1318741,15.0607643,NB,CZ
@@ -11730,8 +11774,6 @@ Píšť,49.6031036,15.2044449,PE,CZ
 "Píšť,Vranice",49.6066322,15.2128439,PE,CZ
 Pitkovice,50.0228,14.5783339,AB,CZ
 "Praha,Pitkovice",50.0228,14.5783339,AB,CZ
-Pivovarská,50.06863,14.4092731,AB,CZ
-"Praha,Pivovarská",50.06863,14.4092731,AB,CZ
 Plaňanská,50.08206,14.5014544,AB,CZ
 "Praha,Plaňanská",50.08206,14.5014544,AB,CZ
 Plaňanská,50.082077,14.5012732,AB,CZ
@@ -11745,7 +11787,6 @@ Plaňanská,50.082077,14.5012732,AB,CZ
 "Plaňany,Poboří",50.0242958,15.0493269,KO,CZ
 "Plaňany,Poboří",50.02438,15.0494022,KO,CZ
 "Plaňany,Poboří",50.0244,15.0490465,KO,CZ
-"Plaňany,škola",50.0516,15.0294952,KO,CZ
 "Plaňany,Švermova č.p.255 (virtuální zastávka NM)",50.05025,15.0247717,KO,CZ
 "Plaňany,Tylova č.p.207 (virtuální zastávka NM)",50.0478477,15.0259008,KO,CZ
 "Plaňany,u kostela (virtuální zastávka NM)",50.0514832,15.0328455,KO,CZ
@@ -11791,10 +11832,6 @@ Plzeňka,50.0637,14.4088173,AB,CZ
 "Praha,Plzeňka",50.0637,14.4088173,AB,CZ
 Plzeňka,50.0641556,14.4084654,AB,CZ
 "Praha,Plzeňka",50.0641556,14.4084654,AB,CZ
-Plzeňka,50.06373,14.4107065,AB,CZ
-"Praha,Plzeňka",50.06373,14.4107065,AB,CZ
-Plzeňka,50.06418,14.4103985,AB,CZ
-"Praha,Plzeňka",50.06418,14.4103985,AB,CZ
 "Pňov-Předhradí,Klipec",50.07478,15.1377373,KO,CZ
 "Pňov-Předhradí,Klipec",50.07496,15.1374159,KO,CZ
 "Pňov-Předhradí,Pňov",50.0852852,15.1480093,KO,CZ
@@ -11811,12 +11848,12 @@ Pobřežní cesta,50.0341339,14.4081173,AB,CZ
 "Praha,Pobřežní cesta",50.0341339,14.4081173,AB,CZ
 Počaply,49.5379868,13.9834194,PB,CZ
 Počaply,49.538105,13.9831266,PB,CZ
-Počepice,49.59557,14.3821659,PB,CZ
-Počepice,49.59538,14.3823442,PB,CZ
-"Počepice,Oukřtalov",49.5844841,14.3790865,PB,CZ
-"Počepice,Oukřtalov",49.5844841,14.3791742,PB,CZ
+"Počepice,hřiště",49.5977,14.3835382,PB,CZ
+"Počepice,hřiště",49.5979424,14.3826733,PB,CZ
 "Počepice,Rovina",49.60207,14.4043884,PB,CZ
 "Počepice,Rovina",49.6022034,14.4046345,PB,CZ
+"Počepice,Rovina,Veselíčko",49.5891762,14.4039888,PB,CZ
+"Počepice,Rovina,Veselíčko",49.58924,14.4040918,PB,CZ
 Počeradská,50.1392555,14.4519167,AB,CZ
 "Praha,Počeradská",50.1392555,14.4519167,AB,CZ
 Počeradská,50.1392174,14.4516172,AB,CZ
@@ -11871,8 +11908,8 @@ Pod Lahovskou,49.9914551,14.36562,AB,CZ
 "Praha,Pod Lahovskou",49.9914551,14.36562,AB,CZ
 Pod Lipkami,50.07296,14.3731117,AB,CZ
 "Praha,Pod Lipkami",50.07296,14.3731117,AB,CZ
-Pod Lochkovem,50.00259,14.3504038,AB,CZ
-"Praha,Pod Lochkovem",50.00259,14.3504038,AB,CZ
+Pod Lochkovem,50.0026131,14.3504429,AB,CZ
+"Praha,Pod Lochkovem",50.0026131,14.3504429,AB,CZ
 Pod Lochkovem,50.0028725,14.350522,AB,CZ
 "Praha,Pod Lochkovem",50.0028725,14.350522,AB,CZ
 Pod Mezí,50.0269623,14.3553486,AB,CZ
@@ -11915,6 +11952,10 @@ Pod Táborem,50.0920944,14.5118637,AB,CZ
 "Praha,Pod Táborem",50.0920944,14.5118637,AB,CZ
 Pod Táborem,50.0923271,14.5121517,AB,CZ
 "Praha,Pod Táborem",50.0923271,14.5121517,AB,CZ
+Pod Trpcem,50.0172119,14.3652411,AB,CZ
+"Praha,Pod Trpcem",50.0172119,14.3652411,AB,CZ
+Pod Trpcem,50.0171356,14.3652077,AB,CZ
+"Praha,Pod Trpcem",50.0171356,14.3652077,AB,CZ
 Pod Třebešínem,50.08095,14.4858675,AB,CZ
 "Praha,Pod Třebešínem",50.08095,14.4858675,AB,CZ
 Pod Třebešínem,50.0810165,14.4854336,AB,CZ
@@ -11968,12 +12009,12 @@ Podbrdy,49.86455,14.11878,BE,CZ
 "Poděbrady,Oáza",50.1333961,15.0999384,NB,CZ
 "Poděbrady,Polabec",50.1429977,15.1025829,NB,CZ
 "Poděbrady,Polabec",50.14346,15.1027336,NB,CZ
-"Poděbrady,Přední Lhota,Hájovna",50.13754,15.0958,NB,CZ
+"Poděbrady,Přední Lhota,Hájovna",50.1376534,15.0954008,NB,CZ
 "Poděbrady,Přední Lhota,Hájovna",50.1365776,15.0958366,NB,CZ
-"Poděbrady,Přední Lhota,Hájovna",50.136837,15.0972395,NB,CZ
-"Poděbrady,Přední Lhota,Hájovna",50.137104,15.0971565,NB,CZ
-"Poděbrady,Přední Lhota,spolkový dům",50.1354752,15.091013,NB,CZ
-"Poděbrady,Přední Lhota,spolkový dům",50.1355476,15.0914726,NB,CZ
+"Poděbrady,Přední Lhota,Hájovna",50.13717,15.0975037,NB,CZ
+"Poděbrady,Přední Lhota,Hájovna",50.1369171,15.0970325,NB,CZ
+"Poděbrady,Přední Lhota,spolkový dům",50.1355171,15.0914192,NB,CZ
+"Poděbrady,Přední Lhota,spolkový dům",50.13561,15.091239,NB,CZ
 "Poděbrady,Přední Lhota,u Kopečků",50.131958,15.0868578,NB,CZ
 "Poděbrady,Přední Lhota,u Kopečků",50.1321678,15.0874414,NB,CZ
 "Poděbrady,Přední Lhota,u Kopečků",50.1334,15.0854654,NB,CZ
@@ -11994,6 +12035,7 @@ Podbrdy,49.86455,14.11878,BE,CZ
 "Poděbrady,Velké Zboží",50.1618767,15.1020069,NB,CZ
 "Poděbrady,Velké Zboží,SBD",50.1584244,15.10543,NB,CZ
 "Poděbrady,Velké Zboží,SBD",50.1585922,15.1050406,NB,CZ
+"Poděbrady,Velké Zboží,žel.zast.",50.1642151,15.1009979,NB,CZ
 "Poděbrady,Velké Zboží,žel.zast.",50.16414,15.100771,NB,CZ
 "Poděbrady,žel.st.",50.148838,15.1243582,NB,CZ
 "Poděbrady,žel.st.",50.14867,15.1246042,NB,CZ
@@ -12046,8 +12088,6 @@ Podlužanská,50.0798531,14.6493149,AB,CZ
 "Praha,Podlužanská",50.0798531,14.6493149,AB,CZ
 Podlužanská,50.07978,14.6497355,AB,CZ
 "Praha,Podlužanská",50.07978,14.6497355,AB,CZ
-Podmoky,50.191433,15.231122,NB,CZ
-Podmoky,50.1915779,15.2309189,NB,CZ
 Podmoky,49.8299561,15.4386578,HB,CZ
 "Podmoky,ObÚ",50.19294,15.2339039,NB,CZ
 "Podmoky,ObÚ",50.19294,15.2338114,NB,CZ
@@ -12070,6 +12110,7 @@ Podolská vodárna,50.0584564,14.4204121,AB,CZ
 Podveky,49.82531,14.9900007,KH,CZ
 Podveky,49.8252335,14.9896326,KH,CZ
 Podveky,49.82596,14.9906273,KH,CZ
+Podveky,49.8258858,14.9906378,KH,CZ
 "Podveky,Ježovice",49.8288345,14.9879417,KH,CZ
 "Podveky,Ježovice",49.82887,14.9877577,KH,CZ
 "Podveky,Zalíbená",49.8186035,14.97689,KH,CZ
@@ -12139,8 +12180,8 @@ Poliklinika Malešice,50.08063,14.50116,AB,CZ
 "Praha,Poliklinika Malešice",50.08063,14.50116,AB,CZ
 Poliklinika Malešice,50.0801239,14.5021429,AB,CZ
 "Praha,Poliklinika Malešice",50.0801239,14.5021429,AB,CZ
-Poliklinika Mazurská,50.12746,14.4133062,AB,CZ
-"Praha,Poliklinika Mazurská",50.12746,14.4133062,AB,CZ
+Poliklinika Mazurská,50.12739,14.4147577,AB,CZ
+"Praha,Poliklinika Mazurská",50.12739,14.4147577,AB,CZ
 Poliklinika Mazurská,50.1271744,14.4137831,AB,CZ
 "Praha,Poliklinika Mazurská",50.1271744,14.4137831,AB,CZ
 Poliklinika Mazurská,50.1272659,14.4138031,AB,CZ
@@ -12197,8 +12238,6 @@ Polygrafická,50.0797157,14.5194387,AB,CZ
 "Praha,Polygrafická",50.0797157,14.5194387,AB,CZ
 Polygrafická,50.080677,14.5195313,AB,CZ
 "Praha,Polygrafická",50.080677,14.5195313,AB,CZ
-"Poniklá,pošta",50.6519432,15.4544439,SM,CZ
-"Poniklá,pošta",50.6517639,15.4545746,SM,CZ
 Popelka,50.06793,14.3849134,AB,CZ
 "Praha,Popelka",50.06793,14.3849134,AB,CZ
 Popovice,49.6956,14.7524586,BN,CZ
@@ -12216,10 +12255,6 @@ Popovice,49.6954956,14.7513046,BN,CZ
 "Popovičky,Nebřenice",49.9441833,14.6121492,PH,CZ
 "Popovičky,rozc.",49.96176,14.6009007,PH,CZ
 "Popovičky,rozc.",49.96193,14.6009207,PH,CZ
-Poříčanská,50.1056366,14.5446644,AB,CZ
-"Praha,Poříčanská",50.1056366,14.5446644,AB,CZ
-Poříčanská,50.10575,14.54446,AB,CZ
-"Praha,Poříčanská",50.10575,14.54446,AB,CZ
 "Poříčany,prodejna",50.105854,14.9179211,KO,CZ
 "Poříčany,prodejna",50.1059647,14.9179726,KO,CZ
 "Poříčany,škola",50.10842,14.9138746,KO,CZ
@@ -12230,10 +12265,6 @@ Poříčí n.Sáz.,49.8381424,14.6747761,BN,CZ
 Poříčí n.Sáz.,49.83645,14.6748686,BN,CZ
 "Poříčí n.Sáz.,rozc.Nové Městečko",49.8469124,14.6751575,BN,CZ
 "Poříčí n.Sáz.,rozc.Nové Městečko",49.84688,14.6750717,BN,CZ
-Poseč,50.03024,12.9212685,KV,CZ
-"Otročín,Poseč",50.03024,12.9212685,KV,CZ
-Poseč,50.0303268,12.9211912,KV,CZ
-"Otročín,Poseč",50.0303268,12.9211912,KV,CZ
 Postoloprty,50.35922,13.7000189,LN,CZ
 Postoloprty,50.3592339,13.6997356,LN,CZ
 "Postoloprty,Březno",50.35302,13.7141542,LN,CZ
@@ -12288,10 +12319,6 @@ Poštovka,50.06857,14.3544617,AB,CZ
 "Praha,Poštovka",50.06857,14.3544617,AB,CZ
 Poštovka,50.06848,14.3535585,AB,CZ
 "Praha,Poštovka",50.06848,14.3535585,AB,CZ
-Poštovka,50.06838,14.353858,AB,CZ
-"Praha,Poštovka",50.06838,14.353858,AB,CZ
-Poštovka,50.068676,14.3540354,AB,CZ
-"Praha,Poštovka",50.068676,14.3540354,AB,CZ
 Poštovská,50.1106224,14.5090723,AB,CZ
 "Praha,Poštovská",50.1106224,14.5090723,AB,CZ
 Poštovská,50.11056,14.5094738,AB,CZ
@@ -12380,7 +12407,6 @@ Prebslova,50.16808,14.522378,AB,CZ
 Prebslova,50.16693,14.5228376,AB,CZ
 "Praha,Prebslova",50.16693,14.5228376,AB,CZ
 Prodašice,50.35,15.116663,MB,CZ
-Prodašice,50.35011,15.1165123,MB,CZ
 "Prodašice,křižovatka",50.3486481,15.1147013,MB,CZ
 "Prodašice,křižovatka",50.3486176,15.1147909,MB,CZ
 Prosecká,50.11736,14.4971542,AB,CZ
@@ -12409,6 +12435,8 @@ Prosenická Lhota,49.6892433,14.4833908,PB,CZ
 "Prosenická Lhota,Břišejov",49.704525,14.4867792,PB,CZ
 "Prosenická Lhota,Klimětice",49.68471,14.5101109,PB,CZ
 "Prosenická Lhota,Klimětice",49.6847763,14.5099716,PB,CZ
+"Prosenická Lhota,Luhy",49.6771,14.48862,PB,CZ
+"Prosenická Lhota,Luhy",49.6770325,14.4884949,PB,CZ
 "Prosenická Lhota,Prosenice",49.69406,14.4815321,PB,CZ
 "Prosenická Lhota,Prosenice",49.69413,14.4814482,PB,CZ
 "Prosenická Lhota,Suchdol",49.70044,14.495533,PB,CZ
@@ -12472,8 +12500,8 @@ Předboj,50.22601,14.4779911,PH,CZ
 "Předboj,rozc.",50.2240448,14.4951353,PH,CZ
 "Předboj,u rybníka",50.22513,14.4729242,PH,CZ
 "Předboj,u rybníka",50.2245941,14.4725485,PH,CZ
-Předměřice n.Jiz.,50.2560921,14.7811413,MB,CZ
-Předměřice n.Jiz.,50.2559128,14.7811842,MB,CZ
+Předměřice n.Jiz.,50.25436,14.7801714,MB,CZ
+Předměřice n.Jiz.,50.2538147,14.7795305,MB,CZ
 "Předměřice n.Jiz.,Kačov",50.2688,14.778367,MB,CZ
 "Předměřice n.Jiz.,Kačov",50.2688446,14.7783089,MB,CZ
 "Předměřice n.Jiz.,u kostela",50.2556953,14.7824183,MB,CZ
@@ -12590,6 +12618,7 @@ Příborská,50.1313858,14.51113,AB,CZ
 "Příbram,Březové Hory,stadion",49.6783867,13.9765806,PB,CZ
 "Příbram,Březové Hory,stadion",49.6782074,13.9766121,PB,CZ
 "Příbram,Bytíz",49.6809959,14.0716095,PB,CZ
+"Příbram,Bytíz,šachta",49.6833878,14.0718136,PB,CZ
 "Příbram,Bytíz,věznice",49.6874123,14.0693254,PB,CZ
 "Příbram,Československé armády",49.685482,14.0064888,PB,CZ
 "Příbram,Československé armády",49.6880035,14.0060911,PB,CZ
@@ -12693,8 +12722,8 @@ Příborská,50.1313858,14.51113,AB,CZ
 "Příbram,Šachetní",49.67432,13.9805031,PB,CZ
 "Příbram,Školní",49.67289,13.9969091,PB,CZ
 "Příbram,Školní",49.6725845,13.9967489,PB,CZ
-"Příbram,Školní kruhový objezd",49.670723,13.9926033,PB,CZ
-"Příbram,Školní kruhový objezd",49.6707,13.9929228,PB,CZ
+"Příbram,Školní kruhový objezd",49.67081,13.992734,PB,CZ
+"Příbram,Školní kruhový objezd",49.6709671,13.9933281,PB,CZ
 "Příbram,u Míků",49.68207,14.0327063,PB,CZ
 "Příbram,u Míků",49.68189,14.03264,PB,CZ
 "Příbram,Velkosklady",49.70469,13.9935093,PB,CZ
@@ -12712,8 +12741,8 @@ Příborská,50.1313858,14.51113,AB,CZ
 "Příbram,Zdaboř,nemocnice",49.6733856,13.9907055,PB,CZ
 "Příbram,Zdaboř,u Pletánků",49.6683235,13.9897852,PB,CZ
 "Příbram,Zdaboř,u Pletánků",49.6681366,13.9899006,PB,CZ
-"Příbram,Zdaboř,Žežická",49.670536,13.9917068,PB,CZ
-"Příbram,Zdaboř,Žežická",49.67067,13.9917593,PB,CZ
+"Příbram,Zdaboř,Žežická",49.67061,13.9916143,PB,CZ
+"Příbram,Zdaboř,Žežická",49.6707649,13.9916458,PB,CZ
 "Příbram,Žežice",49.6514053,13.9952593,PB,CZ
 "Příbram,Žežice,u křížku",49.6560974,13.9972124,PB,CZ
 "Příbram,Žežice,u křížku",49.6560745,13.9974346,PB,CZ
@@ -12807,10 +12836,6 @@ Psohlavců,50.0266,14.4169168,AB,CZ
 "Praha,Psohlavců",50.0266,14.4169168,AB,CZ
 Psohlavců,50.0261841,14.4177666,AB,CZ
 "Praha,Psohlavců",50.0261841,14.4177666,AB,CZ
-"Pšov,Borek",50.0552635,13.1435452,KV,CZ
-"Pšov,Borek",50.0552368,13.1436739,KV,CZ
-"Pšov,Semtěš,rozc.0.5",50.0725136,13.1524944,KV,CZ
-"Pšov,Semtěš,rozc.0.5",50.072464,13.1523771,KV,CZ
 Pšovlky,50.1081734,13.5932465,RA,CZ
 Pšovlky,50.1081238,13.5932741,RA,CZ
 Ptice,50.05176,14.1755581,PZ,CZ
@@ -12829,7 +12854,6 @@ Pučálka,50.1122665,14.3580256,AB,CZ
 "Praha,Pučálka",50.1122665,14.3580256,AB,CZ
 Pučálka,50.11252,14.3581839,AB,CZ
 "Praha,Pučálka",50.11252,14.3581839,AB,CZ
-Pustověty,50.0544968,13.8138256,RA,CZ
 Pyšelská,50.0397835,14.499197,AB,CZ
 "Praha,Pyšelská",50.0397835,14.499197,AB,CZ
 "Pyšely,hotel Doly",49.86681,14.6603909,BN,CZ
@@ -12863,8 +12887,6 @@ Rabakov,50.38175,15.1020765,MB,CZ
 "Rabyně,Měřín,zotavovna",49.7904358,14.4186687,BN,CZ
 "Rabyně,Nedvězí",49.8056526,14.47333,BN,CZ
 "Rabyně,Nedvězí",49.8057327,14.47339,BN,CZ
-"Rabyně,Nová Rabyně",49.8101845,14.4294434,BN,CZ
-"Rabyně,Nová Rabyně",49.8103867,14.4295321,BN,CZ
 "Rabyně,Nová Rabyně",49.8094,14.4302454,BN,CZ
 "Rabyně,rozc.Blaženice",49.7920036,14.47208,BN,CZ
 "Rabyně,rozc.Blaženice",49.7920456,14.4723959,BN,CZ
@@ -12896,8 +12918,6 @@ Radíč,49.71585,14.4132919,PB,CZ
 "Radíč,rozc.Žďár",49.70688,14.3960285,PB,CZ
 "Radíč,Vestec",49.7136421,14.4090757,PB,CZ
 "Radíč,Vestec",49.71375,14.4088936,PB,CZ
-Radim,50.07202,15.0107689,KO,CZ
-Radim,50.07211,15.009944,KO,CZ
 "Radim,č.p.398 (virtuální zastávka NM)",50.0739021,15.014081,KO,CZ
 "Radim,ObÚ",50.0713768,15.0115032,KO,CZ
 "Radim,škola (virtuální zastávka NM)",50.0709572,15.0144777,KO,CZ
@@ -12972,7 +12992,7 @@ Radouňova,50.03942,14.3176146,AB,CZ
 Radouňova,50.03958,14.317441,AB,CZ
 "Praha,Radouňova",50.03958,14.317441,AB,CZ
 Radovesnice I,50.009903,15.1513767,KO,CZ
-Radovesnice I,50.00985,15.151269,KO,CZ
+Radovesnice I,50.0098076,15.1515646,KO,CZ
 Radovesnice II,50.1058426,15.3684692,KO,CZ
 Radovesnice II,50.10585,15.3682642,KO,CZ
 "Radovesnice II,Rozehnaly",50.11017,15.3874578,KO,CZ
@@ -12997,7 +13017,6 @@ Rajská zahrada,50.1069336,14.5612068,AB,CZ
 "Praha,Rajská zahrada",50.1069336,14.5612068,AB,CZ
 Rakovice,49.47203,14.0553532,PI,CZ
 Rakovice,49.47204,14.0550718,PI,CZ
-Rakovník (žel.st.),50.099514,13.7361727,RA,CZ
 "Rakovník,3.ZŠ",50.09484,13.7306328,RA,CZ
 "Rakovník,aut.st.",50.1004524,13.7334061,RA,CZ
 "Rakovník,aut.st.",50.10029,13.7340736,RA,CZ
@@ -13072,6 +13091,7 @@ Rakovník (žel.st.),50.099514,13.7361727,RA,CZ
 "Rakovník,u Vysoké brány",50.1056023,13.7330675,RA,CZ
 "Rakovník,V Jamce",50.1066055,13.7303658,RA,CZ
 "Rakovník,V Jamce",50.10663,13.7292376,RA,CZ
+"Rakovník,Valeo 2",50.09708,13.7155628,RA,CZ
 "Rakovník,vila Vácha",50.09437,13.7634325,RA,CZ
 "Rakovník,vila Vácha",50.0944061,13.7633219,RA,CZ
 "Rakovník,Vladislavova",50.1034164,13.7374611,RA,CZ
@@ -13091,8 +13111,6 @@ Rakovník (žel.st.),50.099514,13.7361727,RA,CZ
 "Ralsko,Boreček",50.6332245,14.716404,CL,CZ
 "Ralsko,Boreček,háj.",50.6406021,14.7164927,CL,CZ
 "Ralsko,Boreček,háj.",50.64041,14.7162733,CL,CZ
-"Ralsko,Boreček,tábořiště",50.63008,14.7157755,CL,CZ
-"Ralsko,Boreček,tábořiště",50.630024,14.7157888,CL,CZ
 "Ralsko,Hradčany",50.6176949,14.706708,CL,CZ
 "Ralsko,Hradčany",50.6174049,14.7065344,CL,CZ
 "Ralsko,Hradčany,háj.",50.6038437,14.7170858,CL,CZ
@@ -13102,7 +13120,6 @@ Rakovník (žel.st.),50.099514,13.7361727,RA,CZ
 "Ralsko,Ploužnice",50.6313667,14.7521715,CL,CZ
 "Ralsko,Ploužnice",50.63073,14.7525177,CL,CZ
 "Ralsko,Ploužnice",50.631134,14.7531366,CL,CZ
-"Ralsko,Ploužnice",50.630825,14.7517958,CL,CZ
 "Ralsko,Ploužnice,školka",50.6343765,14.7653933,CL,CZ
 "Ralsko,Ploužnice,školka",50.63444,14.7651224,CL,CZ
 "Ralsko,Skelná Huť",50.60897,14.7735157,CL,CZ
@@ -13111,16 +13128,6 @@ Rápošovská,50.0771561,14.6550207,AB,CZ
 "Praha,Rápošovská",50.0771561,14.6550207,AB,CZ
 Rápošovská,50.0775261,14.6536074,AB,CZ
 "Praha,Rápošovská",50.0775261,14.6536074,AB,CZ
-"Raspenava,křiž.",50.90404,15.1174259,LI,CZ
-"Raspenava,křiž.",50.90391,15.1176291,LI,CZ
-"Raspenava,lékárna",50.90056,15.1365442,LI,CZ
-"Frýdlant,Raspenava,lékárna",50.90056,15.1365442,LI,CZ
-"Raspenava,lékárna",50.90077,15.1364565,LI,CZ
-"Frýdlant,Raspenava,lékárna",50.90077,15.1364565,LI,CZ
-"Raspenava,u mostu",50.89716,15.142415,LI,CZ
-"Frýdlant,Raspenava,u mostu",50.89716,15.142415,LI,CZ
-"Raspenava,u mostu",50.89719,15.1425962,LI,CZ
-"Frýdlant,Raspenava,u mostu",50.89719,15.1425962,LI,CZ
 Rašovice,49.8823662,15.101717,KH,CZ
 "Rašovice,Jindice",49.9130859,15.0839214,KH,CZ
 "Rašovice,Jindice",49.91319,15.0837393,KH,CZ
@@ -13276,8 +13283,6 @@ Rooseveltova,50.103817,14.4000816,AB,CZ
 "Praha,Rooseveltova",50.103817,14.4000816,AB,CZ
 "Roprachtice,rozc.",50.6648178,15.4085932,SM,CZ
 "Roprachtice,rozc.",50.664753,15.4084826,SM,CZ
-"Roprachtice,u Farských",50.65379,15.41646,SM,CZ
-"Roprachtice,u Farských",50.65379,15.41631,SM,CZ
 Rosečská,50.03815,14.453434,AB,CZ
 "Praha,Rosečská",50.03815,14.453434,AB,CZ
 Rosečská,50.0384674,14.4555836,AB,CZ
@@ -13342,7 +13347,6 @@ Roztocká,50.12787,14.3991508,AB,CZ
 "Roztoky,most",50.028347,13.8657141,RA,CZ
 "Roztoky,nádraží",50.1589279,14.3977356,PZ,CZ
 "Roztoky,nádraží",50.15856,14.3977575,PZ,CZ
-"Roztoky,nádr.",50.0235672,13.8735924,RA,CZ
 "Roztoky,Obránců míru",50.16169,14.3817663,PZ,CZ
 "Roztoky,Obránců míru",50.1617966,14.3817825,PZ,CZ
 "Roztoky,Placanda",49.9788742,13.8851871,RA,CZ
@@ -13352,8 +13356,6 @@ Roztocká,50.12787,14.3991508,AB,CZ
 "Roztoky,rozc.Žalov",50.1602821,14.372365,PZ,CZ
 "Roztoky,Solníky",50.1660767,14.3854465,PZ,CZ
 "Roztoky,škola",50.02538,13.8681278,RA,CZ
-"Roztoky,škola",50.025074,13.8691549,RA,CZ
-"Roztoky,škola",50.02509,13.8689833,RA,CZ
 "Roztoky,Tiché údolí",50.1555862,14.3924932,PZ,CZ
 "Roztoky,Tiché údolí",50.1559067,14.3933849,PZ,CZ
 "Roztoky,Tyršovo nám.",50.161068,14.392046,PZ,CZ
@@ -13387,7 +13389,6 @@ Rozýnova,50.08005,14.3682337,AB,CZ
 Rozýnova,50.08005,14.36925,AB,CZ
 "Praha,Rozýnova",50.08005,14.36925,AB,CZ
 "Rožďalovice,Hasina",50.3272133,15.1775312,NB,CZ
-"Rožďalovice,Hasina",50.3272247,15.1776066,NB,CZ
 "Rožďalovice,Hasina,Stará Hasina",50.3217545,15.1740952,NB,CZ
 "Rožďalovice,Hasina,Stará Hasina",50.32176,15.1742048,NB,CZ
 "Rožďalovice,Ledečky",50.28454,15.1744013,NB,CZ
@@ -13406,12 +13407,11 @@ Rozýnova,50.08005,14.36925,AB,CZ
 "Rožďalovice,Viničná Lhota",50.28416,15.186491,NB,CZ
 "Rožďalovice,žel.st.",50.300705,15.1802807,NB,CZ
 "Rožďalovice,žel.st.",50.30076,15.1802635,NB,CZ
-"Rožďalovice,žel.st. (u nádraží)",50.2992058,15.1799278,NB,CZ
-"Rožmitál p.Tř.,aut.st.",49.6048164,13.8649015,PB,CZ
-"Rožmitál p.Tř.,aut.st.",49.6047,13.8651838,PB,CZ
 "Rožmitál p.Tř.,aut.st.",49.60459,13.8653278,PB,CZ
 "Rožmitál p.Tř.,aut.st.",49.604538,13.8650866,PB,CZ
 "Rožmitál p.Tř.,aut.st.",49.6044846,13.8648386,PB,CZ
+"Rožmitál p.Tř.,aut.st.",49.6048164,13.8649015,PB,CZ
+"Rožmitál p.Tř.,aut.st.",49.60487,13.8651352,PB,CZ
 "Rožmitál p.Tř.,hasičárna",49.60012,13.8710814,PB,CZ
 "Rožmitál p.Tř.,hasičárna",49.6001053,13.8713064,PB,CZ
 "Rožmitál p.Tř.,Hutě p.Tř.,Přední",49.59443,13.8210564,PB,CZ
@@ -13446,8 +13446,6 @@ Rozýnova,50.08005,14.36925,AB,CZ
 "Rožmitál p.Tř.,Zalány,horní",49.63894,13.858427,PB,CZ
 Rpety,49.828598,13.9375277,BE,CZ
 Rpety,49.8285446,13.9373894,BE,CZ
-Rpety,49.82956,13.9368906,BE,CZ
-Rpety,49.8294029,13.93645,BE,CZ
 "Rpety,Draha",49.82619,13.9404707,BE,CZ
 "Rpety,Draha",49.82506,13.9397974,BE,CZ
 "Rpety,rozc.2.0",49.841423,13.9354963,BE,CZ
@@ -13521,10 +13519,6 @@ Ruzyňský velkoobchod,50.086113,14.312789,AB,CZ
 "Praha,Ruzyňský velkoobchod",50.086113,14.312789,AB,CZ
 Rybníky,49.7528763,14.2039547,PB,CZ
 Rybníky,49.75293,14.2039442,PB,CZ
-"Rybníky,Libice",49.735054,14.2084742,PB,CZ
-"Rybníky,Libice",49.7349319,14.2075462,PB,CZ
-"Rybniště,pošta",50.8791771,14.5133114,DC,CZ
-"Rybniště,pošta",50.87917,14.5131378,DC,CZ
 Rychnovská,50.1355,14.5142174,AB,CZ
 "Praha,Rychnovská",50.1355,14.5142174,AB,CZ
 Rychnovská,50.13475,14.51385,AB,CZ
@@ -13535,8 +13529,6 @@ Rynholec,50.13893,13.921854,RA,CZ
 "Rynholec,záv.",50.1389427,13.9397612,RA,CZ
 Ryšánka,50.04038,14.436367,AB,CZ
 "Praha,Ryšánka",50.04038,14.436367,AB,CZ
-Ryšánka,50.04186,14.4387732,AB,CZ
-"Praha,Ryšánka",50.04186,14.4387732,AB,CZ
 Ryšánka,50.0406532,14.4397488,AB,CZ
 "Praha,Ryšánka",50.0406532,14.4397488,AB,CZ
 Ryšánka,50.0407333,14.4391956,AB,CZ
@@ -13691,8 +13683,6 @@ Ryšánka,50.0407333,14.4391956,AB,CZ
 "Říčany,Srnčí",50.0037346,14.6464548,PH,CZ
 "Říčany,Strašín",50.0031929,14.702034,PH,CZ
 "Říčany,Strašín",50.003273,14.7018538,PH,CZ
-"Říčany,Strašín",50.00156,14.7028971,PH,CZ
-"Říčany,Strašín,Bazalková",50.0047722,14.6959715,PH,CZ
 "Říčany,Strašín,Pampelišková",50.0043526,14.6960821,PH,CZ
 "Říčany,Strašín,Pastelkov",50.0026131,14.6873322,PH,CZ
 "Říčany,Strašín,rest.",49.9997025,14.703661,PH,CZ
@@ -13862,7 +13852,8 @@ Sdružení,50.0545158,14.442667,AB,CZ
 "Sedlčany,zemědělský areál",49.6526527,14.4480171,PB,CZ
 Sedlec,50.13468,14.3919048,AB,CZ
 "Praha,Sedlec",50.13468,14.3919048,AB,CZ
-Sedlec,50.300724,14.7928591,MB,CZ
+Sedlec,50.30067,14.7924118,MB,CZ
+Sedlec,50.30077,14.7924213,MB,CZ
 Sedlec,50.1843338,14.4567518,PH,CZ
 Sedlec,50.1847076,14.4570646,PH,CZ
 "Sedlec,PEMA",50.1849136,14.4495573,PH,CZ
@@ -13945,6 +13936,8 @@ Sekeřická,50.1130524,14.6101294,AB,CZ
 "Praha,Sekeřická",50.1130524,14.6101294,AB,CZ
 Seletice,50.3235359,15.0941143,NB,CZ
 Seletice,50.323513,15.0940113,NB,CZ
+"Seletice,Kozačka",50.3198776,15.103405,NB,CZ
+"Seletice,Kozačka",50.3198357,15.1037321,NB,CZ
 Selských baterií,50.0739822,14.3165636,AB,CZ
 "Praha,Selských baterií",50.0739822,14.3165636,AB,CZ
 Selských baterií,50.07395,14.316124,AB,CZ
@@ -14036,7 +14029,7 @@ Schorova,50.10241,14.4689617,AB,CZ
 "Praha,Schorova",50.10241,14.4689617,AB,CZ
 Schorova,50.10206,14.46941,AB,CZ
 "Praha,Schorova",50.10206,14.46941,AB,CZ
-Schořov,49.8577,15.379591,KH,CZ
+Schořov,49.8577271,15.3796787,KH,CZ
 Sibeliova,50.09278,14.3842039,AB,CZ
 "Praha,Sibeliova",50.09278,14.3842039,AB,CZ
 Sibeliova,50.09287,14.3836861,AB,CZ
@@ -14399,7 +14392,7 @@ Slánská,50.0643349,14.3091831,AB,CZ
 "Slaný,Farma",50.2387581,14.0943508,KD,CZ
 "Slaný,gymnázium",50.2330666,14.0850706,KD,CZ
 "Slaný,Kvíc",50.2115364,14.06442,KD,CZ
-"Slaný,Kvíc",50.2104378,14.0669146,KD,CZ
+"Slaný,Kvíc",50.21161,14.06442,KD,CZ
 "Slaný,Kvíc,u hrušky",50.21016,14.0698633,KD,CZ
 "Slaný,Kvíc,u hrušky",50.21019,14.0696173,KD,CZ
 "Slaný,Kvíček",50.21924,14.0772619,KD,CZ
@@ -14448,6 +14441,7 @@ Slánská,50.0643349,14.3091831,AB,CZ
 "Slaný,u sloupu",50.2358856,14.07407,KD,CZ
 "Slaný,u sloupu",50.2358055,14.0739088,KD,CZ
 "Slaný,u stadionu",50.2252235,14.0691109,KD,CZ
+"Slaný,u stadionu",50.2251244,14.0676718,KD,CZ
 "Slaný,V Ráji",50.2365227,14.077219,KD,CZ
 "Slaný,žel.st.",50.2282,14.0761175,KD,CZ
 "Slaný,žel.st.",50.2275772,14.0757771,KD,CZ
@@ -14580,16 +14574,14 @@ Smíchovské nádraží,50.05953,14.40941,AB,CZ
 "Praha,Smíchovské nádraží",50.05953,14.40941,AB,CZ
 Smíchovské nádraží,50.0618439,14.4094028,AB,CZ
 "Praha,Smíchovské nádraží",50.0618439,14.4094028,AB,CZ
-Smíchovské nádraží,50.0597649,14.4094572,AB,CZ
-"Praha,Smíchovské nádraží",50.0597649,14.4094572,AB,CZ
+Smíchovské nádraží,50.05977,14.4093809,AB,CZ
+"Praha,Smíchovské nádraží",50.05977,14.4093809,AB,CZ
 Smíchovské nádraží,50.0610924,14.4090748,AB,CZ
 "Praha,Smíchovské nádraží",50.0610924,14.4090748,AB,CZ
 Smíchovské nádraží,50.0608139,14.4091082,AB,CZ
 "Praha,Smíchovské nádraží",50.0608139,14.4091082,AB,CZ
 Smíchovské nádraží,50.0618,14.4091139,AB,CZ
 "Praha,Smíchovské nádraží",50.0618,14.4091139,AB,CZ
-Smíchovské nádraží,50.0622025,14.4090643,AB,CZ
-"Praha,Smíchovské nádraží",50.0622025,14.4090643,AB,CZ
 Smíchovský hřbitov,50.0620651,14.3894434,AB,CZ
 "Praha,Smíchovský hřbitov",50.0620651,14.3894434,AB,CZ
 Smíchovský hřbitov,50.0622253,14.3895531,AB,CZ
@@ -14694,6 +14686,8 @@ Solná,49.9965553,14.3662853,AB,CZ
 "Sosnová,hl.sil.",50.65699,14.534503,CL,CZ
 Soukalova,50.0057449,14.4151754,AB,CZ
 "Praha,Soukalova",50.0057449,14.4151754,AB,CZ
+Soukalova,50.0064278,14.4140234,AB,CZ
+"Praha,Soukalova",50.0064278,14.4140234,AB,CZ
 Souňov,49.87982,15.3144293,KH,CZ
 "Vodranty,Souňov",49.87982,15.3144293,KH,CZ
 Souňov,49.8798637,15.3141918,KH,CZ
@@ -14715,6 +14709,7 @@ Sovenická,50.13675,14.5469675,AB,CZ
 Sovínky,50.3730774,14.7869444,MB,CZ
 Sovínky,50.3731041,14.7868443,MB,CZ
 Spálené Poříčí,49.6151466,13.6055737,PJ,CZ
+"Spálené Poříčí,Číčov",49.63029,13.6837358,PJ,CZ
 "Spálené Poříčí,Hvížďalka",49.60954,13.6224356,PJ,CZ
 "Spálené Poříčí,Vlkov",49.62113,13.5758228,PJ,CZ
 "Spálené Poříčí,Vlkov",49.620842,13.5760231,PJ,CZ
@@ -14790,8 +14785,6 @@ Srbeč,50.22464,13.8841772,RA,CZ
 "Srbeč,koup.",50.2251053,13.8814468,RA,CZ
 "Srbeč,u mlýna",50.2242966,13.8928852,RA,CZ
 "Srbeč,u mlýna",50.2245865,13.894825,RA,CZ
-Srbsko,49.9362526,14.1350908,BE,CZ
-Srbsko,49.936348,14.1348066,BE,CZ
 Stadion Strahov,50.0783424,14.3883429,AB,CZ
 "Praha,Stadion Strahov",50.0783424,14.3883429,AB,CZ
 Stadion Strahov,50.078186,14.3878365,AB,CZ
@@ -14812,8 +14805,8 @@ Staňkovice,49.87592,15.01742,KH,CZ
 "Staňkovice,Nová Ves,rozc.",49.8800049,15.0378561,KH,CZ
 "Staňkovice,Ostašov,rozc.",49.87785,15.0319,KH,CZ
 "Staňkovice,Ostašov,rozc.",49.8778458,15.0306358,KH,CZ
-"Staňkovice,Smilovice",49.8679276,14.9886351,KH,CZ
-"Staňkovice,Smilovice",49.8679771,14.9885035,KH,CZ
+"Staňkovice,Smilovice",49.86776,14.989624,KH,CZ
+"Staňkovice,Smilovice",49.8679771,14.9885025,KH,CZ
 "Staňkovice,Smilovice,rozc.",49.87927,14.9896784,KH,CZ
 "Staňkovice,Smilovice,rozc.",49.8792267,14.9901257,KH,CZ
 Stará Holyně,50.02978,14.3571568,AB,CZ
@@ -15163,15 +15156,18 @@ Struhařov,49.95246,14.7438507,PH,CZ
 "Struhařov,Hliňánky",49.74592,14.7310591,BN,CZ
 "Struhařov,Horní Podhájí",49.7483673,14.7222157,BN,CZ
 "Struhařov,Horní Podhájí",49.74846,14.7222652,BN,CZ
+"Struhařov,Myslíč,rozc.",49.7729225,14.7266207,BN,CZ
+"Struhařov,Myslíč,rozc.",49.7729034,14.7268686,BN,CZ
 "Struhařov,Pecínov",49.749485,14.7343512,BN,CZ
 "Struhařov,Pecínov",49.7494,14.7339649,BN,CZ
 "Struhařov,Skalice",49.7556877,14.7194061,BN,CZ
 "Struhařov,Skalice",49.7561646,14.7192173,BN,CZ
-"Struhařov,Střížkov,rozc.",49.791893,14.7723589,BN,CZ
-"Struhařov,Střížkov,rozc.",49.79193,14.77234,BN,CZ
+"Struhařov,Střížkov",49.78565,14.7759266,BN,CZ
+"Struhařov,Střížkov",49.7856636,14.7758675,BN,CZ
 "Struhařov,u hřiště",49.95658,14.7504816,PH,CZ
 "Struhařov,u hřiště",49.95674,14.7504606,PH,CZ
-"Struhařov,Věřice,rozc.",49.79088,14.7644043,BN,CZ
+"Struhařov,Věřice",49.7850876,14.7703209,BN,CZ
+"Struhařov,Věřice",49.7851219,14.7703762,BN,CZ
 "Struhařov,žel.zast.",49.76222,14.750824,BN,CZ
 "Struhařov,žel.zast.",49.76268,14.750144,BN,CZ
 "Struhařov,žel.zast.",49.7631226,14.7506742,BN,CZ
@@ -15212,6 +15208,8 @@ Střemy,50.38385,14.5647955,ME,CZ
 "Střemy,Štampach",50.396946,14.556963,ME,CZ
 "Střemy,Štampach",50.39689,14.5568666,ME,CZ
 "Střezimíř,nám.",49.53202,14.61104,BN,CZ
+"Střezimíř,žel.muzeum",49.53827,14.6210394,BN,CZ
+"Střezimíř,žel.muzeum",49.538147,14.621,BN,CZ
 "Střezimíř,žel.muzeum",49.5386963,14.6207962,BN,CZ
 "Střezimíř,žel.muzeum",49.538723,14.6205378,BN,CZ
 "Střezimíř,žel.zast.",49.54235,14.62149,BN,CZ
@@ -15257,7 +15255,6 @@ Střížkov,50.1265526,14.4891586,AB,CZ
 "Studenec,Na špici",50.5631561,15.54496,SM,CZ
 "Studenec,pošta",50.5477257,15.5570631,SM,CZ
 "Studenec,pošta",50.5474052,15.5572233,SM,CZ
-"Studenec,Rovnáčov",50.57018,15.5394239,SM,CZ
 "Studenec,Rovnáčov",50.5699844,15.5394888,SM,CZ
 "Studenec,u Trojice",50.55548,15.5478745,SM,CZ
 "Studenec,u Trojice",50.55542,15.54775,SM,CZ
@@ -15277,6 +15274,9 @@ Studentský dům,50.10593,14.3901024,AB,CZ
 "Praha,Studentský dům",50.10593,14.3901024,AB,CZ
 Studený,49.6080475,15.1285639,BN,CZ
 Studený,49.6079941,15.1281691,BN,CZ
+Studený,49.6079636,15.1285067,BN,CZ
+"Studený,Petrova Lhota",49.6142349,15.1208868,BN,CZ
+"Studený,Petrova Lhota",49.614193,15.1207724,BN,CZ
 "Studený,rozc.",49.60738,15.13306,BN,CZ
 "Studený,rozc.",49.6072655,15.132967,BN,CZ
 Sudějov,49.86048,15.104187,KH,CZ
@@ -15318,7 +15318,7 @@ Suchdolské náměstí,50.13609,14.3806973,AB,CZ
 "Praha,Suchdolské náměstí",50.13609,14.3806973,AB,CZ
 Suchdolské náměstí,50.1356354,14.379962,AB,CZ
 "Praha,Suchdolské náměstí",50.1356354,14.379962,AB,CZ
-Suchodol,49.7246,14.0830517,PB,CZ
+Suchodol,49.72492,14.0834846,PB,CZ
 Suchodol,49.72505,14.0836649,PB,CZ
 "Suchodol,Líha",49.71858,14.0737352,PB,CZ
 "Suchodol,Líha",49.71855,14.0740137,PB,CZ
@@ -15332,6 +15332,8 @@ Sukorady,50.4264526,15.0305042,MB,CZ
 Sukorady,50.42648,15.0299692,MB,CZ
 "Sukorady,Martinovice",50.4328156,15.0435762,MB,CZ
 "Sukorady,Martinovice",50.4329033,15.0432968,MB,CZ
+"Sukorady,Martinovice",50.4328041,15.0447817,MB,CZ
+"Sukorady,Martinovice",50.4327545,15.0446024,MB,CZ
 Sukovská,50.01598,14.5362358,AB,CZ
 "Praha,Sukovská",50.01598,14.5362358,AB,CZ
 Sukovská,50.01622,14.5348444,AB,CZ
@@ -15349,9 +15351,11 @@ Sulice,49.9236336,14.5574255,PH,CZ
 "Sulice,Na Křížkách",49.9269257,14.56943,PH,CZ
 "Sulice,Nechánice",49.91544,14.5388861,PH,CZ
 "Sulice,Želivec",49.9157,14.5819178,PH,CZ
+"Sulice,Želivec",49.91616,14.5818806,PH,CZ
 "Sulice,Želivec",49.91539,14.5826206,PH,CZ
 "Sulice,Želivec",49.91538,14.5827808,PH,CZ
 "Sulice,Želivec,Mandava",49.92285,14.5756216,PH,CZ
+"Sulice,Želivec,Mandava",49.92302,14.5755329,PH,CZ
 Sulická,50.0264854,14.4458675,AB,CZ
 "Praha,Sulická",50.0264854,14.4458675,AB,CZ
 Sulická,50.0264664,14.4454336,AB,CZ
@@ -15380,6 +15384,7 @@ Svárov,50.0626373,14.1511784,KD,CZ
 Svaté Pole,49.74809,14.1695576,PB,CZ
 Svaté Pole,49.74798,14.1697206,PB,CZ
 "Svaté Pole,Budínek",49.7576866,14.1925774,PB,CZ
+"Svaté Pole,Budínek",49.7567635,14.1921778,PB,CZ
 "Svaté Pole,Dolní Svaté Pole",49.757988,14.1689339,PB,CZ
 "Svaté Pole,Dolní Svaté Pole",49.75814,14.1691236,PB,CZ
 "Svaté Pole,u kostela",49.7516747,14.1689167,PB,CZ
@@ -15445,7 +15450,7 @@ Svatý Mikuláš,49.99224,15.3555822,KH,CZ
 "Svatý Mikuláš,zámek Kačina",49.9849548,15.3486109,KH,CZ
 "Svatý Mikuláš,zámek Kačina",49.9843521,15.34786,KH,CZ
 Svémyslice,50.1462669,14.6483469,PH,CZ
-Svémyslice,50.1462,14.6483192,PH,CZ
+Svémyslice,50.1462021,14.6482706,PH,CZ
 Svépravice,50.1029167,14.6104679,AB,CZ
 "Praha,Svépravice",50.1029167,14.6104679,AB,CZ
 Svépravice,50.1031,14.6101589,AB,CZ
@@ -15507,6 +15512,8 @@ Svojetín,50.1914253,13.6282425,RA,CZ
 "Svojetín,Veclov,rozc.",50.1771851,13.6368752,RA,CZ
 Svojšice,50.0035553,15.0435705,KO,CZ
 Svojšice,50.00343,15.0432625,KO,CZ
+Svojšice,49.57272,14.0427,PB,CZ
+Svojšice,49.5727959,14.0427666,PB,CZ
 "Svojšice,Bošice",50.01462,15.0312109,KO,CZ
 "Svojšice,Bošice",50.01394,15.0301085,KO,CZ
 "Svojšice,Bošice,rozc.",50.0103,15.0467787,KO,CZ
@@ -15520,19 +15527,11 @@ Svojšice,50.00343,15.0432625,KO,CZ
 "Svojšice,rozc.",49.57474,14.0422049,PB,CZ
 "Svojšice,Votelež",49.9994354,15.0102243,KO,CZ
 "Svojšice,Votelež",49.9995232,15.0100393,KO,CZ
+"Svor,Nová Huť",50.8310051,14.5909576,CL,CZ
+"Svor,Nová Huť",50.83098,14.59071,CL,CZ
 "Svor,otočka",50.7917976,14.5985718,CL,CZ
 Svrkyně,50.1715622,14.2962275,PZ,CZ
 Svrkyně,50.1714554,14.2957373,PZ,CZ
-"Świeradów-Zdrój,Długa-granica",50.9209557,15.2684231,DL,PL
-"Świeradów-Zdrój,Długa-granica",50.9210777,15.26839,DL,PL
-"Świeradów-Zdrój,Grundwaldska-Urzad Miasta",50.91338,15.3410511,DL,PL
-"Świeradów-Zdrój,K.S.Wyszyńskiego-Plac zabaw",50.90845,15.3389654,DL,PL
-"Świeradów-Zdrój,Strażacka-Kolej Gondolowa",50.91046,15.3182735,DL,PL
-"Świeradów-Zdrój,Strażacka-Kolej Gondolowa",50.9105377,15.3185,DL,PL
-"Świeradów-Zdrój,Strażacka-Tewa",50.9121323,15.3122129,DL,PL
-"Świeradów-Zdrój,Strażacka-Tewa",50.91219,15.3123617,DL,PL
-"Świeradów-Zdrój,Ulicko-Graniczna",50.9234962,15.2862453,DL,PL
-"Świeradów-Zdrój,Ulicko-Graniczna",50.9235344,15.2863665,DL,PL
 Sychrov,50.12036,14.65821,AB,CZ
 "Praha,Sychrov",50.12036,14.65821,AB,CZ
 Sychrov,50.12022,14.6564388,AB,CZ
@@ -15739,10 +15738,6 @@ Sýkořice,50.0346069,13.9311314,RA,CZ
 "Šťáhlavy,zámek Kozel",49.6675453,13.5243139,PM,CZ
 "Šťáhlavy,žel.zast.",49.6694946,13.5022354,PM,CZ
 "Šťáhlavy,žel.zast.",49.66925,13.5023088,PM,CZ
-Štědrá,50.0584946,13.1136646,KV,CZ
-Štědrá,50.05852,13.1135674,KV,CZ
-"Štědrá,žel.zast.",50.0503769,13.1212568,KV,CZ
-"Štědrá,žel.zast.",50.0503845,13.1213531,KV,CZ
 Štefkova,50.0797844,14.3532839,AB,CZ
 "Praha,Štefkova",50.0797844,14.3532839,AB,CZ
 Štefkova,50.0796852,14.3527822,AB,CZ
@@ -15800,8 +15795,8 @@ Sýkořice,50.0346069,13.9311314,RA,CZ
 "Štětkovice,Chrastava",49.6636848,14.4879713,PB,CZ
 "Štětkovice,Chrastava",49.66372,14.4878941,PB,CZ
 Štíhlice,50.0064621,14.7786407,PH,CZ
-"Štíhlice,Doubravčická",50.0070343,14.77741,PH,CZ
-"Štíhlice,Doubravčická",50.0069046,14.7771559,PH,CZ
+"Štíhlice,Doubravčická",50.00841,14.7777309,PH,CZ
+"Štíhlice,Doubravčická",50.0085,14.7775354,PH,CZ
 "Štichovice,Křečov",49.9720459,13.3222437,PS,CZ
 "Štichovice,Křečov",49.9719849,13.3222666,PS,CZ
 "Štichovice,rozc.",49.9729919,13.3031359,PS,CZ
@@ -15965,6 +15960,8 @@ Teplická,50.1254921,14.4861383,AB,CZ
 "Praha,Teplická",50.1254921,14.4861383,AB,CZ
 Teplýšovice,49.8060646,14.801774,BN,CZ
 Teplýšovice,49.8060722,14.80159,BN,CZ
+"Teplýšovice,Čeňovice",49.79325,14.7940512,BN,CZ
+"Teplýšovice,Čeňovice",49.7931671,14.7940445,BN,CZ
 "Teplýšovice,Čeňovice,rozc.",49.79713,14.7904243,BN,CZ
 "Teplýšovice,Čeňovice,rozc.",49.79712,14.7902575,BN,CZ
 "Teplýšovice,Humenec,rozc.",49.8026581,14.8017864,BN,CZ
@@ -15992,8 +15989,8 @@ Terminál 1,50.10717,14.2681017,AB,CZ
 "Praha,Terminál 1",50.10717,14.2681017,AB,CZ
 Terminál 1,50.10695,14.26783,AB,CZ
 "Praha,Terminál 1",50.10695,14.26783,AB,CZ
-Terminál 1,50.1078072,14.26969,AB,CZ
-"Praha,Terminál 1",50.1078072,14.26969,AB,CZ
+Terminál 1,50.10723,14.2690706,AB,CZ
+"Praha,Terminál 1",50.10723,14.2690706,AB,CZ
 Terminál 2,50.1052055,14.2676888,AB,CZ
 "Praha,Terminál 2",50.1052055,14.2676888,AB,CZ
 Terminál 2,50.1050453,14.26811,AB,CZ
@@ -16107,12 +16104,6 @@ Toušice,49.9864235,15.0042658,KO,CZ
 "Toušice,ObÚ",49.9877319,15.0056095,KO,CZ
 "Toužetín,Sulec",50.3090668,13.8853674,LN,CZ
 "Toužetín,Sulec",50.30876,13.8856573,LN,CZ
-"Toužim,aut.st.",50.05608,12.9895067,KV,CZ
-"Toužim,háj.",50.0459938,12.9928293,KV,CZ
-"Toužim,Komárov",50.0411263,13.0647268,KV,CZ
-"Toužim,Políkno",50.0427551,13.0191946,KV,CZ
-"Toužim,Smilov",50.0594673,13.0534868,KV,CZ
-"Toužim,žel.st.",50.0513535,12.9925232,KV,CZ
 Toužimská,50.1363525,14.5224009,AB,CZ
 "Praha,Toužimská",50.1363525,14.5224009,AB,CZ
 Toužimská,50.13624,14.5227041,AB,CZ
@@ -16150,8 +16141,8 @@ Trhové Dušníky,49.7135,14.0124483,PB,CZ
 "Trhový Štěpánov,Střechov",49.7501526,15.0133123,BN,CZ
 "Trhový Štěpánov,Střechov,u mostu",49.75315,15.0158367,BN,CZ
 "Trhový Štěpánov,Střechov,u mostu",49.7531548,15.0159512,BN,CZ
-"Trhový Štěpánov,Vlašimská",49.7128754,15.0086279,BN,CZ
-"Trhový Štěpánov,Vlašimská",49.7128029,15.0085773,BN,CZ
+"Trhový Štěpánov,Vlašimská",49.7128143,15.0088034,BN,CZ
+"Trhový Štěpánov,Vlašimská",49.71269,15.0088091,BN,CZ
 "Trhový Štěpánov,žel.st.",49.7078667,15.0099134,BN,CZ
 "Trhový Štěpánov,žel.st.",49.7076874,15.0098419,BN,CZ
 Trnová,49.9152031,14.357645,PZ,CZ
@@ -16203,8 +16194,8 @@ Třebětín,49.77061,15.2693911,KH,CZ
 Třebětín,49.77058,15.2692337,KH,CZ
 "Třebětín,Hostkovice",49.768158,15.2905025,KH,CZ
 "Třebětín,Hostkovice",49.7682343,15.290411,KH,CZ
-"Třebětín,Hostkovice,rozc.",49.77301,15.293787,KH,CZ
-"Třebětín,Hostkovice,rozc.",49.7730522,15.2938614,KH,CZ
+"Třebětín,Hostkovice,rozc.",49.772522,15.2934923,KH,CZ
+"Třebětín,Hostkovice,rozc.",49.7725525,15.2934284,KH,CZ
 "Třebětín,rozc.Hlohov",49.7741737,15.299593,KH,CZ
 "Třebětín,rozc.Hlohov",49.7746735,15.2999659,KH,CZ
 "Třebětín,Víckovice",49.7948723,15.2741976,KH,CZ
@@ -16355,6 +16346,8 @@ Tupadly,49.8692856,15.4030514,KH,CZ
 Tupadly,49.86944,15.4030485,KH,CZ
 Tupadly,50.4420242,14.4746437,ME,CZ
 Tupadly,50.44259,14.4742661,ME,CZ
+"Tupadly,V Lipách",49.866642,15.3987894,KH,CZ
+"Tupadly,V Lipách",49.86663,15.39894,KH,CZ
 Tupolevova,50.1346436,14.5059814,AB,CZ
 "Praha,Tupolevova",50.1346436,14.5059814,AB,CZ
 Tupolevova,50.13437,14.5058012,AB,CZ
@@ -16395,7 +16388,8 @@ Tuřany,50.231144,14.0312853,KD,CZ
 "Tuřany,Byseň,rozc.",50.23291,14.0411444,KD,CZ
 "Tuřany,u školy",50.2323761,14.0280647,KD,CZ
 "Tuřany,u školy",50.2324944,14.0280342,KD,CZ
-Tuřice,50.24906,14.7689543,MB,CZ
+Tuřice,50.2492676,14.7715588,MB,CZ
+Tuřice,50.2490959,14.7708,MB,CZ
 Tusarova,50.1007767,14.450017,AB,CZ
 "Praha,Tusarova",50.1007767,14.450017,AB,CZ
 Tusarova,50.1006851,14.450326,AB,CZ
@@ -16414,8 +16408,8 @@ Tylova čtvrť,50.0082,14.415617,AB,CZ
 "Týnec n.L.,Bílá Hora",50.03919,15.3556271,KO,CZ
 "Týnec n.L.,Lžovice",50.0374451,15.3407164,KO,CZ
 "Týnec n.L.,Lžovice",50.0375252,15.3411264,KO,CZ
-"Týnec n.L.,nám.",50.04309,15.3584137,KO,CZ
-"Týnec n.L.,nám.",50.0429535,15.3582392,KO,CZ
+"Týnec n.L.,nám.",50.0420952,15.358036,KO,CZ
+"Týnec n.L.,nám.",50.0421181,15.3577766,KO,CZ
 "Týnec n.L.,prům.areál",50.0510139,15.36317,KO,CZ
 "Týnec n.L.,prům.areál",50.0509377,15.3630581,KO,CZ
 "Týnec n.L.,předměstí",50.049675,15.3694572,KO,CZ
@@ -16423,6 +16417,8 @@ Tylova čtvrť,50.0082,14.415617,AB,CZ
 "Týnec n.L.,Svárava",50.05187,15.3836441,KO,CZ
 "Týnec n.L.,u mostu",50.039547,15.3574886,KO,CZ
 "Týnec n.L.,u mostu",50.03937,15.3577127,KO,CZ
+"Týnec n.Sáz.,Brodce",49.8344727,14.5986757,BN,CZ
+"Týnec n.Sáz.,Brodce",49.8342857,14.5986633,BN,CZ
 "Týnec n.Sáz.,Brodce",49.8345146,14.597744,BN,CZ
 "Týnec n.Sáz.,Brodce",49.83456,14.5980082,BN,CZ
 "Týnec n.Sáz.,Čakovice",49.86998,14.5931911,BN,CZ
@@ -16433,12 +16429,18 @@ Tylova čtvrť,50.0082,14.415617,AB,CZ
 "Týnec n.Sáz.,Chrást",49.8399239,14.5720644,BN,CZ
 "Týnec n.Sáz.,Chrást,u hřbitova",49.84287,14.5606756,BN,CZ
 "Týnec n.Sáz.,Chrást,u hřbitova",49.8432846,14.5601654,BN,CZ
-"Týnec n.Sáz.,Krusičany,rozc.",49.8058243,14.5970316,BN,CZ
-"Týnec n.Sáz.,Krusičany,rozc.",49.8059235,14.5968523,BN,CZ
+"Týnec n.Sáz.,Krusičanská",49.8248558,14.5971289,BN,CZ
+"Týnec n.Sáz.,Krusičanská",49.82465,14.5968809,BN,CZ
+"Týnec n.Sáz.,Krusičany,rozc.",49.80887,14.601819,BN,CZ
+"Týnec n.Sáz.,Krusičany,rozc.",49.80879,14.6016388,BN,CZ
 "Týnec n.Sáz.,kult.dům",49.8301544,14.589983,BN,CZ
 "Týnec n.Sáz.,kult.dům",49.8302879,14.5898428,BN,CZ
+"Týnec n.Sáz.,Pecerady,hřiště",49.8373146,14.6091614,BN,CZ
+"Týnec n.Sáz.,Pecerady,hřiště",49.8372345,14.6093979,BN,CZ
 "Týnec n.Sáz.,Pecerady,Jednota",49.84063,14.6145287,BN,CZ
 "Týnec n.Sáz.,Pecerady,Jednota",49.8396,14.6152182,BN,CZ
+"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.8347969,14.6061649,BN,CZ
+"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.8346329,14.6061525,BN,CZ
 "Týnec n.Sáz.,Pecerady,žel.st.",49.8342552,14.6263409,BN,CZ
 "Týnec n.Sáz.,Pecerady,žel.st.",49.8342934,14.6264076,BN,CZ
 "Týnec n.Sáz.,pila",49.83174,14.5838537,BN,CZ
@@ -16808,8 +16810,8 @@ Ukrajinská,50.06458,14.4525566,AB,CZ
 "Praha,Ukrajinská",50.06458,14.4525566,AB,CZ
 Ukrajinská,50.06541,14.45247,AB,CZ
 "Praha,Ukrajinská",50.06541,14.45247,AB,CZ
-Úmonín,49.888195,15.2744427,KH,CZ
-Úmonín,49.8883667,15.2741928,KH,CZ
+Úmonín,49.88839,15.2716169,KH,CZ
+Úmonín,49.8887749,15.27109,KH,CZ
 "Úmonín,Březová",49.8772125,15.2563648,KH,CZ
 "Úmonín,Březová",49.87711,15.2563515,KH,CZ
 "Úmonín,Hájek",49.8961678,15.2821112,KH,CZ
@@ -16932,16 +16934,15 @@ Uzeničky,49.48826,13.9538126,ST,CZ
 Úžice,50.255867,14.3805132,ME,CZ
 "Úžice,Benátky",49.90191,14.932332,KH,CZ
 "Úžice,Benátky",49.90201,14.9321518,KH,CZ
-"Úžice,Čekanov",49.8817558,14.9502287,KH,CZ
 "Úžice,Čekanov",49.8817253,14.9502954,KH,CZ
-"Úžice,Čekanov,Pražská",49.889328,14.9560947,KH,CZ
-"Úžice,Čekanov,Pražská",49.8895073,14.9561081,KH,CZ
+"Úžice,Čekanov",49.8818932,14.9504337,KH,CZ
+"Úžice,Čekanov,Pražská",49.8894958,14.95566,KH,CZ
+"Úžice,Čekanov,Pražská",49.8896179,14.955451,KH,CZ
 "Úžice,Čekanov,rozc.",49.87429,14.9440966,KH,CZ
 "Úžice,Čekanov,rozc.",49.8742065,14.944067,KH,CZ
 "Úžice,Červená Lhota",50.26315,14.390851,ME,CZ
 "Úžice,Červená Lhota",50.263176,14.3907833,ME,CZ
-"Úžice,Chrastná",49.8927,14.9728422,KH,CZ
-"Úžice,Chrastná",49.8926,14.9729061,KH,CZ
+"Úžice,Chrastná",49.8925743,14.9730539,KH,CZ
 "Úžice,Chrastná,rozc.",49.88686,14.9658375,KH,CZ
 "Úžice,Chrastná,rozc.",49.8870468,14.9659758,KH,CZ
 "Úžice,Kopeč",50.2511559,14.4221907,ME,CZ
@@ -16959,7 +16960,6 @@ Uzeničky,49.48826,13.9538126,ST,CZ
 "Úžice,Radvanice,Nechybská",49.8833961,14.9143486,KH,CZ
 "Úžice,Radvanice,rozc.Budín",49.8766861,14.9231043,KH,CZ
 "Úžice,Radvanice,rozc.Budín",49.87669,14.9229965,KH,CZ
-"Úžice,Smrk",49.8872681,14.98354,KH,CZ
 "Úžice,Smrk",49.8872833,14.9834337,KH,CZ
 "Úžice,Smrk,rozc.",49.881218,14.9825516,KH,CZ
 "Úžice,Smrk,rozc.",49.88143,14.9826765,KH,CZ
@@ -17156,6 +17156,8 @@ Veliš,49.6686935,14.823431,BN,CZ
 "Veliš,Sedlečko,rozc.",49.66329,14.8176994,BN,CZ
 "Veliš,Sedlečko,rozc.",49.66332,14.8175163,BN,CZ
 Velká Buková,50.0345879,13.8430395,RA,CZ
+"Velká Buková,Kalubice,rozc.",50.04411,13.8384218,RA,CZ
+"Velká Buková,Kalubice,rozc.",50.04424,13.8384638,RA,CZ
 "Velká Buková,Malá Buková,odb.",50.03817,13.8118763,RA,CZ
 "Velká Buková,Malá Buková,odb.",50.0380974,13.8118706,RA,CZ
 Velká Dobrá,50.11038,14.0765657,KD,CZ
@@ -17226,7 +17228,10 @@ Velký Borek,50.34502,14.5157194,ME,CZ
 "Velký Chlumec,II",49.8279762,14.086937,BE,CZ
 "Velký Chlumec,Malý Chlumec",49.8200645,14.0858345,BE,CZ
 "Velký Chlumec,Malý Chlumec",49.820282,14.0860376,BE,CZ
+"Velký Osek,nádraží",50.10202,15.1928587,KO,CZ
 "Velký Osek,nádraží",50.1020927,15.1930218,KO,CZ
+"Velký Osek,Šanghaj",50.097065,15.1967363,KO,CZ
+"Velký Osek,Šanghaj",50.0973473,15.1969242,KO,CZ
 "Velký Osek,škola",50.10005,15.1881838,KO,CZ
 "Velký Osek,škola",50.0997925,15.188077,KO,CZ
 "Veltruby,Hradištko I",50.0585022,15.1875067,KO,CZ
@@ -17528,8 +17533,12 @@ Vlastina,50.091217,14.3165188,AB,CZ
 "Praha,Vlastina",50.091217,14.3165188,AB,CZ
 "Vlašim,Blanická",49.69649,14.8944368,BN,CZ
 "Vlašim,Blanická",49.6963577,14.8942881,BN,CZ
+"Vlašim,Bolina",49.6805267,14.9540071,BN,CZ
+"Vlašim,Bolina",49.6808052,14.9544306,BN,CZ
 "Vlašim,Bolina,rozc.",49.6804962,14.9476833,BN,CZ
 "Vlašim,Bolina,rozc.",49.68039,14.94794,BN,CZ
+"Vlašim,Bolina,rozc.",49.6804924,14.94859,BN,CZ
+"Vlašim,Bolina,rozc.",49.6805954,14.9480562,BN,CZ
 "Vlašim,Bolinka",49.6867332,14.93725,BN,CZ
 "Vlašim,Bolinka",49.6868477,14.9372063,BN,CZ
 "Vlašim,Bolinka hájovna",49.6876221,14.9298773,BN,CZ
@@ -17726,7 +17735,8 @@ Vojkovice,50.2968254,14.377347,ME,CZ
 "Vojkovice,Křivousy",50.3072052,14.3711185,ME,CZ
 "Vojkovice,Křivousy",50.30725,14.3709869,ME,CZ
 Volárna,50.0919762,15.2414961,KO,CZ
-Volárna,50.0916443,15.2419186,KO,CZ
+Volárna,50.09176,15.2417469,KO,CZ
+Volárna,50.09179,15.2411089,KO,CZ
 Volenice,49.5465775,13.8817425,PB,CZ
 Volenice,49.5467224,13.8818407,PB,CZ
 "Volenice,Bubovice",49.55128,13.9284391,PB,CZ
@@ -17847,10 +17857,6 @@ Vozovna Motol,50.0678558,14.3414583,AB,CZ
 "Praha,Vozovna Motol",50.0678558,14.3414583,AB,CZ
 Vozovna Motol,50.0678864,14.3405037,AB,CZ
 "Praha,Vozovna Motol",50.0678864,14.3405037,AB,CZ
-Vozovna Motol,50.0677719,14.3409567,AB,CZ
-"Praha,Vozovna Motol",50.0677719,14.3409567,AB,CZ
-Vozovna Motol,50.0679932,14.3411665,AB,CZ
-"Praha,Vozovna Motol",50.0679932,14.3411665,AB,CZ
 Vozovna Pankrác,50.05707,14.437892,AB,CZ
 "Praha,Vozovna Pankrác",50.05707,14.437892,AB,CZ
 Vozovna Pankrác,50.0568962,14.43778,AB,CZ
@@ -17875,6 +17881,8 @@ Vozovna Žižkov,50.0916824,14.475441,AB,CZ
 "Praha,Vozovna Žižkov",50.0916824,14.475441,AB,CZ
 Vozovna Žižkov,50.09149,14.4745359,AB,CZ
 "Praha,Vozovna Žižkov",50.09149,14.4745359,AB,CZ
+Vozovna Žižkov,50.0913353,14.4751835,AB,CZ
+"Praha,Vozovna Žižkov",50.0913353,14.4751835,AB,CZ
 Vožická,50.00928,14.4932232,AB,CZ
 "Praha,Vožická",50.00928,14.4932232,AB,CZ
 Vožická,50.0094528,14.4931746,AB,CZ
@@ -17942,6 +17950,8 @@ Vrátkov,50.04955,14.8386316,KO,CZ
 "Vrátkov,obecní úřad NM",50.04766,14.8359985,KO,CZ
 "Vrátno,dolní část",50.429882,14.6911077,MB,CZ
 "Vrátno,dolní část",50.42991,14.6911774,MB,CZ
+"Vrátno,horní část",50.4332924,14.6945133,MB,CZ
+"Vrátno,horní část",50.43325,14.694663,MB,CZ
 "Vráž,rozc.k žel.st.",49.98272,14.1249752,BE,CZ
 "Vráž,rozc.k žel.st.",49.9829865,14.1257658,BE,CZ
 "Vráž,U Jelena",49.985508,14.1315546,BE,CZ
@@ -17952,6 +17962,8 @@ Vrážská,49.9901772,14.3704643,AB,CZ
 "Praha,Vrážská",49.9901772,14.3704643,AB,CZ
 Vrbčany,50.05029,14.9918814,KO,CZ
 "Vrbice,Bošov",50.1354561,13.2353048,KV,CZ
+"Vrbice,kult.dům",50.179718,15.227109,NB,CZ
+"Vrbice,kult.dům",50.1796761,15.2268715,NB,CZ
 "Vrbice,Skřipová,rozc.",50.1358,13.1993942,KV,CZ
 "Vrbice,Skřipová,rozc.",50.13559,13.2016058,KV,CZ
 "Vrbice,u kostela",50.1832,15.2327528,NB,CZ
@@ -17975,6 +17987,8 @@ Vrbová Lhota,50.1128922,15.0630426,NB,CZ
 "Vrdy,Dolní Bučice",49.9253273,15.4645844,KH,CZ
 "Vrdy,Dolní Bučice,rozc.Vinice",49.93069,15.4878616,KH,CZ
 "Vrdy,Dolní Bučice,rozc.Vinice",49.9307556,15.4878,KH,CZ
+"Vrdy,Dolní Bučice,Zbyslavská",49.92837,15.4661226,KH,CZ
+"Vrdy,Dolní Bučice,Zbyslavská",49.92839,15.4661961,KH,CZ
 "Vrdy,Horní Bučice",49.9223137,15.4451275,KH,CZ
 "Vrdy,Horní Bučice",49.9223862,15.4447718,KH,CZ
 "Vrdy,Horní Bučice,kult.dům",49.92602,15.4484339,KH,CZ
@@ -18041,6 +18055,8 @@ Vršovické náměstí,50.0691566,14.45422,AB,CZ
 "Praha,Vršovické náměstí",50.0691566,14.45422,AB,CZ
 Vršovické náměstí,50.0690346,14.4548788,AB,CZ
 "Praha,Vršovické náměstí",50.0690346,14.4548788,AB,CZ
+Vršovický hřbitov,50.0629654,14.4669838,AB,CZ
+"Praha,Vršovický hřbitov",50.0629654,14.4669838,AB,CZ
 Vršovický hřbitov,50.06354,14.4664373,AB,CZ
 "Praha,Vršovický hřbitov",50.06354,14.4664373,AB,CZ
 Všechlapy,49.7777138,14.9145842,BN,CZ
@@ -18057,6 +18073,9 @@ Všejany,50.2551155,14.9526463,MB,CZ
 "Všejany,Vanovice",50.2588043,14.9494953,MB,CZ
 "Všelibice,Borek",50.63975,14.9619827,LI,CZ
 "Všelibice,Borek",50.6397552,14.9618845,LI,CZ
+"Všelibice,Borek,křiž.",50.6432762,14.9629574,LI,CZ
+"Všelibice,Borek,křiž.",50.64318,14.9628353,LI,CZ
+"Všelibice,Březová",50.6322,14.9730425,LI,CZ
 "Všelibice,host.",50.6456833,14.94918,LI,CZ
 "Všelibice,host.",50.6456566,14.9490671,LI,CZ
 "Všelibice,Malčice",50.6299362,14.9561777,LI,CZ
@@ -18207,6 +18226,10 @@ Vysoká u Příbramě,49.6342926,13.9479313,PB,CZ
 "Vysoké nad Jizerou,Vysoké n.Jiz.,nemocnice",50.68222,15.4039755,SM,CZ
 "Vysoké n.Jiz.,nemocnice",50.6821747,15.4038811,SM,CZ
 "Vysoké nad Jizerou,Vysoké n.Jiz.,nemocnice",50.6821747,15.4038811,SM,CZ
+"Vysoké n.Jiz.,Sklenařice,host.Mexiko",50.7026863,15.38636,SM,CZ
+"Vysoké nad Jizerou,Vysoké n.Jiz.,Sklenařice,host.Mexiko",50.7026863,15.38636,SM,CZ
+"Vysoké n.Jiz.,Sklenařice,host.Mexiko",50.70228,15.3863363,SM,CZ
+"Vysoké nad Jizerou,Vysoké n.Jiz.,Sklenařice,host.Mexiko",50.70228,15.3863363,SM,CZ
 Vysokovská,50.1089935,14.6028337,AB,CZ
 "Praha,Vysokovská",50.1089935,14.6028337,AB,CZ
 Vysoký Chlumec,49.6180458,14.3886929,PB,CZ
@@ -18274,8 +18297,6 @@ Výtoň,50.0681229,14.4150066,AB,CZ
 "Praha,Výtoň",50.0681229,14.4150066,AB,CZ
 Výtoň,50.0676727,14.4149752,AB,CZ
 "Praha,Výtoň",50.0676727,14.4149752,AB,CZ
-Výtoň,50.0674057,14.4145594,AB,CZ
-"Praha,Výtoň",50.0674057,14.4145594,AB,CZ
 Výzkumný ústav vodohospodářský,50.11556,14.3932791,AB,CZ
 "Praha,Výzkumný ústav vodohospodářský",50.11556,14.3932791,AB,CZ
 Výzkumný ústav vodohospodářský,50.1167221,14.3918076,AB,CZ
@@ -18309,6 +18330,10 @@ Weberova,50.0735,14.3555,AB,CZ
 "Praha,Weberova",50.0735,14.3555,AB,CZ
 Weberova,50.0735,14.35625,AB,CZ
 "Praha,Weberova",50.0735,14.35625,AB,CZ
+Winklerova,50.0652046,14.5960112,AB,CZ
+"Praha,Winklerova",50.0652046,14.5960112,AB,CZ
+Winklerova,50.0652351,14.5963,AB,CZ
+"Praha,Winklerova",50.0652351,14.5963,AB,CZ
 Xaverov,50.1017151,14.6252909,AB,CZ
 "Praha,Xaverov",50.1017151,14.6252909,AB,CZ
 Xaverov,50.1011848,14.62551,AB,CZ
@@ -18341,6 +18366,8 @@ Za Horou,50.0921669,14.5338173,AB,CZ
 "Praha,Za Horou",50.0921669,14.5338173,AB,CZ
 Za Horou,50.0924149,14.5361223,AB,CZ
 "Praha,Za Horou",50.0924149,14.5361223,AB,CZ
+Za Horou,50.09231,14.5334892,AB,CZ
+"Praha,Za Horou",50.09231,14.5334892,AB,CZ
 Za Chalupami,50.0053,14.356,AB,CZ
 "Praha,Za Chalupami",50.0053,14.356,AB,CZ
 Za Chalupami,50.0052338,14.3562508,AB,CZ
@@ -18401,6 +18428,7 @@ Zadní Kopanina,50.0067329,14.313117,AB,CZ
 "Záhornice,Ke Hřišti",50.2453156,15.2918272,NB,CZ
 "Záhornice,Ke Hřišti",50.2456245,15.2919855,NB,CZ
 "Záhornice,u Tylů",50.24736,15.2867842,NB,CZ
+"Záhornice,u Tylů",50.247448,15.2865486,NB,CZ
 Záhorského,50.0302849,14.3702669,AB,CZ
 "Praha,Záhorského",50.0302849,14.3702669,AB,CZ
 Záhorského,50.0304451,14.3714972,AB,CZ
@@ -18421,6 +18449,8 @@ Zahradnictví,50.0030022,14.3837671,AB,CZ
 "Praha,Zahradnictví",50.0030022,14.3837671,AB,CZ
 Zahradnictví,50.0033226,14.3843546,AB,CZ
 "Praha,Zahradnictví",50.0033226,14.3843546,AB,CZ
+Zahradníčkova,50.0695534,14.3358145,AB,CZ
+"Praha,Zahradníčkova",50.0695534,14.3358145,AB,CZ
 Zahradníčkova,50.0694923,14.3361588,AB,CZ
 "Praha,Zahradníčkova",50.0694923,14.3361588,AB,CZ
 Zaječov,49.76729,13.8409224,BE,CZ
@@ -18468,7 +18498,6 @@ Zálesí,50.0286369,14.45085,AB,CZ
 "Praha,Zálesí",50.0286369,14.45085,AB,CZ
 Zálesí,50.0290527,14.4508743,AB,CZ
 "Praha,Zálesí",50.0290527,14.4508743,AB,CZ
-Zalešany,50.0353241,15.0078993,KO,CZ
 Zálezlice,50.30759,14.4378557,ME,CZ
 Zálezlice,50.30773,14.4377546,ME,CZ
 "Zálezlice,Kozárovice",50.3110352,14.4249935,ME,CZ
@@ -18523,6 +18552,8 @@ Zásadská,50.12867,14.4971285,AB,CZ
 "Praha,Zásadská",50.12867,14.4971285,AB,CZ
 Zásadská,50.1288643,14.4950914,AB,CZ
 "Praha,Zásadská",50.1288643,14.4950914,AB,CZ
+"Zásmuky,5.května",49.9517365,15.0352917,KO,CZ
+"Zásmuky,5.května",49.951767,15.0354166,KO,CZ
 "Zásmuky,Doubravčany",49.96109,15.0061417,KO,CZ
 "Zásmuky,Doubravčany",49.9612122,15.0058413,KO,CZ
 "Zásmuky,Dupanda",49.95869,15.0286436,KO,CZ
@@ -18539,6 +18570,8 @@ Zásadská,50.1288643,14.4950914,AB,CZ
 "Zásmuky,rozc.Buda",49.92482,15.0138731,KO,CZ
 "Zásmuky,rozc.Vršice",49.95998,15.0193319,KO,CZ
 "Zásmuky,rozc.Vršice",49.96027,15.0176716,KO,CZ
+"Zásmuky,Sobočice",49.944088,15.0406713,KO,CZ
+"Zásmuky,Sobočice",49.9442635,15.0405922,KO,CZ
 "Zásmuky,u sokolovny",49.9522972,15.0385532,KO,CZ
 "Zásmuky,u sokolovny",49.9521866,15.036727,KO,CZ
 "Zásmuky,žel.st.",49.9605064,15.0318222,KO,CZ
@@ -18662,6 +18695,7 @@ Zbýšov,49.81138,15.3525915,KH,CZ
 "Zbýšov,Damírov",49.8130264,15.3224344,KH,CZ
 "Zbýšov,Hrby",49.8044548,15.33738,KH,CZ
 "Zbýšov,Hrby",49.8045158,15.3372841,KH,CZ
+"Zbýšov,Chlum",49.7856979,15.3666773,KH,CZ
 "Zbýšov,Klucké Chvalovice",49.8062172,15.377593,KH,CZ
 "Zbýšov,Klucké Chvalovice",49.80627,15.3775578,KH,CZ
 "Zbýšov,Krchlebská Lhota",49.81244,15.34079,KH,CZ
@@ -18725,6 +18759,7 @@ Zdiměřická,50.02197,14.5177336,AB,CZ
 Zdiměřická,50.02252,14.5174513,AB,CZ
 "Praha,Zdiměřická",50.02252,14.5174513,AB,CZ
 Zdislavice,49.68616,14.975379,BN,CZ
+Zdislavice,49.68598,14.9754009,BN,CZ
 "Zdislavice,rozc.Úlehle",49.6949425,14.9683075,BN,CZ
 "Zdislavice,rozc.Úlehle",49.69488,14.9681082,BN,CZ
 "Zdislavice,silo",49.6885338,14.9658155,BN,CZ
@@ -18750,8 +18785,6 @@ Zelené domky,50.01643,14.4689531,AB,CZ
 "Zelenecká Lhota,odb.Záhuby",50.4053,15.1670923,JC,CZ
 "Zelenecká Lhota,odb.Záhuby",50.4053535,15.1671124,JC,CZ
 "Zelenecká Lhota,rozc.",50.4045525,15.1758995,JC,CZ
-"Zelenecká Lhota,Záhuby",50.3977661,15.1728153,JC,CZ
-"Zelenecká Lhota,Záhuby",50.3977432,15.1727381,JC,CZ
 Zeleneč,50.13318,14.6606092,PH,CZ
 Zeleneč,50.1333542,14.660717,PH,CZ
 "Zeleneč,Bezručova",50.13222,14.6603508,PH,CZ
@@ -18886,8 +18919,13 @@ Zoo Praha - Sklenářka,50.1203575,14.4034262,AB,CZ
 Zoo Praha - Sklenářka,50.12025,14.40347,AB,CZ
 Zoo Praha - Troja,50.11675,14.4117346,AB,CZ
 Zoo Praha - Troja,50.1165123,14.41148,AB,CZ
+"Zruč n.Sáz.,Domahoř,rozc.",49.73013,15.0984325,KH,CZ
+"Zruč n.Sáz.,Domahoř,rozc.",49.73015,15.0985575,KH,CZ
+"Zruč n.Sáz.,Dubina",49.7569351,15.108923,KH,CZ
+"Zruč n.Sáz.,Dubina",49.7569351,15.108799,KH,CZ
 "Zruč n.Sáz.,Dubina,háj.",49.7597733,15.1126537,KH,CZ
 "Zruč n.Sáz.,Dubina,háj.",49.7597847,15.1125584,KH,CZ
+"Zruč n.Sáz.,Dubina,háj.",49.759552,15.1121922,KH,CZ
 "Zruč n.Sáz.,Dubinská",49.74645,15.1030273,KH,CZ
 "Zruč n.Sáz.,Dubinská",49.7464561,15.1031694,KH,CZ
 "Zruč n.Sáz.,Na Pohoří",49.7465553,15.0972471,KH,CZ
@@ -18897,8 +18935,8 @@ Zoo Praha - Troja,50.1165123,14.41148,AB,CZ
 "Zruč n.Sáz.,Nesměřice",49.72837,15.0781307,KH,CZ
 "Zruč n.Sáz.,Nový hřbitov",49.7525673,15.0999041,KH,CZ
 "Zruč n.Sáz.,Nový hřbitov",49.752533,15.1000357,KH,CZ
-"Zruč n.Sáz.,prům.zóna Jih",49.7326546,15.0923128,KH,CZ
-"Zruč n.Sáz.,prům.zóna Jih",49.7326469,15.0925407,KH,CZ
+"Zruč n.Sáz.,prům.zóna Jih",49.7344055,15.090661,KH,CZ
+"Zruč n.Sáz.,prům.zóna Jih",49.7349319,15.0920391,KH,CZ
 "Zruč n.Sáz.,rozhledna Babka",49.755497,15.1005726,KH,CZ
 "Zruč n.Sáz.,rozhledna Babka",49.7550621,15.10063,KH,CZ
 "Zruč n.Sáz.,Sázavan",49.7431,15.0878534,KH,CZ
@@ -18908,13 +18946,13 @@ Zoo Praha - Troja,50.1165123,14.41148,AB,CZ
 "Zruč n.Sáz.,Želivec",49.7626038,15.1285448,KH,CZ
 "Zruč n.Sáz.,Želivec,rozc.k žel.zast.",49.75216,15.1384954,KH,CZ
 "Zruč n.Sáz.,Želivec,rozc.k žel.zast.",49.7536469,15.141427,KH,CZ
-Zruč nad Sázavou (u nádraží),49.7391434,15.1040726,KH,CZ
-"Zruč n.Sáz.,Zruč nad Sázavou (u nádraží)",49.7391434,15.1040726,KH,CZ
 Zvánovice,49.932045,14.777915,PH,CZ
 "Zvánovice,Kádov",49.93722,14.7805729,PH,CZ
 "Zvánovice,Kádov",49.93699,14.7803774,PH,CZ
 Zvěřínek,50.1553421,15.0077429,NB,CZ
 Zvěřínek,50.1555328,15.0074987,NB,CZ
+"Zvěřínek,rozc.Hořátev",50.1520042,15.005744,NB,CZ
+"Zvěřínek,rozc.Hořátev",50.15205,15.0056391,NB,CZ
 Zvěstov,49.6338234,14.7940683,BN,CZ
 Zvěstov,49.6339531,14.7940712,BN,CZ
 "Zvěstov,Libouň",49.634285,14.8189716,BN,CZ
@@ -18944,21 +18982,18 @@ Zvole,49.9336433,14.4227877,PZ,CZ
 "Zvole,Nová Zvole",49.923893,14.42129,PZ,CZ
 "Zvole,škola",49.93444,14.4184637,PZ,CZ
 "Zvole,škola",49.9345055,14.41844,PZ,CZ
+Zvoleněves,50.23061,14.1827431,KD,CZ
+Zvoleněves,50.23069,14.1828384,KD,CZ
 "Zvoleněves,hostinec",50.2311363,14.18228,KD,CZ
 "Zvoleněves,hostinec",50.23134,14.1819973,KD,CZ
-Zvonařka,50.0706863,14.4341726,AB,CZ
-"Praha,Zvonařka",50.0706863,14.4341726,AB,CZ
-Zvonařka,50.0711479,14.4348221,AB,CZ
-"Praha,Zvonařka",50.0711479,14.4348221,AB,CZ
-Žabonosy,50.03531,15.02723,KO,CZ
 Žabonosy,50.03613,15.0317268,KO,CZ
 Žabonosy,50.03602,15.0322027,KO,CZ
 Žabovřeská,49.9702835,14.385684,AB,CZ
 "Praha,Žabovřeská",49.9702835,14.385684,AB,CZ
 Žabovřesky,49.9648247,14.3831615,AB,CZ
 "Praha,Žabovřesky",49.9648247,14.3831615,AB,CZ
-Žabovřesky,49.9648552,14.3833151,AB,CZ
-"Praha,Žabovřesky",49.9648552,14.3833151,AB,CZ
+Žabovřesky,49.96542,14.3840971,AB,CZ
+"Praha,Žabovřesky",49.96542,14.3840971,AB,CZ
 Žákava,49.63054,13.52934,PJ,CZ
 Žákava,49.63048,13.5292149,PJ,CZ
 "Žákava,rozc.0.5",49.6324577,13.5362978,PJ,CZ
@@ -19016,6 +19051,12 @@ Zvonařka,50.0711479,14.4348221,AB,CZ
 "Žďár,Žehrov",50.530098,15.10047,MB,CZ
 "Žďár,Žehrov",50.5301437,15.1005793,MB,CZ
 "Žďárek,Hvězda",50.6339378,15.1117678,LI,CZ
+"Ždírec,Bořejov",50.5113144,14.6191616,CL,CZ
+"Ždírec,Bořejov",50.5112457,14.6191063,CL,CZ
+"Ždírec,náves",50.5157967,14.6238089,CL,CZ
+"Ždírec,náves",50.5156822,14.6238871,CL,CZ
+"Ždírec,Ždírecký Důl",50.5203667,14.61064,CL,CZ
+"Ždírec,Ždírecký Důl",50.52031,14.6106157,CL,CZ
 "Žebrák,nám.",49.8758049,13.8966188,BE,CZ
 "Žebrák,nám.",49.8758469,13.8961039,BE,CZ
 "Žebrák,prům.zóna Jih",49.8615,13.8936071,BE,CZ
@@ -19082,6 +19123,8 @@ Zvonařka,50.0711479,14.4348221,AB,CZ
 "Praha,Želivského",50.0777664,14.472971,AB,CZ
 Želivského,50.0797234,14.4726162,AB,CZ
 "Praha,Želivského",50.0797234,14.4726162,AB,CZ
+Želivského,50.07984,14.4786453,AB,CZ
+"Praha,Želivského",50.07984,14.4786453,AB,CZ
 Želivského,50.0780258,14.4760685,AB,CZ
 "Praha,Želivského",50.0780258,14.4760685,AB,CZ
 Želivského,50.07854,14.4748917,AB,CZ
@@ -19127,7 +19170,8 @@ Zvonařka,50.0711479,14.4348221,AB,CZ
 "Žitovlice,Pojedy",50.2884026,15.13315,NB,CZ
 Živcová,49.9908,14.3683605,AB,CZ
 "Praha,Živcová",49.9908,14.3683605,AB,CZ
-"Žiželice,Hradišťko II",50.1179237,15.4211082,KO,CZ
+"Žiželice,Hradišťko II",50.1170731,15.4196815,KO,CZ
+"Žiželice,Hradišťko II",50.11695,15.4197035,KO,CZ
 "Žiželice,Končice",50.1329269,15.3858976,KO,CZ
 "Žiželice,Končice",50.13291,15.3856077,KO,CZ
 "Žiželice,Loukonosy",50.12748,15.4199486,KO,CZ
@@ -19171,13 +19215,6 @@ Zvonařka,50.0711479,14.4348221,AB,CZ
 "Žleby,Šumava",49.89125,15.4900751,KH,CZ
 "Žleby,Zehuby",49.870224,15.482666,KH,CZ
 "Žleby,Zehuby",49.8701668,15.4828386,KH,CZ
-"Žlutice,Nádražní",50.0888443,13.1640263,KV,CZ
-"Žlutice,Nádražní",50.08874,13.1637726,KV,CZ
-"Žlutice,Protivec,žel.st.",50.0993347,13.2121229,KV,CZ
-"Žlutice,zahradnictví",50.084198,13.1818857,KV,CZ
-"Žlutice,zahradnictví",50.0842628,13.18191,KV,CZ
-"Žlutice,žel.st.",50.08538,13.1587839,KV,CZ
-"Žlutice,žel.st.",50.085453,13.1584063,KV,CZ
 Županovice,49.7069,14.2984953,PB,CZ
 Žvahov,50.0439873,14.4014511,AB,CZ
 "Praha,Žvahov",50.0439873,14.4014511,AB,CZ

@@ -3,21 +3,11 @@
 "Babice,,pošta",49.122208,17.478191,UH,CZ
 "Bařice-Vel.Těšany,Bařice,škola",49.245094,17.427628,KM,CZ
 "Bařice-Vel.Těšany,Bařice,škola",49.245174,17.427605,KM,CZ
-"Benešov,Antuškova",49.7868271,14.6888714,BN,CZ
-"Benešov,Antuškova",49.78684,14.6889954,BN,CZ
-"Benešov,Boušice",49.775127,14.738317,BN,CZ
-"Benešov,Boušice",49.7751274,14.7383165,BN,CZ
-"Benešov,Boušice",49.775192,14.738275,BN,CZ
-"Benešov,Boušice",49.7751923,14.7382746,BN,CZ
 "Benešov,Dlouhé Pole,rozc.",49.77726,14.720007,BN,CZ
 "Benešov,Dlouhé Pole,rozc.",49.77726,14.7200079,BN,CZ
 "Benešov,Dlouhé Pole,rozc.",49.77739,14.7195787,BN,CZ
 "Benešov,Dlouhé Pole,rozc.",49.777393,14.719579,BN,CZ
 "Benešov,Masarykovo náměstí",49.7836761,14.6901636,BN,CZ
-"Benešov,Na Bezděkově",49.781868,14.6912231,BN,CZ
-"Benešov,Na Bezděkově",49.78239,14.6914968,BN,CZ
-"Benešov,Technické služby",49.7876968,14.6930962,BN,CZ
-"Benešov,Technické služby",49.7877731,14.69301,BN,CZ
 "Bílovice,,točna",49.100048,17.547504,UH,CZ
 "Bojkovice,,Fučíkova čtvrť",49.039543,17.796509,UH,CZ
 "Bojkovice,,městský úřad",49.03679,17.810947,UH,CZ
@@ -47,8 +37,6 @@
 "Buchlovice,,Zahrady",49.093525,17.328243,UH,CZ
 "Bučovice,,zdrav.stř.",49.148113,17.005644,VY,CZ
 "Bučovice,,zdrav.stř.",49.148304,17.005228,VY,CZ
-"Bystřice,Opřetice",49.71358,14.67288,BN,CZ
-"Bystřice,Opřetice",49.71365,14.6729889,BN,CZ
 "Bystřice p.Host.,,Lidrukov",49.402225,17.655647,KM,CZ
 "Bystřice p.Host.,Rychlov,Amerika",49.405907,17.644997,KM,CZ
 "Čechtice,prodejna",49.62473,15.047758,BN,CZ
@@ -56,19 +44,11 @@
 "Čechtice,prodejna",49.6248,15.047917,BN,CZ
 "Čechtice,prodejna",49.6248,15.0479174,BN,CZ
 "Čechtice,,prodejna",49.6248017,15.0479175,BN,CZ
-"Červený Újezd,Nové Dvory",49.56513,14.604866,BN,CZ
-"Červený Újezd,Nové Dvory",49.5653534,14.6047754,BN,CZ
-"Červený Újezd,rozc.Řikov",49.5726051,14.6047325,BN,CZ
-"Červený Újezd,rozc.Řikov",49.5726433,14.6046228,BN,CZ
 "České Budějovice,,Jaromíra Boreckého",48.98712,14.459094,CB,CZ
 "Choryně,,Agrochemický podnik",49.504578,17.911726,VS,CZ
 "Choryně,,Agrochemický podnik",49.50471,17.911097,VS,CZ
 "Choryně,,Jednota",49.499344,17.90202,VS,CZ
 "Choryně,,Jednota",49.499443,17.902304,VS,CZ
-"Chotěšice,Malá Strana",50.26651,15.281641,NB,CZ
-"Chotěšice,Malá Strana",50.266514,15.281641,NB,CZ
-"Chotěšice,Malá Strana",50.26657,15.281739,NB,CZ
-"Chotěšice,Malá Strana",50.26657,15.2817392,NB,CZ
 "Chropyně,,nám. u ulice Míru",49.357674,17.362787,KM,CZ
 "Chvalnov-Lísky,Chvalnov,rozc.",49.164177,17.243729,KM,CZ
 "Chvalnov-Lísky,Chvalnov,rozc.",49.164215,17.24376,KM,CZ
@@ -118,10 +98,6 @@
 "Horažďovice,Komušín",49.361682741065486,13.76355972747794,KT,CZ
 "Horažďovice,,předměstí u háj.",49.330311762849185,13.747306625802608,KT,CZ
 "Horažďovice,,u škrobárny",49.318094781771144,13.719369728494737,KT,CZ
-"Horní Kruty,Újezdec",49.89965,14.947316,KO,CZ
-"Horní Kruty,Újezdec",49.89965,14.9473162,KO,CZ
-"Horní Kruty,Újezdec",49.899757,14.947238,KO,CZ
-"Horní Kruty,Újezdec",49.8997574,14.947238,KO,CZ
 "Hostětín,,obecní úřad",49.049896,17.879164,UH,CZ
 "Hovězí,Hořansko,Kozinec",49.28363,18.042597,VS,CZ
 "Hovězí,Hořansko,Kozinec",49.28365,18.042627,VS,CZ
@@ -177,16 +153,7 @@
 "Karolín,,rozc.1.0",49.232258,17.444696,KM,CZ
 "Karolín,,točna",49.23168,17.42982,KM,CZ
 "Kelč,Komárovice,mlýn",49.48004,17.8463,VS,CZ
-"Klatovy,,Nádražní u soudu",49.40056538501788,13.285798979957143,KT,CZ
-"Klatovy,,nám.Míru",49.39505873991598,13.293883735744851,KT,CZ
-"Klatovy,,Plzeňská u podchodu",49.39732558384486,13.29159922906148,KT,CZ
-"Klatovy,,Studentská ul.",49.39384344308021,13.299985262184546,KT,CZ
 "Klatovy,,u aut.nádr.",49.40122529078014,13.279357806008052,KT,CZ
-"Klatovy,,u parku",49.38982974386967,13.297102455871565,KT,CZ
-"Klatovy,,Zahradní",49.39151042788501,13.281984958205843,KT,CZ
-"Kolín,Atletický stadion",50.0357246,15.1915646,KO,CZ
-"Kolín,U Borků",50.0357056,15.1994858,KO,CZ
-"Kolín,U Borků",50.0357933,15.1993694,KO,CZ
 "Koryčany,Blišice",49.12172,17.16392,KM,CZ
 "Koryčany,Blišice,kopec",49.1168,17.163782,KM,CZ
 "Koryčany,Blišice,kopec",49.11681,17.163702,KM,CZ
@@ -194,23 +161,6 @@
 "Koryčany,,garáže",49.112617,17.163485,KM,CZ
 "Koryčany,,přehrada",49.117104,17.18884,KM,CZ
 "Koryčany,,přehrada",49.117146,17.18889,KM,CZ
-"Kostelec n.Č.l.,na Skalce",49.99295,14.840257,PH,CZ
-"Kostelec n.Č.l.,na Skalce",49.9929543,14.8402567,PH,CZ
-"Kostelec n.Č.l.,na Skalce",49.99302,14.8391066,PH,CZ
-"Kostelec n.Č.l.,na Skalce",49.99302,14.839107,PH,CZ
-"Kralupy n.Vlt.,Lidové nám.",50.236797,14.2905,ME,CZ
-"Kralupy n.Vlt.,Lidové nám.",50.2367973,14.2905,ME,CZ
-"Kralupy n.Vlt.,Lidové nám.",50.23684,14.29083,ME,CZ
-"Kralupy n.Vlt.,Na Hrázi",50.23291,14.2807,ME,CZ
-"Kralupy n.Vlt.,Na Hrázi",50.23294,14.28028,ME,CZ
-"Kralupy n.Vlt.,Růžové údolí",50.2342758,14.285532,ME,CZ
-"Kralupy n.Vlt.,Růžové údolí",50.234276,14.285532,ME,CZ
-"Kralupy n.Vlt.,Růžové údolí",50.2343025,14.2859058,ME,CZ
-"Kralupy n.Vlt.,Růžové údolí",50.234303,14.285906,ME,CZ
-"Křesetice,rozc.Úmonín",49.907604,15.264625,KH,CZ
-"Křesetice,rozc.Úmonín",49.9076042,15.2646246,KH,CZ
-"Křesetice,rozc.Úmonín",49.90774,15.2647238,KH,CZ
-"Křesetice,rozc.Úmonín",49.907745,15.264724,KH,CZ
 "Kroměříž,Bílany,točna",49.311295,17.425894,KM,CZ
 "Kroměříž,,Dům kultury",49.29809,17.398504,KM,CZ
 "Kroměříž,,Tovačovského",49.299767,17.398731,KM,CZ
@@ -228,12 +178,6 @@ Kudlovice,49.130756,17.455923,UH,CZ
 "Kunovice,,Panská",49.04228,17.462976,UH,CZ
 "Kuňovice,rozc.",49.65666,15.0042639,BN,CZ
 "Kuňovice,rozc.",49.656723,15.004292,BN,CZ
-"Kutná Hora,Karlov,Klimeška",49.9470329,15.2787647,KH,CZ
-"Kutná Hora,Karlov,Klimeška",49.947033,15.278765,KH,CZ
-"Kutná Hora,Karlov,prům.zóna",49.93416,15.275805,KH,CZ
-"Kutná Hora,Karlov,prům.zóna",49.9341621,15.2758055,KH,CZ
-"Kutná Hora,Karlov,prům.zóna",49.934364,15.27614,KH,CZ
-"Kutná Hora,Karlov,prům.zóna",49.9343643,15.27614,KH,CZ
 "Kvasice,,cihelna",49.235313,17.45258,KM,CZ
 "Kvasice,,Nový dvůr",49.228188,17.470312,KM,CZ
 "Kyselovice,,Chropyňská",49.37394,17.397509,KM,CZ
@@ -250,14 +194,6 @@ Kudlovice,49.130756,17.455923,UH,CZ
 "Lešná,Mštěnovice,Podboří",49.509212,17.954737,VS,CZ
 "Lešná,Perná,farma ZD",49.527344,17.944384,VS,CZ
 "Lešná,Vysoká,točna",49.51848,17.947254,VS,CZ
-Libovice,50.234848,14.017306,KD,CZ
-Libovice,50.234848,14.0173063,KD,CZ
-Libovice,50.2349739,14.0172892,KD,CZ
-Libovice,50.234978,14.017289,KD,CZ
-"Libovice,Kejkol",50.2343178,14.0013943,KD,CZ
-"Libovice,Kejkol",50.23432,14.001394,KD,CZ
-"Libovice,Kejkol",50.2344437,14.0012932,KD,CZ
-"Libovice,Kejkol",50.234444,14.001293,KD,CZ
 "Litenčice,,ovocná školka",49.207596,17.204844,KM,CZ
 Loket u Čechtic,49.654724,15.113229,BN,CZ
 Loket u Čechtic,49.6547241,15.1132288,BN,CZ
@@ -284,14 +220,6 @@ Loket u Čechtic,49.65477,15.113517,BN,CZ
 "Luhačovice,,Valaška",49.088924,17.736609,ZL,CZ
 "Lutonina,,most",49.238625,17.882711,ZL,CZ
 "Lutonina,,most",49.238663,17.882772,ZL,CZ
-Mezno,49.534615,14.644216,BN,CZ
-Mezno,49.53462,14.6442156,BN,CZ
-Mezno,49.5347328,14.64427,BN,CZ
-Mezno,49.534733,14.64427,BN,CZ
-"Mezno,Stupčice",49.5353737,14.62778,BN,CZ
-"Mezno,Stupčice",49.535378,14.62778,BN,CZ
-"Mezno,Stupčice",49.5354156,14.6277294,BN,CZ
-"Mezno,Stupčice",49.535416,14.627729,BN,CZ
 "Modřice, Agropodnik",49.115717,16.606647,BO,CZ
 "Modřice, Uhelné sklady",49.118318,16.606162,BO,CZ
 "Modřice, Uhelné sklady",49.118377,16.606278,BO,CZ
@@ -307,14 +235,6 @@ Mezno,49.534733,14.64427,BN,CZ
 "Morkovice-Slížany,,Skavsko",49.224953,17.188148,KM,CZ
 "Morkovice-Slížany,Slížany,točna",49.243465,17.227362,KM,CZ
 "Nesovice,,pož.zbroj.",49.15055,17.081644,VY,CZ
-"Neveklov,Spolí",49.745777,14.517797,BN,CZ
-"Neveklov,Spolí",49.7457771,14.5177965,BN,CZ
-"Neveklov,Spolí",49.74584,14.5175467,BN,CZ
-"Neveklov,Spolí",49.74584,14.517547,BN,CZ
-"Neveklov,Zádolí,rozc.",49.736805,14.5079117,BN,CZ
-"Neveklov,Zádolí,rozc.",49.73681,14.507912,BN,CZ
-"Neveklov,Zádolí,rozc.",49.736942,14.507785,BN,CZ
-"Neveklov,Zádolí,rozc.",49.7369423,14.5077848,BN,CZ
 "Nová Dědina,,kopaniny",49.21785,17.459394,KM,CZ
 "Nová Dědina,,kopaniny",49.21788,17.459356,KM,CZ
 "Nová Dědina,,ObÚ",49.211346,17.454838,KM,CZ
@@ -323,10 +243,6 @@ Mezno,49.534733,14.64427,BN,CZ
 "Nová Dědina,,točna",49.208683,17.450142,KM,CZ
 "Nový Hrozenkov,Lušová,u Tlašků",49.33163,18.163889,VS,CZ
 "Nový Hrozenkov,Lušová,u Tlašků",49.33172,18.163902,VS,CZ
-Olšanská,50.0834236,14.46454,AB,CZ
-Olšanská,50.083424,14.46454,AB,CZ
-Olšanská,50.083477,14.4653978,AB,CZ
-Olšanská,50.083477,14.465398,AB,CZ
 "Omice, sokolovna",49.17196,16.454815,BO,CZ
 "Omice, sokolovna",49.171992,16.454951,BO,CZ
 "Omice, sokolovna",49.17202299999999,16.455087,BO,CZ
@@ -355,11 +271,6 @@ Olšanská,50.083477,14.465398,AB,CZ
 "Pozděchov,,točna",49.22519,17.964396,VS,CZ
 "Pozlovice,,přehrada",49.12037,17.775097,ZL,CZ
 "Pozlovice,,PV ZD",49.12268,17.75844,ZL,CZ
-"Praha,Morseova",50.03507,14.5589676,AB,CZ
-"Praha,Morseova",50.03515,14.558836,AB,CZ
-"Prosenická Lhota,Luhy",49.677032,14.488495,PB,CZ
-"Prosenická Lhota,Luhy",49.6770325,14.4884949,PB,CZ
-"Prosenická Lhota,Luhy",49.6771,14.48862,PB,CZ
 "Rokytnice,Kochavec,horní zast.",49.048187,17.937628,ZL,CZ
 "Rokytnice,Kochavec,horní zast.",49.048286,17.937666,ZL,CZ
 "Rokytnice,Kochavec,točna",49.039577,17.937834,ZL,CZ
@@ -395,12 +306,6 @@ Rudimov,49.07955,17.828203,ZL,CZ
 "Staré Hutě,,u kříže",49.129017,17.277464,UH,CZ
 "Střítež n.Bečvou,,lesní záv.",49.46569,18.074266,VS,CZ
 "Střížovice,,rozc.0.5",49.25176,17.442375,KM,CZ
-"Struhařov,Myslíč,rozc.",49.7729034,14.7268686,BN,CZ
-"Struhařov,Myslíč,rozc.",49.7729225,14.7266207,BN,CZ
-"Struhařov,Střížkov",49.78565,14.7759266,BN,CZ
-"Struhařov,Střížkov",49.7856636,14.7758675,BN,CZ
-"Struhařov,Věřice",49.7850876,14.7703209,BN,CZ
-"Struhařov,Věřice",49.7851219,14.7703762,BN,CZ
 "Stupava,,na kopečku",49.111496,17.24688,UH,CZ
 "Stupava,,na kopečku",49.11231,17.247196,UH,CZ
 "Suchá Loz,Volenov",48.96749,17.681206,UH,CZ
@@ -412,10 +317,6 @@ Rudimov,49.07955,17.828203,ZL,CZ
 "Suchá Loz,,ZD",48.969715,17.703714,UH,CZ
 Sulimov,49.22654,17.423298,KM,CZ
 Sulimov,49.22655,17.423113,KM,CZ
-"Teplýšovice,Čeňovice",49.793167,14.794044,BN,CZ
-"Teplýšovice,Čeňovice",49.7931671,14.7940445,BN,CZ
-"Teplýšovice,Čeňovice",49.79325,14.794051,BN,CZ
-"Teplýšovice,Čeňovice",49.79325,14.7940512,BN,CZ
 "Tlučná,,žel.st.",49.72509039471016,13.240890163183629,PS,CZ
 "Tlumačov,,Holešovská",49.25688,17.497637,ZL,CZ
 "Tlumačov,,Holešovská",49.256977,17.497612,ZL,CZ
@@ -425,16 +326,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Trnava,,pekárna",49.301517,17.849873,ZL,CZ
 "Trnava,,pekárna",49.30158,17.849966,ZL,CZ
 "Troubsko, Lísek",49.171814999999995,16.480037,BO,CZ
-"Tupadly,V Lipách",49.86663,15.39894,KH,CZ
-"Tupadly,V Lipách",49.866642,15.3987894,KH,CZ
-"Týnec n.Sáz.,Pecerady,hřiště",49.83723,14.609398,BN,CZ
-"Týnec n.Sáz.,Pecerady,hřiště",49.8372345,14.6093979,BN,CZ
-"Týnec n.Sáz.,Pecerady,hřiště",49.8373146,14.6091614,BN,CZ
-"Týnec n.Sáz.,Pecerady,hřiště",49.837315,14.609161,BN,CZ
-"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.8346329,14.6061525,BN,CZ
-"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.834633,14.606153,BN,CZ
-"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.8347969,14.6061649,BN,CZ
-"Týnec n.Sáz.,Pecerady,Podhajský ryb.",49.834797,14.606165,BN,CZ
 "Ublo,,MŠ",49.2293,17.906124,ZL,CZ
 "Ublo,,zast.",49.23385,17.899652,ZL,CZ
 "Ublo,,zast.",49.23496,17.898954,ZL,CZ
@@ -467,10 +358,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Valašské Meziříčí,,Uhelné sklady",49.48361,17.956505,VS,CZ
 "Vápenice,,hor.konec",48.960377,17.832657,UH,CZ
 "Vápenice,,točna",48.957657,17.827105,UH,CZ
-"Velká Buková,Kalubice,rozc.",50.04411,13.8384218,RA,CZ
-"Velká Buková,Kalubice,rozc.",50.04411,13.838422,RA,CZ
-"Velká Buková,Kalubice,rozc.",50.04424,13.8384638,RA,CZ
-"Velká Buková,Kalubice,rozc.",50.04424,13.838464,RA,CZ
 "Velké Karlovice,Miloňov,hotel",49.38321,18.314878,VS,CZ
 "Velké Karlovice,Miloňov,penzion",49.377106,18.304453,VS,CZ
 "Velké Karlovice,Miloňov,rozc.",49.365307,18.308956,VS,CZ
@@ -482,10 +369,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Velké Karlovice,Tísňavy,U Vojvodíků",49.35225,18.329556,VS,CZ
 "Velké Karlovice,Tísňavy,výrobní zóna",49.348904,18.325,VS,CZ
 "Velký Bor,Slivonice",49.369751568627585,13.784800571915563,KT,CZ
-"Velký Osek,Šanghaj",50.097065,15.196736,KO,CZ
-"Velký Osek,Šanghaj",50.097065,15.1967363,KO,CZ
-"Velký Osek,Šanghaj",50.097347,15.196924,KO,CZ
-"Velký Osek,Šanghaj",50.0973473,15.1969242,KO,CZ
 "Veselí n.Mor.,Břestek",48.9612,17.39163,HO,CZ
 "Veselí n.Mor.,Břestek",48.96166,17.392134,HO,CZ
 "Veselí n.Mor.,Břestek",48.962105,17.392534,HO,CZ
@@ -501,10 +384,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Vizovice,Chrastěšov,Obecní dům",49.249687,17.856125,ZL,CZ
 "Vizovice,Chrastěšov,střed",49.243893,17.85436,ZL,CZ
 "Vizovice,Chrastěšov,střed",49.243904,17.854338,ZL,CZ
-"Vlašim,Bolina",49.6805267,14.9540071,BN,CZ
-"Vlašim,Bolina",49.680527,14.954007,BN,CZ
-"Vlašim,Bolina",49.680805,14.954431,BN,CZ
-"Vlašim,Bolina",49.6808052,14.9544306,BN,CZ
 "Vlašim,jesle",49.704937,14.8936157,BN,CZ
 "Vlašim,jesle",49.704937,14.893616,BN,CZ
 "Vlašim,,jesle",49.705006,14.892739,BN,CZ
@@ -547,12 +426,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Vlašim,žel.st.",49.70127,14.8966951,BN,CZ
 "Vlčnov,,Brodská",49.01013,17.582989,UH,CZ
 "Vlčnov,,Brodská",49.010227,17.582745,UH,CZ
-"Vrátno,horní část",50.433247,14.694663,MB,CZ
-"Vrátno,horní část",50.43325,14.694663,MB,CZ
-"Vrátno,horní část",50.433292,14.694513,MB,CZ
-"Vrátno,horní část",50.4332924,14.6945133,MB,CZ
-"Vrbice,kult.dům",50.1796761,15.2268715,NB,CZ
-"Vrbice,kult.dům",50.179718,15.227109,NB,CZ
 "Vrbka,Tabarky",49.20773,17.42302,KM,CZ
 "Vrbka,Tabarky",49.207752,17.42302,KM,CZ
 "Všeradice,zámek",49.873413,14.108634,BE,CZ
@@ -574,8 +447,6 @@ Sulimov,49.22655,17.423113,KM,CZ
 "Záříčí,,u mostu",49.393806,17.366655,KM,CZ
 Zástřizly,49.149883,17.236368,KM,CZ
 "Zborovice,,škola",49.24783,17.283224,KM,CZ
-"Zbýšov,Chlum",49.785694,15.366677,KH,CZ
-"Zbýšov,Chlum",49.7856979,15.3666773,KH,CZ
 "Zdounky,Divoky",49.209965,17.309158,KM,CZ
 "Želechovice n.Dřev.,,střed",49.217728,17.745884,ZL,CZ
 "Zlín,Chlum",49.230103,17.60211,ZL,CZ
@@ -589,7 +460,32 @@ Zástřizly,49.149883,17.236368,KM,CZ
 "Zubří,,Klub",49.46309,18.090605,VS,CZ
 "Zubří,,výzk.ústav",49.46339,18.082829,VS,CZ
 "Zubří,,výzk.ústav",49.463493,18.082945,VS,CZ
-Zvoleněves,50.23061,14.182743,KD,CZ
-Zvoleněves,50.23061,14.1827431,KD,CZ
-Zvoleněves,50.230686,14.182838,KD,CZ
-Zvoleněves,50.23069,14.1828384,KD,CZ
+"Praha,Delta",50.0471878,14.4574938,AB,CZ
+"Praha,Filadelfie",50.04862,14.4531975,AB,CZ
+"Jílové u Prahy,Kamenná Vrata",49.89857,14.4687672,PZ,CZ
+"Jílové u Prahy,Kamenná Vrata",49.8993721,14.4685678,PZ,CZ
+"Kladno,A.Škváry",50.1490135,14.0851431,KD,CZ
+"Kladno,A.Škváry",50.14936,14.0855,KD,CZ
+"Kladno,Bresson",50.146,14.0786657,KD,CZ
+"Kladno,Bresson",50.1449852,14.0771618,KD,CZ
+"Kladno,Ostrovec",50.15048,14.0892334,KD,CZ
+"Kladno,Ostrovec",50.1507721,14.08929,KD,CZ
+"Kolín,Jaselská",50.0254326,15.1963186,KO,CZ
+"Kolín,Jaselská",50.0262451,15.19509,KO,CZ
+"Kolín,PZKO CEVA",50.0633736,15.2250843,KO,CZ
+"Kolín,PZKO NIPPON",50.0754623,15.2272835,KO,CZ
+"Kolín,PZKO TOYOTA TSUSHO",50.07353,15.2177753,KO,CZ
+"Milovice,5.května",50.22565,14.8913507,NB,CZ
+"Milovice,5.května",50.2247238,14.8912773,NB,CZ
+"Milovice,škola",50.2286263,14.8861322,NB,CZ
+"Milovice,škola",50.22851,14.8859787,NB,CZ
+"Praha,Nádraží Krč",50.0359077,14.4438257,AB,CZ
+"Praha,Nádraží Krč",50.0346947,14.4438944,AB,CZ
+Počepice,49.59557,14.3821659,PB,CZ
+Počepice,49.59538,14.3823442,PB,CZ
+"Počepice,Oukřtalov",49.5844841,14.3790865,PB,CZ
+"Počepice,Oukřtalov",49.5844841,14.3791742,PB,CZ
+"Praha,Poříčanská",50.1056366,14.5446644,AB,CZ
+"Praha,Poříčanská",50.10575,14.54446,AB,CZ
+"Štědrá,žel.zast.",50.0503769,13.1212568,KV,CZ
+"Štědrá,žel.zast.",50.0503845,13.1213531,KV,CZ

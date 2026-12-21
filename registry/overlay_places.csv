@@ -1,4 +1,68 @@
 source_id,group_key,place_id,status,note
+delfi-gtfs,group:delfi-gtfs:group:000018060201:folmava-cel-grenze,delfi:stop:000018060201,active,"Folmava, cel. (Grenze)"
+delfi-gtfs,group:delfi-gtfs:group:000018060202:folmava-cel-grenze,delfi:stop:000018060202,active,"Folmava, cel. (Grenze)"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1350:eschlkam-penzenmühle,delfi:stop:de:09372:1350,active,"Eschlkam, Penzenmühle"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1351:eschlkam-cafe-bayerwald,delfi:stop:de:09372:1351,active,"Eschlkam, Cafe Bayerwald"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1355:eschlkam-gh-post,delfi:stop:de:09372:1355,active,"Eschlkam, Gh. Post"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1356:eschlkam-stachesried-ort,delfi:stop:de:09372:1356,active,"Eschlkam, Stachesried, Ort"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1361:eschlkam-warzenried,delfi:stop:de:09372:1361,active,"Eschlkam, Warzenried"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1457:furth-im-wald,delfi:stop:de:09372:1457,active,Furth im Wald
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1458:furth-im-wald-bayplatz,delfi:stop:de:09372:1458,active,"Furth im Wald, Bayplatz"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1467:furth-im-wald-blätterberg,delfi:stop:de:09372:1467,active,"Furth im Wald, Blätterberg"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1468:furth-im-wald-kötztinger-str,delfi:stop:de:09372:1468,active,"Furth im Wald, Kötztinger Str."
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1800:lam,delfi:stop:de:09372:1800,active,Lam
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1801:lam-abzw-bahnhof,delfi:stop:de:09372:1801,active,"Lam, Abzw. Bahnhof"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1804:lam-postamt,delfi:stop:de:09372:1804,active,"Lam, Postamt"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1805:lam-marktplatz,delfi:stop:de:09372:1805,active,"Lam, Marktplatz"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1806:lam-engelshütt,delfi:stop:de:09372:1806,active,"Lam, Engelshütt"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1807:lam-buchetbühl-ort,delfi:stop:de:09372:1807,active,"Lam, Buchetbühl, Ort"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1812:lam-absetz-gh-tanneneck,delfi:stop:de:09372:1812,active,"Lam, Absetz, Gh. Tanneneck"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1850:lohberg-thürnstein,delfi:stop:de:09372:1850,active,"Lohberg, Thürnstein"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1851:lohberg-altschrenkenthal,delfi:stop:de:09372:1851,active,"Lohberg, Altschrenkenthal"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1852:lohberg-neuschrenkenthal,delfi:stop:de:09372:1852,active,"Lohberg, Neuschrenkenthal"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1853:lohberg-schwarzenbach-steg,delfi:stop:de:09372:1853,active,"Lohberg, Schwarzenbach, Steg"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1855:lohberg-gasthaus-wastl,delfi:stop:de:09372:1855,active,"Lohberg, Gasthaus Wastl"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1856:lohberg-gemeindeverwaltung,delfi:stop:de:09372:1856,active,"Lohberg, Gemeindeverwaltung"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1857:lohberg-oberlohberg,delfi:stop:de:09372:1857,active,"Lohberg, Oberlohberg"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:1864:lohberg-lohberghütte-tierpark,delfi:stop:de:09372:1864,active,"Lohberg, Lohberghütte,Tierpark"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2010:neukirchen-hinterbuchberg-ort,delfi:stop:de:09372:2010,active,"Neukirchen,Hinterbuchberg, Ort"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2012:neukirchen-b-hl-bl-schule,delfi:stop:de:09372:2012,active,"Neukirchen b.Hl.Bl., Schule"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2018:neukirchen-b-hl-bl-kolmstein,delfi:stop:de:09372:2018,active,"Neukirchen b.Hl.Bl., Kolmstein"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2022:neuk-b-hl-bl-vorderb-abzw,delfi:stop:de:09372:2022,active,"Neuk. b.Hl.Bl., Vorderb.Abzw."
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2024:neukirchen-b-hl-bl-walching,delfi:stop:de:09372:2024,active,"Neukirchen b.Hl.Bl., Walching"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:2025:neukirchen-b-hl-bl-marktstr,delfi:stop:de:09372:2025,active,"Neukirchen b.Hl.Bl., Marktstr."
+delfi-gtfs,group:delfi-gtfs:group:de:09372:55194:mais-metzgerei-maurer,delfi:stop:de:09372:55194,active,"Mais, Metzgerei Maurer"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:55196:neukirchen-b-hl-blut-gewerbegebiet,delfi:stop:de:09372:55196,active,"Neukirchen b Hl.Blut, Gewerbegebiet"
+delfi-gtfs,group:delfi-gtfs:group:de:09372:55221:eschlkam-warzenr-hinterb-str,delfi:stop:de:09372:55221,active,"Eschlkam,Warzenr.Hinterb.Str."
+delfi-gtfs,group:delfi-gtfs:group:de:09372:77026:furth-im-wald-staatsgrenze,delfi:stop:de:09372:77026,active,"Furth im Wald, Staatsgrenze"
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3552:rosenthal-fußw-zum-schneebg,delfi:stop:de:14628:3552,active,Rosenthal Fußw. zum Schneebg.
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3620:bad-schandau-nationalparkbahnhof,delfi:stop:de:14628:3620,active,Bad Schandau Nationalparkbahnhof
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3628:bad-schandau-postelwitz,delfi:stop:de:14628:3628,active,Bad Schandau Postelwitz
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3920:sebnitz-bahnhof,delfi:stop:de:14628:3920,active,Sebnitz Bahnhof
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3921:sebnitz-busbahnhof,delfi:stop:de:14628:3921,active,Sebnitz Busbahnhof
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3922:sebnitz-markt,delfi:stop:de:14628:3922,active,Sebnitz Markt
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3923:sebnitz-kräutervital-bad,delfi:stop:de:14628:3923,active,Sebnitz KräuterVital-Bad
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3931:sebnitz-kreuzstraße,delfi:stop:de:14628:3931,active,Sebnitz Kreuzstraße
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3932:sebnitz-böhmische-straße,delfi:stop:de:14628:3932,active,Sebnitz Böhmische Straße
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3938:sebnitz-lange-straße,delfi:stop:de:14628:3938,active,Sebnitz Lange Straße
+delfi-gtfs,group:delfi-gtfs:group:de:14628:3950:sebnitz-hertigswalder-straße,delfi:stop:de:14628:3950,active,Sebnitz Hertigswalder Straße
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91389:kowary-krzaczyna-karpacka,delfi:stop:pl:18516:91389,active,"Kowary, Krzaczyna-Karpacka"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91390:kowary-ul-dworcowa-dworzec-01-02,delfi:stop:pl:18516:91390,active,"Kowary, ul. Dworcowa / Dworzec 01/02"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91470:karpacz-dw-stokrotka,delfi:stop:pl:18516:91470,active,Karpacz DW Stokrotka
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91471:karpacz-wang,delfi:stop:pl:18516:91471,active,"Karpacz, Wang"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91472:karpacz-pegaz,delfi:stop:pl:18516:91472,active,"Karpacz, Pegaz"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91473:karpacz-morskie-oko,delfi:stop:pl:18516:91473,active,"Karpacz, Morskie Oko"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91474:karpacz-bialy-jar,delfi:stop:pl:18516:91474,active,"Karpacz, Bialy Jar"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91475:karpacz-osrodek-zdrowia,delfi:stop:pl:18516:91475,active,"Karpacz, Osrodek Zdrowia"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91476:karpacz-bachus,delfi:stop:pl:18516:91476,active,"Karpacz, Bachus"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91477:karpacz-dworzec-kolejowy,delfi:stop:pl:18516:91477,active,"Karpacz, Dworzec Kolejowy"
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91485:ścięgny-kościół,delfi:stop:pl:18516:91485,active,Ścięgny - Kościół
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91661:karpacz-orlik-ul-skalna,delfi:stop:pl:18516:91661,active,Karpacz Orlik ul. Skalna
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91662:karpacz-relaks-ul-skalna,delfi:stop:pl:18516:91662,active,Karpacz Relaks ul. Skalna
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91665:karpacz-mercure-taxi-ul-obr-pokoju,delfi:stop:pl:18516:91665,active,Karpacz Mercure Taxi ul. Obr. Pokoju
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91669:karpacz-ul-skalna-granitowa,delfi:stop:pl:18516:91669,active,Karpacz ul. Skalna / Granitowa
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:91670:karpacz-ul-skalna-kosciuszki,delfi:stop:pl:18516:91670,active,Karpacz ul. Skalna / Kosciuszki
+delfi-gtfs,group:delfi-gtfs:group:pl:18516:92024:kowary-przelecz-okraj,delfi:stop:pl:18516:92024,active,"Kowary, Przelecz Okraj"
 ids-jmk-gtfs,ids-jmk-gtfs:U1051N3249,ids-jmk:stop:U1051N3249,active,"Bystrc, přístav"
 ids-jmk-gtfs,ids-jmk-gtfs:U1165N3255,ids-jmk:stop:U1165N3255,active,"Hrad Veveří, přístaviště"
 ids-jmk-gtfs,ids-jmk-gtfs:U1281N3250,ids-jmk:stop:U1281N3250,active,"Kozí horka, přístaviště"
@@ -9,6 +73,7 @@ ids-jmk-gtfs,ids-jmk-gtfs:U1571N3257,ids-jmk:stop:U1571N3257,active,Skály
 ids-jmk-gtfs,ids-jmk-gtfs:U1593N3251,ids-jmk:stop:U1593N3251,active,Sokolské koupaliště
 ids-jmk-gtfs,ids-jmk-gtfs:U1685N3252,ids-jmk:stop:U1685N3252,active,U kotvy
 ids-jmk-gtfs,ids-jmk-gtfs:U1734N3258,ids-jmk:stop:U1734N3258,active,"Veverská Bítýška, přístaviště"
+pid-gtfs,group:pid-gtfs:group:1003:v-chaloupkách,pid:stop:1003,active,V Chaloupkách
 pid-gtfs,group:pid-gtfs:group:1040:pivovarská,pid:stop:1040,active,Pivovarská
 pid-gtfs,group:pid-gtfs:group:1177:chýně-pivovarský-dvůr,pid:stop:1177,active,"Chýně,Pivovarský dvůr"
 pid-gtfs,group:pid-gtfs:group:1178:chýně,pid:stop:1178:U1178Z1,active,Chýně
@@ -84,6 +149,7 @@ pid-gtfs,group:pid-gtfs:group:2385:horní-kruty-rozcestí,pid:stop:2385,active,H
 pid-gtfs,group:pid-gtfs:group:2904:ledečko,pid:stop:2904,active,Ledečko
 pid-gtfs,group:pid-gtfs:group:2925:radim,pid:stop:2925,active,Radim
 pid-gtfs,group:pid-gtfs:group:2926:rakovník,pid:stop:2926,active,Rakovník
+pid-gtfs,group:pid-gtfs:group:2939:všeradice-žel-zast,pid:stop:2939,active,"Všeradice,žel.zast."
 pid-gtfs,group:pid-gtfs:group:2940:zalešany,pid:stop:2940,active,Zalešany
 pid-gtfs,group:pid-gtfs:group:2993:císařská-louka,pid:stop:2993,active,Císařská louka
 pid-gtfs,group:pid-gtfs:group:3005:nemocnice-bulovka,pid:stop:3005,active,Nemocnice Bulovka
