@@ -389,6 +389,10 @@ Scraped: https://tabule.portabo.cz/ (DÚK). Abbreviated `Ústí n.L.,` names are
 additionally emitted as `Ústí nad Labem,` to match JDF MHD naming; this replaced
 the former `MapaDUK.csv`, whose stop positions were identical.
 
+Train platforms (post numbers 81–199) are skipped: most carry the name of the
+village's bus stop. Single points that any source gives to the wrong
+stop are listed in `MISPLACED_POINTS` in `download.py`.
+
 ## MapaIREDO.csv
 
 Scraped: https://tabule.oredo.cz/idspublic/

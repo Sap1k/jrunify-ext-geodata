@@ -145,7 +145,8 @@ def validate(
 
     by_key: dict[tuple[str, ...], list[dict[str, str]]] = defaultdict(list)
     for row in stops:
-        by_key[stop_key(row)].append(row)
+        if row["id"] not in merged_ids:
+            by_key[stop_key(row)].append(row)
     for key, rows in sorted(by_key.items()):
         distinct = {}
         for row in rows:

@@ -314,9 +314,16 @@ def abirun_tim_download_stops(url):
             yield Stop(stop["text"], stop["point"]["lat"], stop["point"]["lon"])
 
 
+# QRide lists train platforms among the stops, mostly under the name of the village's bus stop, and
+# tells them apart by post number (Kryry: posts 1 and 2 are the bus stop, 92 and 101 the station).
+QRIDE_TRAIN_POSTS = range(81, 200)
+
+
 def qride_download_stops():
     resp = requests.get("https://tabule.portabo.cz/api/v1-tabule/cis/GetStations")
     for stop in resp.json()["ItemList"]:
+        if stop["Post"] in QRIDE_TRAIN_POSTS:
+            continue
         if stop["Latitude"] is None or stop["Longitude"] is None:
             print(f"Skipping stop {stop['Name']} without position")
             continue
@@ -488,17 +495,8 @@ def karlovarsky_kraj_download_stops():
         name = re.sub(r" +(NÁSTUP|VÝSTUP)$", "", name)
         if name == "":
             continue
-        # The source currently labels a point on Hornická street in Chlum
-        # Svaté Maří as plain Kaceřov. It is well outside the Kaceřov stop
-        # cluster and makes the real stop identity ambiguous.
-        if is_known_bad_karlovarsky_point(name, stop.lat, stop.lon):
-            continue
         kv_stops_nonum.append(Stop(name, stop.lat, stop.lon))
     return kv_stops_nonum
-
-
-def is_known_bad_karlovarsky_point(name, lat, lon):
-    return name == "Kaceřov" and 50.15 < lat < 50.16 and 12.52 < lon < 12.54
 
 
 def idsjmk_download_stops():
@@ -588,6 +586,37 @@ def dpmlj_stop_name(row, name):
     raise ValueError(f"Unknown DPMLJ zone {row.get('zone_id')!r} for {name!r}")
 
 
+# Reviewed points that sources give to the wrong stop: name, latitude, longitude, what is there.
+MISPLACED_POINTS = [
+    ("Kaceřov", 50.15204, 12.53240, "Hornická street in Chlum Svaté Maří"),
+    ("Chyše,nám.", 50.11097, 13.24816, "the railway station"),
+    ("Nezamyslice", 49.33607, 17.16193, "Nezamyslice,žel.st."),
+    ("Pastuchovice", 50.07143, 13.39442, "700 m from both platforms, in no other source"),
+    ("Polepy,stará škola", 50.50351, 14.25197, "Polepy,rozc."),
+    ("Polepy,žel.st.", 50.50904, 14.27174, "Polepy,u přejezdu"),
+    ("Chotěboř,zámek", 49.72589, 15.67258, "250 m from the stop, which has no sign"),
+    ("Vlkoš,Lidový dům", 48.99018, 17.16412, "270 m from the stop"),
+    ("Lipno,Lipenec,škola", 50.31519, 13.70467, "Lipno,Lipenec"),
+    ("Lipno,Drahomyšl", 50.30933, 13.64425, "Lipno,Drahomyšl,kaplička"),
+    ("Herálec,hájenka", 49.69484, 15.97395, "540 m from the stop"),
+    ("Žlutice,zahradnictví", 50.08897, 13.16507, "by Žlutice,Nádražní; OSM has it there too"),
+]
+MISPLACED_RADIUS_M = 150
+
+
+def is_misplaced(stop):
+    name = re.sub(r"\s*,[\s,]*", ",", stop.name)
+    return any(
+        name == bad and distance_m(stop.lat, stop.lon, lat, lon) <= MISPLACED_RADIUS_M
+        for bad, lat, lon, _ in MISPLACED_POINTS
+    )
+
+
+def distance_m(lat_a, lon_a, lat_b, lon_b):
+    east = (lon_a - lon_b) * math.cos(math.radians(lat_a))
+    return 111_195 * math.hypot(lat_a - lat_b, east)
+
+
 def drop_placeholders(stops):
     """The stops whose coordinate is not a placeholder, and the placeholders."""
     names = {}
@@ -621,6 +650,8 @@ def write_stops_csv(outfile, stops):
                     f"Invalid coordinates for {stop.name!r}: {stop.lat}, {stop.lon}"
                 )
             if stop.lat == 0 and stop.lon == 0:
+                continue
+            if is_misplaced(stop):
                 continue
             yield stop
 

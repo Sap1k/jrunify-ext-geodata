@@ -42,6 +42,13 @@ class RegistryTests(unittest.TestCase):
         bare = [stop(1, "Babice", "", "hřbitov"), stop(2, "Babice", "", "HŘBITOV")]
         self.assertTrue(any("without reference" in error for error in registry.validate(bare, [])))
 
+    def test_a_merged_number_may_share_its_place(self):
+        rows = [
+            stop(1, "A", lat="50.000000", lon="14.000000"),
+            stop(2, "A", lat="50.000000", lon="14.000000", note="merged_into:1"),
+        ]
+        self.assertEqual(registry.validate(rows, []), [])
+
     def test_rejects_provisional_range_unsorted_rows_and_bad_merges(self):
         errors = registry.validate([stop(registry.PROVISIONAL_BASE, "A")], [])
         self.assertTrue(any("outside" in error for error in errors))

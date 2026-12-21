@@ -8,17 +8,24 @@ import download
 
 
 class DownloadTests(unittest.TestCase):
-    def test_known_bad_karlovy_kacerov_point_is_excluded(self):
-        self.assertTrue(
-            download.is_known_bad_karlovarsky_point(
-                "Kaceřov", 50.152037437224195, 12.532398193488628
-            )
-        )
-        self.assertFalse(
-            download.is_known_bad_karlovarsky_point(
-                "Kaceřov", 50.14707555021319, 12.508229722605279
-            )
-        )
+    def test_misplaced_points_are_excluded(self):
+        kacerov = lambda lat, lon: download.is_misplaced(download.Stop("Kaceřov", lat, lon))
+        self.assertTrue(kacerov(50.152037437224195, 12.532398193488628))
+        self.assertFalse(kacerov(50.14707555021319, 12.508229722605279))
+        spaced = download.Stop("Chyše, nám.", 50.1109657, 13.24816)
+        self.assertTrue(download.is_misplaced(spaced))
+        empty_part = download.Stop("Herálec,,hájenka", 49.6948389, 15.9739468)
+        self.assertTrue(download.is_misplaced(empty_part))
+
+    def test_qride_train_platforms_are_skipped(self):
+        stop = lambda post, lat: {
+            "Post": post, "Name": "Kryry", "Latitude": lat, "Longitude": 13.4229
+        }
+        posts = [stop(1, 50.17266), stop(92, 50.16881), stop(101, 50.16896), stop(999, 50.17266)]
+        with mock.patch.object(download.requests, "get") as get:
+            get.return_value.json.return_value = {"ItemList": posts}
+            kept = [stop.lat for stop in download.qride_download_stops()]
+        self.assertEqual([50.17266, 50.17266], kept)
 
     def test_country_codes_are_normalized_to_jdf_values(self):
         self.assertEqual("D", download.normalize_country_code("DE"))
