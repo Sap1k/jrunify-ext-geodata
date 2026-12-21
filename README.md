@@ -208,7 +208,8 @@ by its published name.
 enter the Oběhy package (jrutil-rs OVL-R137): `[[line]] agency, route, reason`, the agency and
 short name as DELFI writes them. A line goes in only once it is checked against the CIS export:
 DELFI also carries the Czech licences, FlixBus and rail replacement buses, which are the national
-data's and never listed. Of a listed line, the trips that call at a Czech stop are taken, with
+data's and never listed, except replacement buses checked to be missing from CZPTT (U28, line
+083). Of a listed line, the trips that call at a Czech stop are taken, with
 all their calls; a stop is Czech by its DHID (`cz:`), or by lying over 2 km inside the country
 polygon of `gazetteer/eur_countries.json.gz`.
 

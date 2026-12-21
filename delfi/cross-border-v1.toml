@@ -5,7 +5,8 @@
 # Reviewed line by line: DELFI also carries the Czech licences (Autobusy Karlovy Vary 5124xx,
 # ČSAD Liberec 630/691/692, the "Tschechische Republik (Sonstige)" 521 to 590, RVD's 398), the
 # coaches the CIS export has (FlixBus) and rail replacement buses. Those are the national
-# data's, which has them better, and are never listed here.
+# data's, which has them better, and are never listed here, except a replacement bus checked to
+# be missing from CZPTT (U28).
 #
 # [[line]]
 # agency = "<agency_name as DELFI writes it>"
@@ -36,3 +37,8 @@ reason = "Sebnitz town loop via Dolní Poustevna; German licence"
 agency = "OVPS-Stadtbus"
 route = "T (Sebnitz)"
 reason = "Sebnitz town loop Hainersdorf - Sebnitz - Dolní Poustevna střed; German licence"
+
+[[line]]
+agency = "Nahreisezug"
+route = "U28"
+reason = "Replacement buses of line 083 on closure Mondays, Děčín - Hřensko - Schmilka - Bad Schandau; CZPTT has only the shortened trains. DELFI repeats them as Ceske Drahy Bsv at the railway stations: never list that one"
